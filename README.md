@@ -4,14 +4,18 @@
 
 **[下载 v0.1.0-alpha.1](https://github.com/generves/GensokyoOrbit/releases/tag/v0.1.0-alpha.1)**　·　[观看八阵营动态预览](https://github.com/generves/GensokyoOrbit/releases/download/v0.1.0-alpha.1/GensokyoOrbit-preview.mp4)　·　[模型署名](CREDITS.md)
 
+## 全责声明
+
+> 本mod100%由ai开发（也许），作者可能是一个连电脑开机键都按不明白的fw，如果在使用过程中遇到问题或建议[欢迎指出](https://github.com/generves/GensokyoOrbit/issues)，如果对作者有意见我会受到压力并变成爆米花
+
 ![八阵营角色图鉴](docs/GensokyoOrbit.png)
 
 ## 从这里开始
 
 | 想做什么 | 下载发行附件 | 需要的环境 |
 | --- | --- | --- |
-| 直接玩完整 Mod | [GensokyoOrbit-v0.1.0-alpha.1.zip](https://github.com/generves/GensokyoOrbit/releases/download/v0.1.0-alpha.1/GensokyoOrbit-v0.1.0-alpha.1.zip) | 《Terra Invicta》Windows 版，实测 1.0.65 |
-| 自制角色或替换部分外观 | [OrbitStudio-v0.1.0-alpha.1-win64.zip](https://github.com/generves/GensokyoOrbit/releases/download/v0.1.0-alpha.1/OrbitStudio-v0.1.0-alpha.1-win64.zip) | Windows x64、游戏、Blender 5.1 和已启用的 MMD Tools |
+| 直接玩完整 Mod | [GensokyoOrbit-v0.1.0-alpha.1.zip](https://github.com/generves/GensokyoOrbit/releases/download/v0.1.0-alpha.1/GensokyoOrbit-v0.1.0-alpha.1.zip) | [《Terra Invicta》](https://store.steampowered.com/app/1176470/Terra_Invicta/?l=schinese) Windows 版，实测 1.0.65 |
+| 自制角色或替换部分外观 | [OrbitStudio-v0.1.0-alpha.1-win64.zip](https://github.com/generves/GensokyoOrbit/releases/download/v0.1.0-alpha.1/OrbitStudio-v0.1.0-alpha.1-win64.zip) | [Windows x64](https://www.microsoft.com/zh-cn/software-download/windows11)、[游戏](https://store.steampowered.com/app/1176470/Terra_Invicta/?l=schinese)、[Blender 5.1](https://download.blender.org/release/Blender5.1/) 和已启用的 [MMD Tools](https://extensions.blender.org/add-ons/mmd-tools/) |
 
 这是首个开发预览版。两个压缩包可各自使用，也可叠加。GitHub 自动生成的 Source code 压缩包只包含源码、模板与文档。
 
