@@ -1,0 +1,62 @@
+[
+  {
+    "dataName": "Officer_Admiral",
+    "baseIconPath": "touhou_ti/of_admiral_"
+  },
+  {
+    "dataName": "Officer_Captain",
+    "baseIconPath": "touhou_ti/of_captain_"
+  },
+  {
+    "dataName": "Officer_First",
+    "baseIconPath": "touhou_ti/of_first_"
+  },
+  {
+    "dataName": "Officer_FireControl",
+    "baseIconPath": "touhou_ti/of_firecontrol_"
+  },
+  {
+    "dataName": "Officer_Gunnery",
+    "baseIconPath": "touhou_ti/of_gunnery_"
+  },
+  {
+    "dataName": "Officer_DirectedEnergy",
+    "baseIconPath": "touhou_ti/of_directedenergy_"
+  },
+  {
+    "dataName": "Officer_DamageControl",
+    "baseIconPath": "touhou_ti/of_damagecontrol_"
+  },
+  {
+    "dataName": "Officer_Engineering",
+    "baseIconPath": "touhou_ti/of_engineering_"
+  },
+  {
+    "dataName": "Officer_Propulsion",
+    "baseIconPath": "touhou_ti/of_propulsion_"
+  },
+  {
+    "dataName": "Officer_Medical",
+    "baseIconPath": "touhou_ti/of_medical_"
+  },
+  {
+    "dataName": "Officer_CIC",
+    "baseIconPath": "touhou_ti/of_cic_"
+  },
+  {
+    "dataName": "Officer_Intel",
+    "baseIconPath": "touhou_ti/of_intel_"
+  },
+  {
+    "dataName": "Officer_Marine",
+    "baseIconPath": "touhou_ti/of_marine_"
+  },
+  {
+    "dataName": "Officer_Supply",
+    "baseIconPath": "touhou_ti/of_supply_"
+  },
+  {
+    "dataName": "Officer_Chief",
+    "baseIconPath": "touhou_ti/of_chief_"
+  }
+]

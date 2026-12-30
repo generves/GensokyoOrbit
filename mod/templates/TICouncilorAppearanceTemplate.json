@@ -1,0 +1,4637 @@
+[
+  {
+    "dataName": "CharImage1",
+    "portraitYoung": "touhou_ti/portrait_aya_alt",
+    "iconYoung": "touhou_ti/icon_aya_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_aya_alt",
+    "portraitOld": "touhou_ti/portrait_aya_alt",
+    "iconOld": "touhou_ti/icon_aya_alt",
+    "idleVideoOld": "touhou_ti_video/vid_aya_alt"
+  },
+  {
+    "dataName": "CharImage19",
+    "portraitYoung": "touhou_ti/portrait_cirno_alt",
+    "iconYoung": "touhou_ti/icon_cirno_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno_alt",
+    "portraitOld": "touhou_ti/portrait_cirno_alt",
+    "iconOld": "touhou_ti/icon_cirno_alt",
+    "idleVideoOld": "touhou_ti_video/vid_cirno_alt"
+  },
+  {
+    "dataName": "CharImage40",
+    "portraitYoung": "touhou_ti/portrait_mystia_b",
+    "iconYoung": "touhou_ti/icon_mystia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mystia_b",
+    "portraitOld": "touhou_ti/portrait_mystia_b",
+    "iconOld": "touhou_ti/icon_mystia_b",
+    "idleVideoOld": "touhou_ti_video/vid_mystia_b"
+  },
+  {
+    "dataName": "ResistLeader01",
+    "portraitYoung": "touhou_ti/portrait_reimu",
+    "iconYoung": "touhou_ti/icon_reimu",
+    "idleVideoYoung": "touhou_ti_video/vid_reimu",
+    "portraitOld": "touhou_ti/portrait_reimu",
+    "iconOld": "touhou_ti/icon_reimu",
+    "idleVideoOld": "touhou_ti_video/vid_reimu"
+  },
+  {
+    "dataName": "CharImage52",
+    "portraitYoung": "touhou_ti/portrait_medicine_b",
+    "iconYoung": "touhou_ti/icon_medicine_b",
+    "idleVideoYoung": "touhou_ti_video/vid_medicine_b",
+    "portraitOld": "touhou_ti/portrait_medicine_b",
+    "iconOld": "touhou_ti/icon_medicine_b",
+    "idleVideoOld": "touhou_ti_video/vid_medicine_b"
+  },
+  {
+    "dataName": "CharImage66",
+    "portraitYoung": "touhou_ti/portrait_momiji_b",
+    "iconYoung": "touhou_ti/icon_momiji_b",
+    "idleVideoYoung": "touhou_ti_video/vid_momiji_b",
+    "portraitOld": "touhou_ti/portrait_momiji_b",
+    "iconOld": "touhou_ti/icon_momiji_b",
+    "idleVideoOld": "touhou_ti_video/vid_momiji_b"
+  },
+  {
+    "dataName": "CharImage82",
+    "portraitYoung": "touhou_ti/portrait_reisen_b",
+    "iconYoung": "touhou_ti/icon_reisen_b",
+    "idleVideoYoung": "touhou_ti_video/vid_reisen_b",
+    "portraitOld": "touhou_ti/portrait_reisen_b",
+    "iconOld": "touhou_ti/icon_reisen_b",
+    "idleVideoOld": "touhou_ti_video/vid_reisen_b"
+  },
+  {
+    "dataName": "CharImage101",
+    "portraitYoung": "touhou_ti/portrait_renko_b",
+    "iconYoung": "touhou_ti/icon_renko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_renko_b",
+    "portraitOld": "touhou_ti/portrait_renko_b",
+    "iconOld": "touhou_ti/icon_renko_b",
+    "idleVideoOld": "touhou_ti_video/vid_renko_b"
+  },
+  {
+    "dataName": "CharImage102",
+    "portraitYoung": "touhou_ti/portrait_suwako_b",
+    "iconYoung": "touhou_ti/icon_suwako_b",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako_b",
+    "portraitOld": "touhou_ti/portrait_suwako_b",
+    "iconOld": "touhou_ti/icon_suwako_b",
+    "idleVideoOld": "touhou_ti_video/vid_suwako_b"
+  },
+  {
+    "dataName": "CharImage103",
+    "portraitYoung": "touhou_ti/portrait_satori_b",
+    "iconYoung": "touhou_ti/icon_satori_b",
+    "idleVideoYoung": "touhou_ti_video/vid_satori_b",
+    "portraitOld": "touhou_ti/portrait_satori_b",
+    "iconOld": "touhou_ti/icon_satori_b",
+    "idleVideoOld": "touhou_ti_video/vid_satori_b"
+  },
+  {
+    "dataName": "CharImage104",
+    "portraitYoung": "touhou_ti/portrait_mayumi_b",
+    "iconYoung": "touhou_ti/icon_mayumi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi_b",
+    "portraitOld": "touhou_ti/portrait_mayumi_b",
+    "iconOld": "touhou_ti/icon_mayumi_b",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi_b"
+  },
+  {
+    "dataName": "CharImage105",
+    "portraitYoung": "touhou_ti/portrait_sekibanki_b",
+    "iconYoung": "touhou_ti/icon_sekibanki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sekibanki_b",
+    "portraitOld": "touhou_ti/portrait_sekibanki_b",
+    "iconOld": "touhou_ti/icon_sekibanki_b",
+    "idleVideoOld": "touhou_ti_video/vid_sekibanki_b"
+  },
+  {
+    "dataName": "CharImage106",
+    "portraitYoung": "touhou_ti/portrait_hatate_b",
+    "iconYoung": "touhou_ti/icon_hatate_b",
+    "idleVideoYoung": "touhou_ti_video/vid_hatate_b",
+    "portraitOld": "touhou_ti/portrait_hatate_b",
+    "iconOld": "touhou_ti/icon_hatate_b",
+    "idleVideoOld": "touhou_ti_video/vid_hatate_b"
+  },
+  {
+    "dataName": "CharImage107",
+    "portraitYoung": "touhou_ti/portrait_eiki_b",
+    "iconYoung": "touhou_ti/icon_eiki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_eiki_b",
+    "portraitOld": "touhou_ti/portrait_eiki_b",
+    "iconOld": "touhou_ti/icon_eiki_b",
+    "idleVideoOld": "touhou_ti_video/vid_eiki_b"
+  },
+  {
+    "dataName": "CharImage108",
+    "portraitYoung": "touhou_ti/portrait_kaguya_alt",
+    "iconYoung": "touhou_ti/icon_kaguya_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_kaguya_alt",
+    "portraitOld": "touhou_ti/portrait_kaguya_alt",
+    "iconOld": "touhou_ti/icon_kaguya_alt",
+    "idleVideoOld": "touhou_ti_video/vid_kaguya_alt"
+  },
+  {
+    "dataName": "CharImage109",
+    "portraitYoung": "touhou_ti/portrait_flandre_b",
+    "iconYoung": "touhou_ti/icon_flandre_b",
+    "idleVideoYoung": "touhou_ti_video/vid_flandre_b",
+    "portraitOld": "touhou_ti/portrait_flandre_b",
+    "iconOld": "touhou_ti/icon_flandre_b",
+    "idleVideoOld": "touhou_ti_video/vid_flandre_b"
+  },
+  {
+    "dataName": "CharImage110",
+    "portraitYoung": "touhou_ti/portrait_yuyuko_b",
+    "iconYoung": "touhou_ti/icon_yuyuko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yuyuko_b",
+    "portraitOld": "touhou_ti/portrait_yuyuko_b",
+    "iconOld": "touhou_ti/icon_yuyuko_b",
+    "idleVideoOld": "touhou_ti_video/vid_yuyuko_b"
+  },
+  {
+    "dataName": "CharImage196",
+    "portraitYoung": "touhou_ti/portrait_yuyuko_alt",
+    "iconYoung": "touhou_ti/icon_yuyuko_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_yuyuko_alt",
+    "portraitOld": "touhou_ti/portrait_yuyuko_alt",
+    "iconOld": "touhou_ti/icon_yuyuko_alt",
+    "idleVideoOld": "touhou_ti_video/vid_yuyuko_alt"
+  },
+  {
+    "dataName": "CharImage231",
+    "portraitYoung": "touhou_ti/portrait_yukari_alt",
+    "iconYoung": "touhou_ti/icon_yukari_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_yukari_alt",
+    "portraitOld": "touhou_ti/portrait_yukari_alt",
+    "iconOld": "touhou_ti/icon_yukari_alt",
+    "idleVideoOld": "touhou_ti_video/vid_yukari_alt"
+  },
+  {
+    "dataName": "CharImage21",
+    "portraitYoung": "touhou_ti/portrait_mokou_b",
+    "iconYoung": "touhou_ti/icon_mokou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_b",
+    "portraitOld": "touhou_ti/portrait_mokou_b",
+    "iconOld": "touhou_ti/icon_mokou_b",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_b"
+  },
+  {
+    "dataName": "CharImage32",
+    "portraitYoung": "touhou_ti/portrait_mamizou",
+    "iconYoung": "touhou_ti/icon_mamizou",
+    "idleVideoYoung": "touhou_ti_video/vid_mamizou",
+    "portraitOld": "touhou_ti/portrait_mamizou",
+    "iconOld": "touhou_ti/icon_mamizou",
+    "idleVideoOld": "touhou_ti_video/vid_mamizou"
+  },
+  {
+    "dataName": "CharImage42",
+    "portraitYoung": "touhou_ti/portrait_flandre_alt",
+    "iconYoung": "touhou_ti/icon_flandre_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_flandre_alt",
+    "portraitOld": "touhou_ti/portrait_flandre_alt",
+    "iconOld": "touhou_ti/icon_flandre_alt",
+    "idleVideoOld": "touhou_ti_video/vid_flandre_alt"
+  },
+  {
+    "dataName": "CharImage54",
+    "portraitYoung": "touhou_ti/portrait_remilia_b",
+    "iconYoung": "touhou_ti/icon_remilia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_remilia_b",
+    "portraitOld": "touhou_ti/portrait_remilia_b",
+    "iconOld": "touhou_ti/icon_remilia_b",
+    "idleVideoOld": "touhou_ti_video/vid_remilia_b"
+  },
+  {
+    "dataName": "CharImage67",
+    "portraitYoung": "touhou_ti/portrait_marisa_b",
+    "iconYoung": "touhou_ti/icon_marisa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_marisa_b",
+    "portraitOld": "touhou_ti/portrait_marisa_b",
+    "iconOld": "touhou_ti/icon_marisa_b",
+    "idleVideoOld": "touhou_ti_video/vid_marisa_b"
+  },
+  {
+    "dataName": "CharImage68",
+    "portraitYoung": "touhou_ti/portrait_remilia_alt",
+    "iconYoung": "touhou_ti/icon_remilia_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_remilia_alt",
+    "portraitOld": "touhou_ti/portrait_remilia_alt",
+    "iconOld": "touhou_ti/icon_remilia_alt",
+    "idleVideoOld": "touhou_ti_video/vid_remilia_alt"
+  },
+  {
+    "dataName": "CharImage84",
+    "portraitYoung": "touhou_ti/portrait_orange_b",
+    "iconYoung": "touhou_ti/icon_orange_b",
+    "idleVideoYoung": "touhou_ti_video/vid_orange_b",
+    "portraitOld": "touhou_ti/portrait_orange_b",
+    "iconOld": "touhou_ti/icon_orange_b",
+    "idleVideoOld": "touhou_ti_video/vid_orange_b"
+  },
+  {
+    "dataName": "CharImage86",
+    "portraitYoung": "touhou_ti/portrait_reimu_b",
+    "iconYoung": "touhou_ti/icon_reimu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_reimu_b",
+    "portraitOld": "touhou_ti/portrait_reimu_b",
+    "iconOld": "touhou_ti/icon_reimu_b",
+    "idleVideoOld": "touhou_ti_video/vid_reimu_b"
+  },
+  {
+    "dataName": "CharImage124",
+    "portraitYoung": "touhou_ti/portrait_eirin_alt_b",
+    "iconYoung": "touhou_ti/icon_eirin_alt_b",
+    "idleVideoYoung": "touhou_ti_video/vid_eirin_alt_b",
+    "portraitOld": "touhou_ti/portrait_eirin_alt_b",
+    "iconOld": "touhou_ti/icon_eirin_alt_b",
+    "idleVideoOld": "touhou_ti_video/vid_eirin_alt_b"
+  },
+  {
+    "dataName": "CharImage125",
+    "portraitYoung": "touhou_ti/portrait_yukari_b",
+    "iconYoung": "touhou_ti/icon_yukari_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yukari_b",
+    "portraitOld": "touhou_ti/portrait_yukari_b",
+    "iconOld": "touhou_ti/icon_yukari_b",
+    "idleVideoOld": "touhou_ti_video/vid_yukari_b"
+  },
+  {
+    "dataName": "CharImage126",
+    "portraitYoung": "touhou_ti/portrait_joon",
+    "iconYoung": "touhou_ti/icon_joon",
+    "idleVideoYoung": "touhou_ti_video/vid_joon",
+    "portraitOld": "touhou_ti/portrait_joon",
+    "iconOld": "touhou_ti/icon_joon",
+    "idleVideoOld": "touhou_ti_video/vid_joon"
+  },
+  {
+    "dataName": "CharImage127",
+    "portraitYoung": "touhou_ti/portrait_marisa_alt",
+    "iconYoung": "touhou_ti/icon_marisa_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_marisa_alt",
+    "portraitOld": "touhou_ti/portrait_marisa_alt",
+    "iconOld": "touhou_ti/icon_marisa_alt",
+    "idleVideoOld": "touhou_ti_video/vid_marisa_alt"
+  },
+  {
+    "dataName": "CharImage128",
+    "portraitYoung": "touhou_ti/portrait_mai_b",
+    "iconYoung": "touhou_ti/icon_mai_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mai_b",
+    "portraitOld": "touhou_ti/portrait_mai_b",
+    "iconOld": "touhou_ti/icon_mai_b",
+    "idleVideoOld": "touhou_ti_video/vid_mai_b"
+  },
+  {
+    "dataName": "CharImage129",
+    "portraitYoung": "touhou_ti/portrait_patchouli_alt",
+    "iconYoung": "touhou_ti/icon_patchouli_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli_alt",
+    "portraitOld": "touhou_ti/portrait_patchouli_alt",
+    "iconOld": "touhou_ti/icon_patchouli_alt",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli_alt"
+  },
+  {
+    "dataName": "CharImage130",
+    "portraitYoung": "touhou_ti/portrait_kaguya_b",
+    "iconYoung": "touhou_ti/icon_kaguya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kaguya_b",
+    "portraitOld": "touhou_ti/portrait_kaguya_b",
+    "iconOld": "touhou_ti/icon_kaguya_b",
+    "idleVideoOld": "touhou_ti_video/vid_kaguya_b"
+  },
+  {
+    "dataName": "CharImage131",
+    "portraitYoung": "touhou_ti/portrait_cirno_b",
+    "iconYoung": "touhou_ti/icon_cirno_b",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno_b",
+    "portraitOld": "touhou_ti/portrait_cirno_b",
+    "iconOld": "touhou_ti/icon_cirno_b",
+    "idleVideoOld": "touhou_ti_video/vid_cirno_b"
+  },
+  {
+    "dataName": "CharImage132",
+    "portraitYoung": "touhou_ti/portrait_nitori",
+    "iconYoung": "touhou_ti/icon_nitori",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori",
+    "portraitOld": "touhou_ti/portrait_nitori",
+    "iconOld": "touhou_ti/icon_nitori",
+    "idleVideoOld": "touhou_ti_video/vid_nitori"
+  },
+  {
+    "dataName": "CharImage133",
+    "portraitYoung": "touhou_ti/portrait_sannyo",
+    "iconYoung": "touhou_ti/icon_sannyo",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo",
+    "portraitOld": "touhou_ti/portrait_sannyo",
+    "iconOld": "touhou_ti/icon_sannyo",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo"
+  },
+  {
+    "dataName": "CharImage134",
+    "portraitYoung": "touhou_ti/portrait_mokou_alt",
+    "iconYoung": "touhou_ti/icon_mokou_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_alt",
+    "portraitOld": "touhou_ti/portrait_mokou_alt",
+    "iconOld": "touhou_ti/icon_mokou_alt",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_alt"
+  },
+  {
+    "dataName": "CharImage135",
+    "portraitYoung": "touhou_ti/portrait_patchouli_b",
+    "iconYoung": "touhou_ti/icon_patchouli_b",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli_b",
+    "portraitOld": "touhou_ti/portrait_patchouli_b",
+    "iconOld": "touhou_ti/icon_patchouli_b",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli_b"
+  },
+  {
+    "dataName": "CharImage2",
+    "portraitYoung": "touhou_ti/portrait_mokou",
+    "iconYoung": "touhou_ti/icon_mokou",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou",
+    "portraitOld": "touhou_ti/portrait_mokou",
+    "iconOld": "touhou_ti/icon_mokou",
+    "idleVideoOld": "touhou_ti_video/vid_mokou"
+  },
+  {
+    "dataName": "CharImage13",
+    "portraitYoung": "touhou_ti/portrait_joon",
+    "iconYoung": "touhou_ti/icon_joon",
+    "idleVideoYoung": "touhou_ti_video/vid_joon",
+    "portraitOld": "touhou_ti/portrait_joon",
+    "iconOld": "touhou_ti/icon_joon",
+    "idleVideoOld": "touhou_ti_video/vid_joon"
+  },
+  {
+    "dataName": "CharImage24",
+    "portraitYoung": "touhou_ti/portrait_daiyousei",
+    "iconYoung": "touhou_ti/icon_daiyousei",
+    "idleVideoYoung": "touhou_ti_video/vid_daiyousei",
+    "portraitOld": "touhou_ti/portrait_daiyousei",
+    "iconOld": "touhou_ti/icon_daiyousei",
+    "idleVideoOld": "touhou_ti_video/vid_daiyousei"
+  },
+  {
+    "dataName": "CharImage35",
+    "portraitYoung": "touhou_ti/portrait_megumu_b",
+    "iconYoung": "touhou_ti/icon_megumu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu_b",
+    "portraitOld": "touhou_ti/portrait_megumu_b",
+    "iconOld": "touhou_ti/icon_megumu_b",
+    "idleVideoOld": "touhou_ti_video/vid_megumu_b"
+  },
+  {
+    "dataName": "CharImage45",
+    "portraitYoung": "touhou_ti/portrait_alice_b",
+    "iconYoung": "touhou_ti/icon_alice_b",
+    "idleVideoYoung": "touhou_ti_video/vid_alice_b",
+    "portraitOld": "touhou_ti/portrait_alice_b",
+    "iconOld": "touhou_ti/icon_alice_b",
+    "idleVideoOld": "touhou_ti_video/vid_alice_b"
+  },
+  {
+    "dataName": "CooperateLeader01",
+    "portraitYoung": "touhou_ti/portrait_eirin_alt",
+    "iconYoung": "touhou_ti/icon_eirin_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_eirin_alt",
+    "portraitOld": "touhou_ti/portrait_eirin_alt",
+    "iconOld": "touhou_ti/icon_eirin_alt",
+    "idleVideoOld": "touhou_ti_video/vid_eirin_alt"
+  },
+  {
+    "dataName": "CharImage58",
+    "portraitYoung": "touhou_ti/portrait_ichirin",
+    "iconYoung": "touhou_ti/icon_ichirin",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin",
+    "portraitOld": "touhou_ti/portrait_ichirin",
+    "iconOld": "touhou_ti/icon_ichirin",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin"
+  },
+  {
+    "dataName": "CharImage71",
+    "portraitYoung": "touhou_ti/portrait_megumu",
+    "iconYoung": "touhou_ti/icon_megumu",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu",
+    "portraitOld": "touhou_ti/portrait_megumu",
+    "iconOld": "touhou_ti/icon_megumu",
+    "idleVideoOld": "touhou_ti_video/vid_megumu"
+  },
+  {
+    "dataName": "CharImage72",
+    "portraitYoung": "touhou_ti/portrait_hatate",
+    "iconYoung": "touhou_ti/icon_hatate",
+    "idleVideoYoung": "touhou_ti_video/vid_hatate",
+    "portraitOld": "touhou_ti/portrait_hatate",
+    "iconOld": "touhou_ti/icon_hatate",
+    "idleVideoOld": "touhou_ti_video/vid_hatate"
+  },
+  {
+    "dataName": "CharImage87",
+    "portraitYoung": "touhou_ti/portrait_suwako",
+    "iconYoung": "touhou_ti/icon_suwako",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako",
+    "portraitOld": "touhou_ti/portrait_suwako",
+    "iconOld": "touhou_ti/icon_suwako",
+    "idleVideoOld": "touhou_ti_video/vid_suwako"
+  },
+  {
+    "dataName": "CharImage89",
+    "portraitYoung": "touhou_ti/portrait_tenshi",
+    "iconYoung": "touhou_ti/icon_tenshi",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi",
+    "portraitOld": "touhou_ti/portrait_tenshi",
+    "iconOld": "touhou_ti/icon_tenshi",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi"
+  },
+  {
+    "dataName": "CharImage136",
+    "portraitYoung": "touhou_ti/portrait_renko",
+    "iconYoung": "touhou_ti/icon_renko",
+    "idleVideoYoung": "touhou_ti_video/vid_renko",
+    "portraitOld": "touhou_ti/portrait_renko",
+    "iconOld": "touhou_ti/icon_renko",
+    "idleVideoOld": "touhou_ti_video/vid_renko"
+  },
+  {
+    "dataName": "CharImage137",
+    "portraitYoung": "touhou_ti/portrait_lily_b",
+    "iconYoung": "touhou_ti/icon_lily_b",
+    "idleVideoYoung": "touhou_ti_video/vid_lily_b",
+    "portraitOld": "touhou_ti/portrait_lily_b",
+    "iconOld": "touhou_ti/icon_lily_b",
+    "idleVideoOld": "touhou_ti_video/vid_lily_b"
+  },
+  {
+    "dataName": "CharImage138",
+    "portraitYoung": "touhou_ti/portrait_orange",
+    "iconYoung": "touhou_ti/icon_orange",
+    "idleVideoYoung": "touhou_ti_video/vid_orange",
+    "portraitOld": "touhou_ti/portrait_orange",
+    "iconOld": "touhou_ti/icon_orange",
+    "idleVideoOld": "touhou_ti_video/vid_orange"
+  },
+  {
+    "dataName": "CharImage139",
+    "portraitYoung": "touhou_ti/portrait_sanae",
+    "iconYoung": "touhou_ti/icon_sanae",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae",
+    "portraitOld": "touhou_ti/portrait_sanae",
+    "iconOld": "touhou_ti/icon_sanae",
+    "idleVideoOld": "touhou_ti_video/vid_sanae"
+  },
+  {
+    "dataName": "CharImage140",
+    "portraitYoung": "touhou_ti/portrait_patchouli",
+    "iconYoung": "touhou_ti/icon_patchouli",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli",
+    "portraitOld": "touhou_ti/portrait_patchouli",
+    "iconOld": "touhou_ti/icon_patchouli",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli"
+  },
+  {
+    "dataName": "CharImage141",
+    "portraitYoung": "touhou_ti/portrait_tokiko",
+    "iconYoung": "touhou_ti/icon_tokiko",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko",
+    "portraitOld": "touhou_ti/portrait_tokiko",
+    "iconOld": "touhou_ti/icon_tokiko",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko"
+  },
+  {
+    "dataName": "CharImage142",
+    "portraitYoung": "touhou_ti/portrait_sanae",
+    "iconYoung": "touhou_ti/icon_sanae",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae",
+    "portraitOld": "touhou_ti/portrait_sanae",
+    "iconOld": "touhou_ti/icon_sanae",
+    "idleVideoOld": "touhou_ti_video/vid_sanae"
+  },
+  {
+    "dataName": "CharImage143",
+    "portraitYoung": "touhou_ti/portrait_mayumi",
+    "iconYoung": "touhou_ti/icon_mayumi",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi",
+    "portraitOld": "touhou_ti/portrait_mayumi",
+    "iconOld": "touhou_ti/icon_mayumi",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi"
+  },
+  {
+    "dataName": "CharImage144",
+    "portraitYoung": "touhou_ti/portrait_kanako",
+    "iconYoung": "touhou_ti/icon_kanako",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako",
+    "portraitOld": "touhou_ti/portrait_kanako",
+    "iconOld": "touhou_ti/icon_kanako",
+    "idleVideoOld": "touhou_ti_video/vid_kanako"
+  },
+  {
+    "dataName": "CharImage145",
+    "portraitYoung": "touhou_ti/portrait_youki",
+    "iconYoung": "touhou_ti/icon_youki",
+    "idleVideoYoung": "touhou_ti_video/vid_youki",
+    "portraitOld": "touhou_ti/portrait_youki",
+    "iconOld": "touhou_ti/icon_youki",
+    "idleVideoOld": "touhou_ti_video/vid_youki"
+  },
+  {
+    "dataName": "CharImage146",
+    "portraitYoung": "touhou_ti/portrait_yuki",
+    "iconYoung": "touhou_ti/icon_yuki",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki",
+    "portraitOld": "touhou_ti/portrait_yuki",
+    "iconOld": "touhou_ti/icon_yuki",
+    "idleVideoOld": "touhou_ti_video/vid_yuki"
+  },
+  {
+    "dataName": "CharImage147",
+    "portraitYoung": "touhou_ti/portrait_aya",
+    "iconYoung": "touhou_ti/icon_aya",
+    "idleVideoYoung": "touhou_ti_video/vid_aya",
+    "portraitOld": "touhou_ti/portrait_aya",
+    "iconOld": "touhou_ti/icon_aya",
+    "idleVideoOld": "touhou_ti_video/vid_aya"
+  },
+  {
+    "dataName": "CharImage3",
+    "portraitYoung": "touhou_ti/portrait_momoyo",
+    "iconYoung": "touhou_ti/icon_momoyo",
+    "idleVideoYoung": "touhou_ti_video/vid_momoyo",
+    "portraitOld": "touhou_ti/portrait_momoyo",
+    "iconOld": "touhou_ti/icon_momoyo",
+    "idleVideoOld": "touhou_ti_video/vid_momoyo"
+  },
+  {
+    "dataName": "CharImage16",
+    "portraitYoung": "touhou_ti/portrait_shou",
+    "iconYoung": "touhou_ti/icon_shou",
+    "idleVideoYoung": "touhou_ti_video/vid_shou",
+    "portraitOld": "touhou_ti/portrait_shou",
+    "iconOld": "touhou_ti/icon_shou",
+    "idleVideoOld": "touhou_ti_video/vid_shou"
+  },
+  {
+    "dataName": "CharImage28",
+    "portraitYoung": "touhou_ti/portrait_momiji",
+    "iconYoung": "touhou_ti/icon_momiji",
+    "idleVideoYoung": "touhou_ti_video/vid_momiji",
+    "portraitOld": "touhou_ti/portrait_momiji",
+    "iconOld": "touhou_ti/icon_momiji",
+    "idleVideoOld": "touhou_ti_video/vid_momiji"
+  },
+  {
+    "dataName": "CharImage37",
+    "portraitYoung": "touhou_ti/portrait_koishi_b",
+    "iconYoung": "touhou_ti/icon_koishi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_koishi_b",
+    "portraitOld": "touhou_ti/portrait_koishi_b",
+    "iconOld": "touhou_ti/icon_koishi_b",
+    "idleVideoOld": "touhou_ti_video/vid_koishi_b"
+  },
+  {
+    "dataName": "CharImage48",
+    "portraitYoung": "touhou_ti/portrait_momiji",
+    "iconYoung": "touhou_ti/icon_momiji",
+    "idleVideoYoung": "touhou_ti_video/vid_momiji",
+    "portraitOld": "touhou_ti/portrait_momiji",
+    "iconOld": "touhou_ti/icon_momiji",
+    "idleVideoOld": "touhou_ti_video/vid_momiji"
+  },
+  {
+    "dataName": "SubmitLeader01",
+    "portraitYoung": "touhou_ti/portrait_yukari",
+    "iconYoung": "touhou_ti/icon_yukari",
+    "idleVideoYoung": "touhou_ti_video/vid_yukari",
+    "portraitOld": "touhou_ti/portrait_yukari",
+    "iconOld": "touhou_ti/icon_yukari",
+    "idleVideoOld": "touhou_ti_video/vid_yukari"
+  },
+  {
+    "dataName": "CharImage61",
+    "portraitYoung": "touhou_ti/portrait_koakuma",
+    "iconYoung": "touhou_ti/icon_koakuma",
+    "idleVideoYoung": "touhou_ti_video/vid_koakuma",
+    "portraitOld": "touhou_ti/portrait_koakuma",
+    "iconOld": "touhou_ti/icon_koakuma",
+    "idleVideoOld": "touhou_ti_video/vid_koakuma"
+  },
+  {
+    "dataName": "CharImage91",
+    "portraitYoung": "touhou_ti/portrait_wriggle",
+    "iconYoung": "touhou_ti/icon_wriggle",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle",
+    "portraitOld": "touhou_ti/portrait_wriggle",
+    "iconOld": "touhou_ti/icon_wriggle",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle"
+  },
+  {
+    "dataName": "CharImage161",
+    "portraitYoung": "touhou_ti/portrait_daiyousei_b",
+    "iconYoung": "touhou_ti/icon_daiyousei_b",
+    "idleVideoYoung": "touhou_ti_video/vid_daiyousei_b",
+    "portraitOld": "touhou_ti/portrait_daiyousei_b",
+    "iconOld": "touhou_ti/icon_daiyousei_b",
+    "idleVideoOld": "touhou_ti_video/vid_daiyousei_b"
+  },
+  {
+    "dataName": "CharImage162",
+    "portraitYoung": "touhou_ti/portrait_shinki_b",
+    "iconYoung": "touhou_ti/icon_shinki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shinki_b",
+    "portraitOld": "touhou_ti/portrait_shinki_b",
+    "iconOld": "touhou_ti/icon_shinki_b",
+    "idleVideoOld": "touhou_ti_video/vid_shinki_b"
+  },
+  {
+    "dataName": "CharImage163",
+    "portraitYoung": "touhou_ti/portrait_lily",
+    "iconYoung": "touhou_ti/icon_lily",
+    "idleVideoYoung": "touhou_ti_video/vid_lily",
+    "portraitOld": "touhou_ti/portrait_lily",
+    "iconOld": "touhou_ti/icon_lily",
+    "idleVideoOld": "touhou_ti_video/vid_lily"
+  },
+  {
+    "dataName": "CharImage164",
+    "portraitYoung": "touhou_ti/portrait_byakuren",
+    "iconYoung": "touhou_ti/icon_byakuren",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren",
+    "portraitOld": "touhou_ti/portrait_byakuren",
+    "iconOld": "touhou_ti/icon_byakuren",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren"
+  },
+  {
+    "dataName": "CharImage165",
+    "portraitYoung": "touhou_ti/portrait_nue_b",
+    "iconYoung": "touhou_ti/icon_nue_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nue_b",
+    "portraitOld": "touhou_ti/portrait_nue_b",
+    "iconOld": "touhou_ti/icon_nue_b",
+    "idleVideoOld": "touhou_ti_video/vid_nue_b"
+  },
+  {
+    "dataName": "CharImage166",
+    "portraitYoung": "touhou_ti/portrait_sannyo_b",
+    "iconYoung": "touhou_ti/icon_sannyo_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo_b",
+    "portraitOld": "touhou_ti/portrait_sannyo_b",
+    "iconOld": "touhou_ti/icon_sannyo_b",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo_b"
+  },
+  {
+    "dataName": "CharImage167",
+    "portraitYoung": "touhou_ti/portrait_miyoi_b",
+    "iconYoung": "touhou_ti/icon_miyoi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_miyoi_b",
+    "portraitOld": "touhou_ti/portrait_miyoi_b",
+    "iconOld": "touhou_ti/icon_miyoi_b",
+    "idleVideoOld": "touhou_ti_video/vid_miyoi_b"
+  },
+  {
+    "dataName": "CharImage168",
+    "portraitYoung": "touhou_ti/portrait_suwako_alt",
+    "iconYoung": "touhou_ti/icon_suwako_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako_alt",
+    "portraitOld": "touhou_ti/portrait_suwako_alt",
+    "iconOld": "touhou_ti/icon_suwako_alt",
+    "idleVideoOld": "touhou_ti_video/vid_suwako_alt"
+  },
+  {
+    "dataName": "CharImage29",
+    "portraitYoung": "touhou_ti/portrait_sunny",
+    "iconYoung": "touhou_ti/icon_sunny",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny",
+    "portraitOld": "touhou_ti/portrait_sunny",
+    "iconOld": "touhou_ti/icon_sunny",
+    "idleVideoOld": "touhou_ti_video/vid_sunny"
+  },
+  {
+    "dataName": "CharImage50",
+    "portraitYoung": "touhou_ti/portrait_yuki_b",
+    "iconYoung": "touhou_ti/icon_yuki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki_b",
+    "portraitOld": "touhou_ti/portrait_yuki_b",
+    "iconOld": "touhou_ti/icon_yuki_b",
+    "idleVideoOld": "touhou_ti_video/vid_yuki_b"
+  },
+  {
+    "dataName": "CharImage62",
+    "portraitYoung": "touhou_ti/portrait_renko",
+    "iconYoung": "touhou_ti/icon_renko",
+    "idleVideoYoung": "touhou_ti_video/vid_renko",
+    "portraitOld": "touhou_ti/portrait_renko",
+    "iconOld": "touhou_ti/icon_renko",
+    "idleVideoOld": "touhou_ti_video/vid_renko"
+  },
+  {
+    "dataName": "CharImage75",
+    "portraitYoung": "touhou_ti/portrait_luna",
+    "iconYoung": "touhou_ti/icon_luna",
+    "idleVideoYoung": "touhou_ti_video/vid_luna",
+    "portraitOld": "touhou_ti/portrait_luna",
+    "iconOld": "touhou_ti/icon_luna",
+    "idleVideoOld": "touhou_ti_video/vid_luna"
+  },
+  {
+    "dataName": "CharImage181",
+    "portraitYoung": "touhou_ti/portrait_star",
+    "iconYoung": "touhou_ti/icon_star",
+    "idleVideoYoung": "touhou_ti_video/vid_star",
+    "portraitOld": "touhou_ti/portrait_star",
+    "iconOld": "touhou_ti/icon_star",
+    "idleVideoOld": "touhou_ti_video/vid_star"
+  },
+  {
+    "dataName": "CharImage182",
+    "portraitYoung": "touhou_ti/portrait_mystia",
+    "iconYoung": "touhou_ti/icon_mystia",
+    "idleVideoYoung": "touhou_ti_video/vid_mystia",
+    "portraitOld": "touhou_ti/portrait_mystia",
+    "iconOld": "touhou_ti/icon_mystia",
+    "idleVideoOld": "touhou_ti_video/vid_mystia"
+  },
+  {
+    "dataName": "CharImage183",
+    "portraitYoung": "touhou_ti/portrait_kosuzu",
+    "iconYoung": "touhou_ti/icon_kosuzu",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu",
+    "portraitOld": "touhou_ti/portrait_kosuzu",
+    "iconOld": "touhou_ti/icon_kosuzu",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu"
+  },
+  {
+    "dataName": "CharImage184",
+    "portraitYoung": "touhou_ti/portrait_eiki",
+    "iconYoung": "touhou_ti/icon_eiki",
+    "idleVideoYoung": "touhou_ti_video/vid_eiki",
+    "portraitOld": "touhou_ti/portrait_eiki",
+    "iconOld": "touhou_ti/icon_eiki",
+    "idleVideoOld": "touhou_ti_video/vid_eiki"
+  },
+  {
+    "dataName": "CharImage185",
+    "portraitYoung": "touhou_ti/portrait_youmu",
+    "iconYoung": "touhou_ti/icon_youmu",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu",
+    "portraitOld": "touhou_ti/portrait_youmu",
+    "iconOld": "touhou_ti/icon_youmu",
+    "idleVideoOld": "touhou_ti_video/vid_youmu"
+  },
+  {
+    "dataName": "CharImage59",
+    "portraitYoung": "touhou_ti/portrait_clownpiece_b",
+    "iconYoung": "touhou_ti/icon_clownpiece_b",
+    "idleVideoYoung": "touhou_ti_video/vid_clownpiece_b",
+    "portraitOld": "touhou_ti/portrait_clownpiece_b",
+    "iconOld": "touhou_ti/icon_clownpiece_b",
+    "idleVideoOld": "touhou_ti_video/vid_clownpiece_b"
+  },
+  {
+    "dataName": "CharImage195",
+    "portraitYoung": "touhou_ti/portrait_kyouko",
+    "iconYoung": "touhou_ti/icon_kyouko",
+    "idleVideoYoung": "touhou_ti_video/vid_kyouko",
+    "portraitOld": "touhou_ti/portrait_kyouko",
+    "iconOld": "touhou_ti/icon_kyouko",
+    "idleVideoOld": "touhou_ti_video/vid_kyouko"
+  },
+  {
+    "dataName": "HydraImage01",
+    "portraitYoung": "touhou_ti/portrait_flandre",
+    "iconYoung": "touhou_ti/icon_flandre",
+    "idleVideoYoung": "touhou_ti_video/vid_flandre",
+    "portraitOld": "touhou_ti/portrait_flandre",
+    "iconOld": "touhou_ti/icon_flandre",
+    "idleVideoOld": "touhou_ti_video/vid_flandre"
+  },
+  {
+    "dataName": "HydraImage02",
+    "portraitYoung": "touhou_ti/portrait_clownpiece",
+    "iconYoung": "touhou_ti/icon_clownpiece",
+    "idleVideoYoung": "touhou_ti_video/vid_clownpiece",
+    "portraitOld": "touhou_ti/portrait_clownpiece",
+    "iconOld": "touhou_ti/icon_clownpiece",
+    "idleVideoOld": "touhou_ti_video/vid_clownpiece"
+  },
+  {
+    "dataName": "HydraImage03",
+    "portraitYoung": "touhou_ti/portrait_nue",
+    "iconYoung": "touhou_ti/icon_nue",
+    "idleVideoYoung": "touhou_ti_video/vid_nue",
+    "portraitOld": "touhou_ti/portrait_nue",
+    "iconOld": "touhou_ti/icon_nue",
+    "idleVideoOld": "touhou_ti_video/vid_nue"
+  },
+  {
+    "dataName": "HydraImage04",
+    "portraitYoung": "touhou_ti/portrait_koishi",
+    "iconYoung": "touhou_ti/icon_koishi",
+    "idleVideoYoung": "touhou_ti_video/vid_koishi",
+    "portraitOld": "touhou_ti/portrait_koishi",
+    "iconOld": "touhou_ti/icon_koishi",
+    "idleVideoOld": "touhou_ti_video/vid_koishi"
+  },
+  {
+    "dataName": "HydraImage05",
+    "portraitYoung": "touhou_ti/portrait_satori",
+    "iconYoung": "touhou_ti/icon_satori",
+    "idleVideoYoung": "touhou_ti_video/vid_satori",
+    "portraitOld": "touhou_ti/portrait_satori",
+    "iconOld": "touhou_ti/icon_satori",
+    "idleVideoOld": "touhou_ti_video/vid_satori"
+  },
+  {
+    "dataName": "HydraImage06",
+    "portraitYoung": "touhou_ti/portrait_yachie",
+    "iconYoung": "touhou_ti/icon_yachie",
+    "idleVideoYoung": "touhou_ti_video/vid_yachie",
+    "portraitOld": "touhou_ti/portrait_yachie",
+    "iconOld": "touhou_ti/icon_yachie",
+    "idleVideoOld": "touhou_ti_video/vid_yachie"
+  },
+  {
+    "dataName": "HydraImage07",
+    "portraitYoung": "touhou_ti/portrait_shinki",
+    "iconYoung": "touhou_ti/icon_shinki",
+    "idleVideoYoung": "touhou_ti_video/vid_shinki",
+    "portraitOld": "touhou_ti/portrait_shinki",
+    "iconOld": "touhou_ti/icon_shinki",
+    "idleVideoOld": "touhou_ti_video/vid_shinki"
+  },
+  {
+    "dataName": "HydraImage08",
+    "portraitYoung": "touhou_ti/portrait_rumia",
+    "iconYoung": "touhou_ti/icon_rumia",
+    "idleVideoYoung": "touhou_ti_video/vid_rumia",
+    "portraitOld": "touhou_ti/portrait_rumia",
+    "iconOld": "touhou_ti/icon_rumia",
+    "idleVideoOld": "touhou_ti_video/vid_rumia"
+  },
+  {
+    "dataName": "HydraImage09",
+    "portraitYoung": "touhou_ti/portrait_rin",
+    "iconYoung": "touhou_ti/icon_rin",
+    "idleVideoYoung": "touhou_ti_video/vid_rin",
+    "portraitOld": "touhou_ti/portrait_rin",
+    "iconOld": "touhou_ti/icon_rin",
+    "idleVideoOld": "touhou_ti_video/vid_rin"
+  },
+  {
+    "dataName": "HydraImage10",
+    "portraitYoung": "touhou_ti/portrait_sekibanki",
+    "iconYoung": "touhou_ti/icon_sekibanki",
+    "idleVideoYoung": "touhou_ti_video/vid_sekibanki",
+    "portraitOld": "touhou_ti/portrait_sekibanki",
+    "iconOld": "touhou_ti/icon_sekibanki",
+    "idleVideoOld": "touhou_ti_video/vid_sekibanki"
+  },
+  {
+    "dataName": "HydraImage11",
+    "portraitYoung": "touhou_ti/portrait_medicine",
+    "iconYoung": "touhou_ti/icon_medicine",
+    "idleVideoYoung": "touhou_ti_video/vid_medicine",
+    "portraitOld": "touhou_ti/portrait_medicine",
+    "iconOld": "touhou_ti/icon_medicine",
+    "idleVideoOld": "touhou_ti_video/vid_medicine"
+  },
+  {
+    "dataName": "HydraImage12",
+    "portraitYoung": "touhou_ti/portrait_mai",
+    "iconYoung": "touhou_ti/icon_mai",
+    "idleVideoYoung": "touhou_ti_video/vid_mai",
+    "portraitOld": "touhou_ti/portrait_mai",
+    "iconOld": "touhou_ti/icon_mai",
+    "idleVideoOld": "touhou_ti_video/vid_mai"
+  },
+  {
+    "dataName": "HydraImage13",
+    "portraitYoung": "touhou_ti/portrait_lilyblack",
+    "iconYoung": "touhou_ti/icon_lilyblack",
+    "idleVideoYoung": "touhou_ti_video/vid_lilyblack",
+    "portraitOld": "touhou_ti/portrait_lilyblack",
+    "iconOld": "touhou_ti/icon_lilyblack",
+    "idleVideoOld": "touhou_ti_video/vid_lilyblack"
+  },
+  {
+    "dataName": "HydraImage14",
+    "portraitYoung": "touhou_ti/portrait_kagerou",
+    "iconYoung": "touhou_ti/icon_kagerou",
+    "idleVideoYoung": "touhou_ti_video/vid_kagerou",
+    "portraitOld": "touhou_ti/portrait_kagerou",
+    "iconOld": "touhou_ti/icon_kagerou",
+    "idleVideoOld": "touhou_ti_video/vid_kagerou"
+  },
+  {
+    "dataName": "HydraImage15",
+    "portraitYoung": "touhou_ti/portrait_shion",
+    "iconYoung": "touhou_ti/icon_shion",
+    "idleVideoYoung": "touhou_ti_video/vid_shion",
+    "portraitOld": "touhou_ti/portrait_shion",
+    "iconOld": "touhou_ti/icon_shion",
+    "idleVideoOld": "touhou_ti_video/vid_shion"
+  },
+  {
+    "dataName": "HydraImage16",
+    "portraitYoung": "touhou_ti/portrait_yumeko",
+    "iconYoung": "touhou_ti/icon_yumeko",
+    "idleVideoYoung": "touhou_ti_video/vid_yumeko",
+    "portraitOld": "touhou_ti/portrait_yumeko",
+    "iconOld": "touhou_ti/icon_yumeko",
+    "idleVideoOld": "touhou_ti_video/vid_yumeko"
+  },
+  {
+    "dataName": "HydraImage17",
+    "portraitYoung": "touhou_ti/portrait_tsukasa",
+    "iconYoung": "touhou_ti/icon_tsukasa",
+    "idleVideoYoung": "touhou_ti_video/vid_tsukasa",
+    "portraitOld": "touhou_ti/portrait_tsukasa",
+    "iconOld": "touhou_ti/icon_tsukasa",
+    "idleVideoOld": "touhou_ti_video/vid_tsukasa"
+  },
+  {
+    "dataName": "HydraImage18",
+    "portraitYoung": "touhou_ti/portrait_miyoi",
+    "iconYoung": "touhou_ti/icon_miyoi",
+    "idleVideoYoung": "touhou_ti_video/vid_miyoi",
+    "portraitOld": "touhou_ti/portrait_miyoi",
+    "iconOld": "touhou_ti/icon_miyoi",
+    "idleVideoOld": "touhou_ti_video/vid_miyoi"
+  },
+  {
+    "dataName": "CharImage220",
+    "portraitYoung": "touhou_ti/portrait_daiyousei",
+    "iconYoung": "touhou_ti/icon_daiyousei",
+    "idleVideoYoung": "touhou_ti_video/vid_daiyousei",
+    "portraitOld": "touhou_ti/portrait_daiyousei",
+    "iconOld": "touhou_ti/icon_daiyousei",
+    "idleVideoOld": "touhou_ti_video/vid_daiyousei"
+  },
+  {
+    "dataName": "CharImage227",
+    "portraitYoung": "touhou_ti/portrait_ichirin",
+    "iconYoung": "touhou_ti/icon_ichirin",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin",
+    "portraitOld": "touhou_ti/portrait_ichirin",
+    "iconOld": "touhou_ti/icon_ichirin",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin"
+  },
+  {
+    "dataName": "CharImage205",
+    "portraitYoung": "touhou_ti/portrait_orange",
+    "iconYoung": "touhou_ti/icon_orange",
+    "idleVideoYoung": "touhou_ti_video/vid_orange",
+    "portraitOld": "touhou_ti/portrait_orange",
+    "iconOld": "touhou_ti/icon_orange",
+    "idleVideoOld": "touhou_ti_video/vid_orange"
+  },
+  {
+    "dataName": "CharImage225",
+    "portraitYoung": "touhou_ti/portrait_mayumi",
+    "iconYoung": "touhou_ti/icon_mayumi",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi",
+    "portraitOld": "touhou_ti/portrait_mayumi",
+    "iconOld": "touhou_ti/icon_mayumi",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi"
+  },
+  {
+    "dataName": "CharImage213",
+    "portraitYoung": "touhou_ti/portrait_youki",
+    "iconYoung": "touhou_ti/icon_youki",
+    "idleVideoYoung": "touhou_ti_video/vid_youki",
+    "portraitOld": "touhou_ti/portrait_youki",
+    "iconOld": "touhou_ti/icon_youki",
+    "idleVideoOld": "touhou_ti_video/vid_youki"
+  },
+  {
+    "dataName": "CharImage199",
+    "portraitYoung": "touhou_ti/portrait_yuki",
+    "iconYoung": "touhou_ti/icon_yuki",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki",
+    "portraitOld": "touhou_ti/portrait_yuki",
+    "iconOld": "touhou_ti/icon_yuki",
+    "idleVideoOld": "touhou_ti_video/vid_yuki"
+  },
+  {
+    "dataName": "CharImage217",
+    "portraitYoung": "touhou_ti/portrait_wriggle",
+    "iconYoung": "touhou_ti/icon_wriggle",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle",
+    "portraitOld": "touhou_ti/portrait_wriggle",
+    "iconOld": "touhou_ti/icon_wriggle",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle"
+  },
+  {
+    "dataName": "CharImage210",
+    "portraitYoung": "touhou_ti/portrait_lily",
+    "iconYoung": "touhou_ti/icon_lily",
+    "idleVideoYoung": "touhou_ti_video/vid_lily",
+    "portraitOld": "touhou_ti/portrait_lily",
+    "iconOld": "touhou_ti/icon_lily",
+    "idleVideoOld": "touhou_ti_video/vid_lily"
+  },
+  {
+    "dataName": "CharImage204",
+    "portraitYoung": "touhou_ti/portrait_luna",
+    "iconYoung": "touhou_ti/icon_luna",
+    "idleVideoYoung": "touhou_ti_video/vid_luna",
+    "portraitOld": "touhou_ti/portrait_luna",
+    "iconOld": "touhou_ti/icon_luna",
+    "idleVideoOld": "touhou_ti_video/vid_luna"
+  },
+  {
+    "dataName": "CharImage214",
+    "portraitYoung": "touhou_ti/portrait_mystia",
+    "iconYoung": "touhou_ti/icon_mystia",
+    "idleVideoYoung": "touhou_ti_video/vid_mystia",
+    "portraitOld": "touhou_ti/portrait_mystia",
+    "iconOld": "touhou_ti/icon_mystia",
+    "idleVideoOld": "touhou_ti_video/vid_mystia"
+  },
+  {
+    "dataName": "CharImage203",
+    "portraitYoung": "touhou_ti/portrait_kyouko",
+    "iconYoung": "touhou_ti/icon_kyouko",
+    "idleVideoYoung": "touhou_ti_video/vid_kyouko",
+    "portraitOld": "touhou_ti/portrait_kyouko",
+    "iconOld": "touhou_ti/icon_kyouko",
+    "idleVideoOld": "touhou_ti_video/vid_kyouko"
+  },
+  {
+    "dataName": "CharImage221",
+    "portraitYoung": "touhou_ti/portrait_nazrin",
+    "iconYoung": "touhou_ti/icon_nazrin",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin",
+    "portraitOld": "touhou_ti/portrait_nazrin",
+    "iconOld": "touhou_ti/icon_nazrin",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin"
+  },
+  {
+    "dataName": "CharImage202",
+    "portraitYoung": "touhou_ti/portrait_iku",
+    "iconYoung": "touhou_ti/icon_iku",
+    "idleVideoYoung": "touhou_ti_video/vid_iku",
+    "portraitOld": "touhou_ti/portrait_iku",
+    "iconOld": "touhou_ti/icon_iku",
+    "idleVideoOld": "touhou_ti_video/vid_iku"
+  },
+  {
+    "dataName": "CharImage200",
+    "portraitYoung": "touhou_ti/portrait_kikuri",
+    "iconYoung": "touhou_ti/icon_kikuri",
+    "idleVideoYoung": "touhou_ti_video/vid_kikuri",
+    "portraitOld": "touhou_ti/portrait_kikuri",
+    "iconOld": "touhou_ti/icon_kikuri",
+    "idleVideoOld": "touhou_ti_video/vid_kikuri"
+  },
+  {
+    "dataName": "CharImage208",
+    "portraitYoung": "touhou_ti/portrait_shinmyoumaru",
+    "iconYoung": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoYoung": "touhou_ti_video/vid_shinmyoumaru",
+    "portraitOld": "touhou_ti/portrait_shinmyoumaru",
+    "iconOld": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoOld": "touhou_ti_video/vid_shinmyoumaru"
+  },
+  {
+    "dataName": "CharImage212",
+    "portraitYoung": "touhou_ti/portrait_kogasa",
+    "iconYoung": "touhou_ti/icon_kogasa",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa",
+    "portraitOld": "touhou_ti/portrait_kogasa",
+    "iconOld": "touhou_ti/icon_kogasa",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa"
+  },
+  {
+    "dataName": "CharImage215",
+    "portraitYoung": "touhou_ti/portrait_parsee",
+    "iconYoung": "touhou_ti/icon_parsee",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee",
+    "portraitOld": "touhou_ti/portrait_parsee",
+    "iconOld": "touhou_ti/icon_parsee",
+    "idleVideoOld": "touhou_ti_video/vid_parsee"
+  },
+  {
+    "dataName": "CharImage224",
+    "portraitYoung": "touhou_ti/portrait_reisen",
+    "iconYoung": "touhou_ti/icon_reisen",
+    "idleVideoYoung": "touhou_ti_video/vid_reisen",
+    "portraitOld": "touhou_ti/portrait_reisen",
+    "iconOld": "touhou_ti/icon_reisen",
+    "idleVideoOld": "touhou_ti_video/vid_reisen"
+  },
+  {
+    "dataName": "CharImage201",
+    "portraitYoung": "touhou_ti/portrait_maribel",
+    "iconYoung": "touhou_ti/icon_maribel",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel",
+    "portraitOld": "touhou_ti/portrait_maribel",
+    "iconOld": "touhou_ti/icon_maribel",
+    "idleVideoOld": "touhou_ti_video/vid_maribel"
+  },
+  {
+    "dataName": "CharImage198",
+    "portraitYoung": "touhou_ti/portrait_cirno",
+    "iconYoung": "touhou_ti/icon_cirno",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno",
+    "portraitOld": "touhou_ti/portrait_cirno",
+    "iconOld": "touhou_ti/icon_cirno",
+    "idleVideoOld": "touhou_ti_video/vid_cirno"
+  },
+  {
+    "dataName": "CharImage216",
+    "portraitYoung": "touhou_ti/portrait_iku_b",
+    "iconYoung": "touhou_ti/icon_iku_b",
+    "idleVideoYoung": "touhou_ti_video/vid_iku_b",
+    "portraitOld": "touhou_ti/portrait_iku_b",
+    "iconOld": "touhou_ti/icon_iku_b",
+    "idleVideoOld": "touhou_ti_video/vid_iku_b"
+  },
+  {
+    "dataName": "CharImage209",
+    "portraitYoung": "touhou_ti/portrait_maribel_b",
+    "iconYoung": "touhou_ti/icon_maribel_b",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel_b",
+    "portraitOld": "touhou_ti/portrait_maribel_b",
+    "iconOld": "touhou_ti/icon_maribel_b",
+    "idleVideoOld": "touhou_ti_video/vid_maribel_b"
+  },
+  {
+    "dataName": "CharImage223",
+    "portraitYoung": "touhou_ti/portrait_yachie_b",
+    "iconYoung": "touhou_ti/icon_yachie_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yachie_b",
+    "portraitOld": "touhou_ti/portrait_yachie_b",
+    "iconOld": "touhou_ti/icon_yachie_b",
+    "idleVideoOld": "touhou_ti_video/vid_yachie_b"
+  },
+  {
+    "dataName": "CharImage211",
+    "portraitYoung": "touhou_ti/portrait_tenshi_b",
+    "iconYoung": "touhou_ti/icon_tenshi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi_b",
+    "portraitOld": "touhou_ti/portrait_tenshi_b",
+    "iconOld": "touhou_ti/icon_tenshi_b",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi_b"
+  },
+  {
+    "dataName": "CharImage207",
+    "portraitYoung": "touhou_ti/portrait_kanako_b",
+    "iconYoung": "touhou_ti/icon_kanako_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako_b",
+    "portraitOld": "touhou_ti/portrait_kanako_b",
+    "iconOld": "touhou_ti/icon_kanako_b",
+    "idleVideoOld": "touhou_ti_video/vid_kanako_b"
+  },
+  {
+    "dataName": "CharImage228",
+    "portraitYoung": "touhou_ti/portrait_nitori_b",
+    "iconYoung": "touhou_ti/icon_nitori_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori_b",
+    "portraitOld": "touhou_ti/portrait_nitori_b",
+    "iconOld": "touhou_ti/icon_nitori_b",
+    "idleVideoOld": "touhou_ti_video/vid_nitori_b"
+  },
+  {
+    "dataName": "CharImage229",
+    "portraitYoung": "touhou_ti/portrait_kogasa_b",
+    "iconYoung": "touhou_ti/icon_kogasa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa_b",
+    "portraitOld": "touhou_ti/portrait_kogasa_b",
+    "iconOld": "touhou_ti/icon_kogasa_b",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa_b"
+  },
+  {
+    "dataName": "CharImage222",
+    "portraitYoung": "touhou_ti/portrait_wriggle_b",
+    "iconYoung": "touhou_ti/icon_wriggle_b",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle_b",
+    "portraitOld": "touhou_ti/portrait_wriggle_b",
+    "iconOld": "touhou_ti/icon_wriggle_b",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle_b"
+  },
+  {
+    "dataName": "CharImage206",
+    "portraitYoung": "touhou_ti/portrait_star_b",
+    "iconYoung": "touhou_ti/icon_star_b",
+    "idleVideoYoung": "touhou_ti_video/vid_star_b",
+    "portraitOld": "touhou_ti/portrait_star_b",
+    "iconOld": "touhou_ti/icon_star_b",
+    "idleVideoOld": "touhou_ti_video/vid_star_b"
+  },
+  {
+    "dataName": "CharImage218",
+    "portraitYoung": "touhou_ti/portrait_shion_b",
+    "iconYoung": "touhou_ti/icon_shion_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shion_b",
+    "portraitOld": "touhou_ti/portrait_shion_b",
+    "iconOld": "touhou_ti/icon_shion_b",
+    "idleVideoOld": "touhou_ti_video/vid_shion_b"
+  },
+  {
+    "dataName": "CharImage219",
+    "portraitYoung": "touhou_ti/portrait_joon_b",
+    "iconYoung": "touhou_ti/icon_joon_b",
+    "idleVideoYoung": "touhou_ti_video/vid_joon_b",
+    "portraitOld": "touhou_ti/portrait_joon_b",
+    "iconOld": "touhou_ti/icon_joon_b",
+    "idleVideoOld": "touhou_ti_video/vid_joon_b"
+  },
+  {
+    "dataName": "CharImage226",
+    "portraitYoung": "touhou_ti/portrait_yumeko_b",
+    "iconYoung": "touhou_ti/icon_yumeko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yumeko_b",
+    "portraitOld": "touhou_ti/portrait_yumeko_b",
+    "iconOld": "touhou_ti/icon_yumeko_b",
+    "idleVideoOld": "touhou_ti_video/vid_yumeko_b"
+  },
+  {
+    "dataName": "CharImage4",
+    "portraitYoung": "touhou_ti/portrait_ran",
+    "iconYoung": "touhou_ti/icon_ran",
+    "idleVideoYoung": "touhou_ti_video/vid_ran",
+    "portraitOld": "touhou_ti/portrait_ran",
+    "iconOld": "touhou_ti/icon_ran",
+    "idleVideoOld": "touhou_ti_video/vid_ran"
+  },
+  {
+    "dataName": "CharImage8",
+    "portraitYoung": "touhou_ti/portrait_alice",
+    "iconYoung": "touhou_ti/icon_alice",
+    "idleVideoYoung": "touhou_ti_video/vid_alice",
+    "portraitOld": "touhou_ti/portrait_alice",
+    "iconOld": "touhou_ti/icon_alice",
+    "idleVideoOld": "touhou_ti_video/vid_alice"
+  },
+  {
+    "dataName": "CharImage9",
+    "portraitYoung": "touhou_ti/portrait_kokoro",
+    "iconYoung": "touhou_ti/icon_kokoro",
+    "idleVideoYoung": "touhou_ti_video/vid_kokoro",
+    "portraitOld": "touhou_ti/portrait_kokoro",
+    "iconOld": "touhou_ti/icon_kokoro",
+    "idleVideoOld": "touhou_ti_video/vid_kokoro"
+  },
+  {
+    "dataName": "CharImage20",
+    "portraitYoung": "touhou_ti/portrait_nazrin",
+    "iconYoung": "touhou_ti/icon_nazrin",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin",
+    "portraitOld": "touhou_ti/portrait_nazrin",
+    "iconOld": "touhou_ti/icon_nazrin",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin"
+  },
+  {
+    "dataName": "CharImage30",
+    "portraitYoung": "touhou_ti/portrait_iku",
+    "iconYoung": "touhou_ti/icon_iku",
+    "idleVideoYoung": "touhou_ti_video/vid_iku",
+    "portraitOld": "touhou_ti/portrait_iku",
+    "iconOld": "touhou_ti/icon_iku",
+    "idleVideoOld": "touhou_ti_video/vid_iku"
+  },
+  {
+    "dataName": "CharImage31",
+    "portraitYoung": "touhou_ti/portrait_nitori",
+    "iconYoung": "touhou_ti/icon_nitori",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori",
+    "portraitOld": "touhou_ti/portrait_nitori",
+    "iconOld": "touhou_ti/icon_nitori",
+    "idleVideoOld": "touhou_ti_video/vid_nitori"
+  },
+  {
+    "dataName": "CharImage41",
+    "portraitYoung": "touhou_ti/portrait_ran",
+    "iconYoung": "touhou_ti/icon_ran",
+    "idleVideoYoung": "touhou_ti_video/vid_ran",
+    "portraitOld": "touhou_ti/portrait_ran",
+    "iconOld": "touhou_ti/icon_ran",
+    "idleVideoOld": "touhou_ti_video/vid_ran"
+  },
+  {
+    "dataName": "CharImage233",
+    "portraitYoung": "touhou_ti/portrait_kikuri",
+    "iconYoung": "touhou_ti/icon_kikuri",
+    "idleVideoYoung": "touhou_ti_video/vid_kikuri",
+    "portraitOld": "touhou_ti/portrait_kikuri",
+    "iconOld": "touhou_ti/icon_kikuri",
+    "idleVideoOld": "touhou_ti_video/vid_kikuri"
+  },
+  {
+    "dataName": "CharImage51",
+    "portraitYoung": "touhou_ti/portrait_shinmyoumaru",
+    "iconYoung": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoYoung": "touhou_ti_video/vid_shinmyoumaru",
+    "portraitOld": "touhou_ti/portrait_shinmyoumaru",
+    "iconOld": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoOld": "touhou_ti_video/vid_shinmyoumaru"
+  },
+  {
+    "dataName": "CharImage65",
+    "portraitYoung": "touhou_ti/portrait_sakuya",
+    "iconYoung": "touhou_ti/icon_sakuya",
+    "idleVideoYoung": "touhou_ti_video/vid_sakuya",
+    "portraitOld": "touhou_ti/portrait_sakuya",
+    "iconOld": "touhou_ti/icon_sakuya",
+    "idleVideoOld": "touhou_ti_video/vid_sakuya"
+  },
+  {
+    "dataName": "CharImage77",
+    "portraitYoung": "touhou_ti/portrait_kogasa",
+    "iconYoung": "touhou_ti/icon_kogasa",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa",
+    "portraitOld": "touhou_ti/portrait_kogasa",
+    "iconOld": "touhou_ti/icon_kogasa",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa"
+  },
+  {
+    "dataName": "CharImage83",
+    "portraitYoung": "touhou_ti/portrait_parsee",
+    "iconYoung": "touhou_ti/icon_parsee",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee",
+    "portraitOld": "touhou_ti/portrait_parsee",
+    "iconOld": "touhou_ti/icon_parsee",
+    "idleVideoOld": "touhou_ti_video/vid_parsee"
+  },
+  {
+    "dataName": "CharImage92",
+    "portraitYoung": "touhou_ti/portrait_kyouko_b",
+    "iconYoung": "touhou_ti/icon_kyouko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kyouko_b",
+    "portraitOld": "touhou_ti/portrait_kyouko_b",
+    "iconOld": "touhou_ti/icon_kyouko_b",
+    "idleVideoOld": "touhou_ti_video/vid_kyouko_b"
+  },
+  {
+    "dataName": "CharImage93",
+    "portraitYoung": "touhou_ti/portrait_reisen",
+    "iconYoung": "touhou_ti/icon_reisen",
+    "idleVideoYoung": "touhou_ti_video/vid_reisen",
+    "portraitOld": "touhou_ti/portrait_reisen",
+    "iconOld": "touhou_ti/icon_reisen",
+    "idleVideoOld": "touhou_ti_video/vid_reisen"
+  },
+  {
+    "dataName": "CharImage94",
+    "portraitYoung": "touhou_ti/portrait_momoyo",
+    "iconYoung": "touhou_ti/icon_momoyo",
+    "idleVideoYoung": "touhou_ti_video/vid_momoyo",
+    "portraitOld": "touhou_ti/portrait_momoyo",
+    "iconOld": "touhou_ti/icon_momoyo",
+    "idleVideoOld": "touhou_ti_video/vid_momoyo"
+  },
+  {
+    "dataName": "CharImage95",
+    "portraitYoung": "touhou_ti/portrait_hina",
+    "iconYoung": "touhou_ti/icon_hina",
+    "idleVideoYoung": "touhou_ti_video/vid_hina",
+    "portraitOld": "touhou_ti/portrait_hina",
+    "iconOld": "touhou_ti/icon_hina",
+    "idleVideoOld": "touhou_ti_video/vid_hina"
+  },
+  {
+    "dataName": "CharImage96",
+    "portraitYoung": "touhou_ti/portrait_maribel",
+    "iconYoung": "touhou_ti/icon_maribel",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel",
+    "portraitOld": "touhou_ti/portrait_maribel",
+    "iconOld": "touhou_ti/icon_maribel",
+    "idleVideoOld": "touhou_ti_video/vid_maribel"
+  },
+  {
+    "dataName": "CharImage97",
+    "portraitYoung": "touhou_ti/portrait_cirno",
+    "iconYoung": "touhou_ti/icon_cirno",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno",
+    "portraitOld": "touhou_ti/portrait_cirno",
+    "iconOld": "touhou_ti/icon_cirno",
+    "idleVideoOld": "touhou_ti_video/vid_cirno"
+  },
+  {
+    "dataName": "CharImage98",
+    "portraitYoung": "touhou_ti/portrait_mamizou",
+    "iconYoung": "touhou_ti/icon_mamizou",
+    "idleVideoYoung": "touhou_ti_video/vid_mamizou",
+    "portraitOld": "touhou_ti/portrait_mamizou",
+    "iconOld": "touhou_ti/icon_mamizou",
+    "idleVideoOld": "touhou_ti_video/vid_mamizou"
+  },
+  {
+    "dataName": "CharImage99",
+    "portraitYoung": "touhou_ti/portrait_iku_b",
+    "iconYoung": "touhou_ti/icon_iku_b",
+    "idleVideoYoung": "touhou_ti_video/vid_iku_b",
+    "portraitOld": "touhou_ti/portrait_iku_b",
+    "iconOld": "touhou_ti/icon_iku_b",
+    "idleVideoOld": "touhou_ti_video/vid_iku_b"
+  },
+  {
+    "dataName": "CharImage100",
+    "portraitYoung": "touhou_ti/portrait_maribel_b",
+    "iconYoung": "touhou_ti/icon_maribel_b",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel_b",
+    "portraitOld": "touhou_ti/portrait_maribel_b",
+    "iconOld": "touhou_ti/icon_maribel_b",
+    "idleVideoOld": "touhou_ti_video/vid_maribel_b"
+  },
+  {
+    "dataName": "CharImage5",
+    "portraitYoung": "touhou_ti/portrait_sanae_b",
+    "iconYoung": "touhou_ti/icon_sanae_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_b",
+    "portraitOld": "touhou_ti/portrait_sanae_b",
+    "iconOld": "touhou_ti/icon_sanae_b",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_b"
+  },
+  {
+    "dataName": "CharImage10",
+    "portraitYoung": "touhou_ti/portrait_tokiko_b",
+    "iconYoung": "touhou_ti/icon_tokiko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko_b",
+    "portraitOld": "touhou_ti/portrait_tokiko_b",
+    "iconOld": "touhou_ti/icon_tokiko_b",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko_b"
+  },
+  {
+    "dataName": "CharImage11",
+    "portraitYoung": "touhou_ti/portrait_youmu",
+    "iconYoung": "touhou_ti/icon_youmu",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu",
+    "portraitOld": "touhou_ti/portrait_youmu",
+    "iconOld": "touhou_ti/icon_youmu",
+    "idleVideoOld": "touhou_ti_video/vid_youmu"
+  },
+  {
+    "dataName": "CharImage12",
+    "portraitYoung": "touhou_ti/portrait_ichirin_b",
+    "iconYoung": "touhou_ti/icon_ichirin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin_b",
+    "portraitOld": "touhou_ti/portrait_ichirin_b",
+    "iconOld": "touhou_ti/icon_ichirin_b",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin_b"
+  },
+  {
+    "dataName": "CharImage22",
+    "portraitYoung": "touhou_ti/portrait_yachie_b",
+    "iconYoung": "touhou_ti/icon_yachie_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yachie_b",
+    "portraitOld": "touhou_ti/portrait_yachie_b",
+    "iconOld": "touhou_ti/icon_yachie_b",
+    "idleVideoOld": "touhou_ti_video/vid_yachie_b"
+  },
+  {
+    "dataName": "CharImage23",
+    "portraitYoung": "touhou_ti/portrait_kokoro",
+    "iconYoung": "touhou_ti/icon_kokoro",
+    "idleVideoYoung": "touhou_ti_video/vid_kokoro",
+    "portraitOld": "touhou_ti/portrait_kokoro",
+    "iconOld": "touhou_ti/icon_kokoro",
+    "idleVideoOld": "touhou_ti_video/vid_kokoro"
+  },
+  {
+    "dataName": "CharImage33",
+    "portraitYoung": "touhou_ti/portrait_suwako",
+    "iconYoung": "touhou_ti/icon_suwako",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako",
+    "portraitOld": "touhou_ti/portrait_suwako",
+    "iconOld": "touhou_ti/icon_suwako",
+    "idleVideoOld": "touhou_ti_video/vid_suwako"
+  },
+  {
+    "dataName": "CharImage34",
+    "portraitYoung": "touhou_ti/portrait_kosuzu_b",
+    "iconYoung": "touhou_ti/icon_kosuzu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu_b",
+    "portraitOld": "touhou_ti/portrait_kosuzu_b",
+    "iconOld": "touhou_ti/icon_kosuzu_b",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu_b"
+  },
+  {
+    "dataName": "CharImage43",
+    "portraitYoung": "touhou_ti/portrait_tenshi_b",
+    "iconYoung": "touhou_ti/icon_tenshi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi_b",
+    "portraitOld": "touhou_ti/portrait_tenshi_b",
+    "iconOld": "touhou_ti/icon_tenshi_b",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi_b"
+  },
+  {
+    "dataName": "CharImage44",
+    "portraitYoung": "touhou_ti/portrait_kagerou_b",
+    "iconYoung": "touhou_ti/icon_kagerou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kagerou_b",
+    "portraitOld": "touhou_ti/portrait_kagerou_b",
+    "iconOld": "touhou_ti/icon_kagerou_b",
+    "idleVideoOld": "touhou_ti_video/vid_kagerou_b"
+  },
+  {
+    "dataName": "EscapeLeader01",
+    "portraitYoung": "touhou_ti/portrait_kaguya",
+    "iconYoung": "touhou_ti/icon_kaguya",
+    "idleVideoYoung": "touhou_ti_video/vid_kaguya",
+    "portraitOld": "touhou_ti/portrait_kaguya",
+    "iconOld": "touhou_ti/icon_kaguya",
+    "idleVideoOld": "touhou_ti_video/vid_kaguya"
+  },
+  {
+    "dataName": "AppeaseLeader01",
+    "portraitYoung": "touhou_ti/portrait_yuyuko",
+    "iconYoung": "touhou_ti/icon_yuyuko",
+    "idleVideoYoung": "touhou_ti_video/vid_yuyuko",
+    "portraitOld": "touhou_ti/portrait_yuyuko",
+    "iconOld": "touhou_ti/icon_yuyuko",
+    "idleVideoOld": "touhou_ti_video/vid_yuyuko"
+  },
+  {
+    "dataName": "CharImage53",
+    "portraitYoung": "touhou_ti/portrait_kanako_b",
+    "iconYoung": "touhou_ti/icon_kanako_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako_b",
+    "portraitOld": "touhou_ti/portrait_kanako_b",
+    "iconOld": "touhou_ti/icon_kanako_b",
+    "idleVideoOld": "touhou_ti_video/vid_kanako_b"
+  },
+  {
+    "dataName": "CharImage55",
+    "portraitYoung": "touhou_ti/portrait_nitori_b",
+    "iconYoung": "touhou_ti/icon_nitori_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori_b",
+    "portraitOld": "touhou_ti/portrait_nitori_b",
+    "iconOld": "touhou_ti/icon_nitori_b",
+    "idleVideoOld": "touhou_ti_video/vid_nitori_b"
+  },
+  {
+    "dataName": "CharImage69",
+    "portraitYoung": "touhou_ti/portrait_koakuma",
+    "iconYoung": "touhou_ti/icon_koakuma",
+    "idleVideoYoung": "touhou_ti_video/vid_koakuma",
+    "portraitOld": "touhou_ti/portrait_koakuma",
+    "iconOld": "touhou_ti/icon_koakuma",
+    "idleVideoOld": "touhou_ti_video/vid_koakuma"
+  },
+  {
+    "dataName": "CharImage78",
+    "portraitYoung": "touhou_ti/portrait_hina_b",
+    "iconYoung": "touhou_ti/icon_hina_b",
+    "idleVideoYoung": "touhou_ti_video/vid_hina_b",
+    "portraitOld": "touhou_ti/portrait_hina_b",
+    "iconOld": "touhou_ti/icon_hina_b",
+    "idleVideoOld": "touhou_ti_video/vid_hina_b"
+  },
+  {
+    "dataName": "CharImage85",
+    "portraitYoung": "touhou_ti/portrait_tsukasa_b",
+    "iconYoung": "touhou_ti/icon_tsukasa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tsukasa_b",
+    "portraitOld": "touhou_ti/portrait_tsukasa_b",
+    "iconOld": "touhou_ti/icon_tsukasa_b",
+    "idleVideoOld": "touhou_ti_video/vid_tsukasa_b"
+  },
+  {
+    "dataName": "CharImage111",
+    "portraitYoung": "touhou_ti/portrait_kogasa_b",
+    "iconYoung": "touhou_ti/icon_kogasa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa_b",
+    "portraitOld": "touhou_ti/portrait_kogasa_b",
+    "iconOld": "touhou_ti/icon_kogasa_b",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa_b"
+  },
+  {
+    "dataName": "CharImage112",
+    "portraitYoung": "touhou_ti/portrait_kanako",
+    "iconYoung": "touhou_ti/icon_kanako",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako",
+    "portraitOld": "touhou_ti/portrait_kanako",
+    "iconOld": "touhou_ti/icon_kanako",
+    "idleVideoOld": "touhou_ti_video/vid_kanako"
+  },
+  {
+    "dataName": "CharImage113",
+    "portraitYoung": "touhou_ti/portrait_byakuren",
+    "iconYoung": "touhou_ti/icon_byakuren",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren",
+    "portraitOld": "touhou_ti/portrait_byakuren",
+    "iconOld": "touhou_ti/icon_byakuren",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren"
+  },
+  {
+    "dataName": "CharImage114",
+    "portraitYoung": "touhou_ti/portrait_wriggle_b",
+    "iconYoung": "touhou_ti/icon_wriggle_b",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle_b",
+    "portraitOld": "touhou_ti/portrait_wriggle_b",
+    "iconOld": "touhou_ti/icon_wriggle_b",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle_b"
+  },
+  {
+    "dataName": "CharImage115",
+    "portraitYoung": "touhou_ti/portrait_star_b",
+    "iconYoung": "touhou_ti/icon_star_b",
+    "idleVideoYoung": "touhou_ti_video/vid_star_b",
+    "portraitOld": "touhou_ti/portrait_star_b",
+    "iconOld": "touhou_ti/icon_star_b",
+    "idleVideoOld": "touhou_ti_video/vid_star_b"
+  },
+  {
+    "dataName": "CharImage116",
+    "portraitYoung": "touhou_ti/portrait_shion_b",
+    "iconYoung": "touhou_ti/icon_shion_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shion_b",
+    "portraitOld": "touhou_ti/portrait_shion_b",
+    "iconOld": "touhou_ti/icon_shion_b",
+    "idleVideoOld": "touhou_ti_video/vid_shion_b"
+  },
+  {
+    "dataName": "CharImage117",
+    "portraitYoung": "touhou_ti/portrait_youmu_b",
+    "iconYoung": "touhou_ti/icon_youmu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu_b",
+    "portraitOld": "touhou_ti/portrait_youmu_b",
+    "iconOld": "touhou_ti/icon_youmu_b",
+    "idleVideoOld": "touhou_ti_video/vid_youmu_b"
+  },
+  {
+    "dataName": "CharImage118",
+    "portraitYoung": "touhou_ti/portrait_sunny_b",
+    "iconYoung": "touhou_ti/icon_sunny_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny_b",
+    "portraitOld": "touhou_ti/portrait_sunny_b",
+    "iconOld": "touhou_ti/icon_sunny_b",
+    "idleVideoOld": "touhou_ti_video/vid_sunny_b"
+  },
+  {
+    "dataName": "CharImage119",
+    "portraitYoung": "touhou_ti/portrait_patchouli",
+    "iconYoung": "touhou_ti/icon_patchouli",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli",
+    "portraitOld": "touhou_ti/portrait_patchouli",
+    "iconOld": "touhou_ti/icon_patchouli",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli"
+  },
+  {
+    "dataName": "CharImage120",
+    "portraitYoung": "touhou_ti/portrait_joon_b",
+    "iconYoung": "touhou_ti/icon_joon_b",
+    "idleVideoYoung": "touhou_ti_video/vid_joon_b",
+    "portraitOld": "touhou_ti/portrait_joon_b",
+    "iconOld": "touhou_ti/icon_joon_b",
+    "idleVideoOld": "touhou_ti_video/vid_joon_b"
+  },
+  {
+    "dataName": "CharImage121",
+    "portraitYoung": "touhou_ti/portrait_yumeko_b",
+    "iconYoung": "touhou_ti/icon_yumeko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yumeko_b",
+    "portraitOld": "touhou_ti/portrait_yumeko_b",
+    "iconOld": "touhou_ti/icon_yumeko_b",
+    "idleVideoOld": "touhou_ti_video/vid_yumeko_b"
+  },
+  {
+    "dataName": "CharImage122",
+    "portraitYoung": "touhou_ti/portrait_rin_b",
+    "iconYoung": "touhou_ti/icon_rin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_rin_b",
+    "portraitOld": "touhou_ti/portrait_rin_b",
+    "iconOld": "touhou_ti/icon_rin_b",
+    "idleVideoOld": "touhou_ti_video/vid_rin_b"
+  },
+  {
+    "dataName": "CharImage123",
+    "portraitYoung": "touhou_ti/portrait_byakuren_b",
+    "iconYoung": "touhou_ti/icon_byakuren_b",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren_b",
+    "portraitOld": "touhou_ti/portrait_byakuren_b",
+    "iconOld": "touhou_ti/icon_byakuren_b",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren_b"
+  },
+  {
+    "dataName": "CharImage6",
+    "portraitYoung": "touhou_ti/portrait_rumia_b",
+    "iconYoung": "touhou_ti/icon_rumia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_rumia_b",
+    "portraitOld": "touhou_ti/portrait_rumia_b",
+    "iconOld": "touhou_ti/icon_rumia_b",
+    "idleVideoOld": "touhou_ti_video/vid_rumia_b"
+  },
+  {
+    "dataName": "CharImage14",
+    "portraitYoung": "touhou_ti/portrait_mokou_b",
+    "iconYoung": "touhou_ti/icon_mokou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_b",
+    "portraitOld": "touhou_ti/portrait_mokou_b",
+    "iconOld": "touhou_ti/icon_mokou_b",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_b"
+  },
+  {
+    "dataName": "CharImage15",
+    "portraitYoung": "touhou_ti/portrait_shou",
+    "iconYoung": "touhou_ti/icon_shou",
+    "idleVideoYoung": "touhou_ti_video/vid_shou",
+    "portraitOld": "touhou_ti/portrait_shou",
+    "iconOld": "touhou_ti/icon_shou",
+    "idleVideoOld": "touhou_ti_video/vid_shou"
+  },
+  {
+    "dataName": "CharImage25",
+    "portraitYoung": "touhou_ti/portrait_sakuya",
+    "iconYoung": "touhou_ti/icon_sakuya",
+    "idleVideoYoung": "touhou_ti_video/vid_sakuya",
+    "portraitOld": "touhou_ti/portrait_sakuya",
+    "iconOld": "touhou_ti/icon_sakuya",
+    "idleVideoOld": "touhou_ti_video/vid_sakuya"
+  },
+  {
+    "dataName": "CharImage26",
+    "portraitYoung": "touhou_ti/portrait_sunny_b",
+    "iconYoung": "touhou_ti/icon_sunny_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny_b",
+    "portraitOld": "touhou_ti/portrait_sunny_b",
+    "iconOld": "touhou_ti/icon_sunny_b",
+    "idleVideoOld": "touhou_ti_video/vid_sunny_b"
+  },
+  {
+    "dataName": "CharImage232",
+    "portraitYoung": "touhou_ti/portrait_ran_b",
+    "iconYoung": "touhou_ti/icon_ran_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ran_b",
+    "portraitOld": "touhou_ti/portrait_ran_b",
+    "iconOld": "touhou_ti/icon_ran_b",
+    "idleVideoOld": "touhou_ti_video/vid_ran_b"
+  },
+  {
+    "dataName": "CharImage36",
+    "portraitYoung": "touhou_ti/portrait_eiki",
+    "iconYoung": "touhou_ti/icon_eiki",
+    "idleVideoYoung": "touhou_ti_video/vid_eiki",
+    "portraitOld": "touhou_ti/portrait_eiki",
+    "iconOld": "touhou_ti/icon_eiki",
+    "idleVideoOld": "touhou_ti_video/vid_eiki"
+  },
+  {
+    "dataName": "CharImage46",
+    "portraitYoung": "touhou_ti/portrait_byakuren_b",
+    "iconYoung": "touhou_ti/icon_byakuren_b",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren_b",
+    "portraitOld": "touhou_ti/portrait_byakuren_b",
+    "iconOld": "touhou_ti/icon_byakuren_b",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren_b"
+  },
+  {
+    "dataName": "CharImage47",
+    "portraitYoung": "touhou_ti/portrait_mokou_alt",
+    "iconYoung": "touhou_ti/icon_mokou_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_alt",
+    "portraitOld": "touhou_ti/portrait_mokou_alt",
+    "iconOld": "touhou_ti/icon_mokou_alt",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_alt"
+  },
+  {
+    "dataName": "CharImage56",
+    "portraitYoung": "touhou_ti/portrait_nazrin_b",
+    "iconYoung": "touhou_ti/icon_nazrin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin_b",
+    "portraitOld": "touhou_ti/portrait_nazrin_b",
+    "iconOld": "touhou_ti/icon_nazrin_b",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin_b"
+  },
+  {
+    "dataName": "CharImage57",
+    "portraitYoung": "touhou_ti/portrait_sanae_wing",
+    "iconYoung": "touhou_ti/icon_sanae_wing",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_wing",
+    "portraitOld": "touhou_ti/portrait_sanae_wing",
+    "iconOld": "touhou_ti/icon_sanae_wing",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_wing"
+  },
+  {
+    "dataName": "CharImage70",
+    "portraitYoung": "touhou_ti/portrait_kosuzu",
+    "iconYoung": "touhou_ti/icon_kosuzu",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu",
+    "portraitOld": "touhou_ti/portrait_kosuzu",
+    "iconOld": "touhou_ti/icon_kosuzu",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu"
+  },
+  {
+    "dataName": "CharImage79",
+    "portraitYoung": "touhou_ti/portrait_yuki_b",
+    "iconYoung": "touhou_ti/icon_yuki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki_b",
+    "portraitOld": "touhou_ti/portrait_yuki_b",
+    "iconOld": "touhou_ti/icon_yuki_b",
+    "idleVideoOld": "touhou_ti_video/vid_yuki_b"
+  },
+  {
+    "dataName": "CharImage88",
+    "portraitYoung": "touhou_ti/portrait_medicine_b",
+    "iconYoung": "touhou_ti/icon_medicine_b",
+    "idleVideoYoung": "touhou_ti_video/vid_medicine_b",
+    "portraitOld": "touhou_ti/portrait_medicine_b",
+    "iconOld": "touhou_ti/icon_medicine_b",
+    "idleVideoOld": "touhou_ti_video/vid_medicine_b"
+  },
+  {
+    "dataName": "CharImage148",
+    "portraitYoung": "touhou_ti/portrait_luna_b",
+    "iconYoung": "touhou_ti/icon_luna_b",
+    "idleVideoYoung": "touhou_ti_video/vid_luna_b",
+    "portraitOld": "touhou_ti/portrait_luna_b",
+    "iconOld": "touhou_ti/icon_luna_b",
+    "idleVideoOld": "touhou_ti_video/vid_luna_b"
+  },
+  {
+    "dataName": "CharImage149",
+    "portraitYoung": "touhou_ti/portrait_rin_b",
+    "iconYoung": "touhou_ti/icon_rin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_rin_b",
+    "portraitOld": "touhou_ti/portrait_rin_b",
+    "iconOld": "touhou_ti/icon_rin_b",
+    "idleVideoOld": "touhou_ti_video/vid_rin_b"
+  },
+  {
+    "dataName": "CharImage150",
+    "portraitYoung": "touhou_ti/portrait_suwako_alt",
+    "iconYoung": "touhou_ti/icon_suwako_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako_alt",
+    "portraitOld": "touhou_ti/portrait_suwako_alt",
+    "iconOld": "touhou_ti/icon_suwako_alt",
+    "idleVideoOld": "touhou_ti_video/vid_suwako_alt"
+  },
+  {
+    "dataName": "CharImage151",
+    "portraitYoung": "touhou_ti/portrait_kosuzu_b",
+    "iconYoung": "touhou_ti/icon_kosuzu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu_b",
+    "portraitOld": "touhou_ti/portrait_kosuzu_b",
+    "iconOld": "touhou_ti/icon_kosuzu_b",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu_b"
+  },
+  {
+    "dataName": "CharImage152",
+    "portraitYoung": "touhou_ti/portrait_sanae_alt",
+    "iconYoung": "touhou_ti/icon_sanae_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_alt",
+    "portraitOld": "touhou_ti/portrait_sanae_alt",
+    "iconOld": "touhou_ti/icon_sanae_alt",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_alt"
+  },
+  {
+    "dataName": "CharImage153",
+    "portraitYoung": "touhou_ti/portrait_mai_b",
+    "iconYoung": "touhou_ti/icon_mai_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mai_b",
+    "portraitOld": "touhou_ti/portrait_mai_b",
+    "iconOld": "touhou_ti/icon_mai_b",
+    "idleVideoOld": "touhou_ti_video/vid_mai_b"
+  },
+  {
+    "dataName": "CharImage154",
+    "portraitYoung": "touhou_ti/portrait_nue_b",
+    "iconYoung": "touhou_ti/icon_nue_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nue_b",
+    "portraitOld": "touhou_ti/portrait_nue_b",
+    "iconOld": "touhou_ti/icon_nue_b",
+    "idleVideoOld": "touhou_ti_video/vid_nue_b"
+  },
+  {
+    "dataName": "CharImage155",
+    "portraitYoung": "touhou_ti/portrait_tokiko_b",
+    "iconYoung": "touhou_ti/icon_tokiko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko_b",
+    "portraitOld": "touhou_ti/portrait_tokiko_b",
+    "iconOld": "touhou_ti/icon_tokiko_b",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko_b"
+  },
+  {
+    "dataName": "CharImage156",
+    "portraitYoung": "touhou_ti/portrait_shinki_b",
+    "iconYoung": "touhou_ti/icon_shinki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shinki_b",
+    "portraitOld": "touhou_ti/portrait_shinki_b",
+    "iconOld": "touhou_ti/icon_shinki_b",
+    "idleVideoOld": "touhou_ti_video/vid_shinki_b"
+  },
+  {
+    "dataName": "CharImage157",
+    "portraitYoung": "touhou_ti/portrait_luna_b",
+    "iconYoung": "touhou_ti/icon_luna_b",
+    "idleVideoYoung": "touhou_ti_video/vid_luna_b",
+    "portraitOld": "touhou_ti/portrait_luna_b",
+    "iconOld": "touhou_ti/icon_luna_b",
+    "idleVideoOld": "touhou_ti_video/vid_luna_b"
+  },
+  {
+    "dataName": "CharImage158",
+    "portraitYoung": "touhou_ti/portrait_hina_b",
+    "iconYoung": "touhou_ti/icon_hina_b",
+    "idleVideoYoung": "touhou_ti_video/vid_hina_b",
+    "portraitOld": "touhou_ti/portrait_hina_b",
+    "iconOld": "touhou_ti/icon_hina_b",
+    "idleVideoOld": "touhou_ti_video/vid_hina_b"
+  },
+  {
+    "dataName": "CharImage159",
+    "portraitYoung": "touhou_ti/portrait_tenshi",
+    "iconYoung": "touhou_ti/icon_tenshi",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi",
+    "portraitOld": "touhou_ti/portrait_tenshi",
+    "iconOld": "touhou_ti/icon_tenshi",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi"
+  },
+  {
+    "dataName": "CharImage160",
+    "portraitYoung": "touhou_ti/portrait_lily_b",
+    "iconYoung": "touhou_ti/icon_lily_b",
+    "idleVideoYoung": "touhou_ti_video/vid_lily_b",
+    "portraitOld": "touhou_ti/portrait_lily_b",
+    "iconOld": "touhou_ti/icon_lily_b",
+    "idleVideoOld": "touhou_ti_video/vid_lily_b"
+  },
+  {
+    "dataName": "CharImage7",
+    "portraitYoung": "touhou_ti/portrait_momoyo_b",
+    "iconYoung": "touhou_ti/icon_momoyo_b",
+    "idleVideoYoung": "touhou_ti_video/vid_momoyo_b",
+    "portraitOld": "touhou_ti/portrait_momoyo_b",
+    "iconOld": "touhou_ti/icon_momoyo_b",
+    "idleVideoOld": "touhou_ti_video/vid_momoyo_b"
+  },
+  {
+    "dataName": "CharImage17",
+    "portraitYoung": "touhou_ti/portrait_megumu",
+    "iconYoung": "touhou_ti/icon_megumu",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu",
+    "portraitOld": "touhou_ti/portrait_megumu",
+    "iconOld": "touhou_ti/icon_megumu",
+    "idleVideoOld": "touhou_ti_video/vid_megumu"
+  },
+  {
+    "dataName": "CharImage27",
+    "portraitYoung": "touhou_ti/portrait_sannyo_b",
+    "iconYoung": "touhou_ti/icon_sannyo_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo_b",
+    "portraitOld": "touhou_ti/portrait_sannyo_b",
+    "iconOld": "touhou_ti/icon_sannyo_b",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo_b"
+  },
+  {
+    "dataName": "CharImage63",
+    "portraitYoung": "touhou_ti/portrait_koakuma_b",
+    "iconYoung": "touhou_ti/icon_koakuma_b",
+    "idleVideoYoung": "touhou_ti_video/vid_koakuma_b",
+    "portraitOld": "touhou_ti/portrait_koakuma_b",
+    "iconOld": "touhou_ti/icon_koakuma_b",
+    "idleVideoOld": "touhou_ti_video/vid_koakuma_b"
+  },
+  {
+    "dataName": "CharImage49",
+    "portraitYoung": "touhou_ti/portrait_tokiko",
+    "iconYoung": "touhou_ti/icon_tokiko",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko",
+    "portraitOld": "touhou_ti/portrait_tokiko",
+    "iconOld": "touhou_ti/icon_tokiko",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko"
+  },
+  {
+    "dataName": "ExploitLeader01",
+    "portraitYoung": "touhou_ti/portrait_remilia",
+    "iconYoung": "touhou_ti/icon_remilia",
+    "idleVideoYoung": "touhou_ti_video/vid_remilia",
+    "portraitOld": "touhou_ti/portrait_remilia",
+    "iconOld": "touhou_ti/icon_remilia",
+    "idleVideoOld": "touhou_ti_video/vid_remilia"
+  },
+  {
+    "dataName": "CharImage60",
+    "portraitYoung": "touhou_ti/portrait_megumu_b",
+    "iconYoung": "touhou_ti/icon_megumu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu_b",
+    "portraitOld": "touhou_ti/portrait_megumu_b",
+    "iconOld": "touhou_ti/icon_megumu_b",
+    "idleVideoOld": "touhou_ti_video/vid_megumu_b"
+  },
+  {
+    "dataName": "CharImage64",
+    "portraitYoung": "touhou_ti/portrait_sannyo",
+    "iconYoung": "touhou_ti/icon_sannyo",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo",
+    "portraitOld": "touhou_ti/portrait_sannyo",
+    "iconOld": "touhou_ti/icon_sannyo",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo"
+  },
+  {
+    "dataName": "CharImage73",
+    "portraitYoung": "touhou_ti/portrait_sanae_wing",
+    "iconYoung": "touhou_ti/icon_sanae_wing",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_wing",
+    "portraitOld": "touhou_ti/portrait_sanae_wing",
+    "iconOld": "touhou_ti/icon_sanae_wing",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_wing"
+  },
+  {
+    "dataName": "CharImage74",
+    "portraitYoung": "touhou_ti/portrait_ichirin_b",
+    "iconYoung": "touhou_ti/icon_ichirin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin_b",
+    "portraitOld": "touhou_ti/portrait_ichirin_b",
+    "iconOld": "touhou_ti/icon_ichirin_b",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin_b"
+  },
+  {
+    "dataName": "CharImage80",
+    "portraitYoung": "touhou_ti/portrait_aya_b",
+    "iconYoung": "touhou_ti/icon_aya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_aya_b",
+    "portraitOld": "touhou_ti/portrait_aya_b",
+    "iconOld": "touhou_ti/icon_aya_b",
+    "idleVideoOld": "touhou_ti_video/vid_aya_b"
+  },
+  {
+    "dataName": "CharImage90",
+    "portraitYoung": "touhou_ti/portrait_sakuya_b",
+    "iconYoung": "touhou_ti/icon_sakuya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sakuya_b",
+    "portraitOld": "touhou_ti/portrait_sakuya_b",
+    "iconOld": "touhou_ti/icon_sakuya_b",
+    "idleVideoOld": "touhou_ti_video/vid_sakuya_b"
+  },
+  {
+    "dataName": "CharImage169",
+    "portraitYoung": "touhou_ti/portrait_mamizou_b",
+    "iconYoung": "touhou_ti/icon_mamizou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mamizou_b",
+    "portraitOld": "touhou_ti/portrait_mamizou_b",
+    "iconOld": "touhou_ti/icon_mamizou_b",
+    "idleVideoOld": "touhou_ti_video/vid_mamizou_b"
+  },
+  {
+    "dataName": "CharImage170",
+    "portraitYoung": "touhou_ti/portrait_aya",
+    "iconYoung": "touhou_ti/icon_aya",
+    "idleVideoYoung": "touhou_ti_video/vid_aya",
+    "portraitOld": "touhou_ti/portrait_aya",
+    "iconOld": "touhou_ti/icon_aya",
+    "idleVideoOld": "touhou_ti_video/vid_aya"
+  },
+  {
+    "dataName": "CharImage171",
+    "portraitYoung": "touhou_ti/portrait_mayumi_b",
+    "iconYoung": "touhou_ti/icon_mayumi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi_b",
+    "portraitOld": "touhou_ti/portrait_mayumi_b",
+    "iconOld": "touhou_ti/icon_mayumi_b",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi_b"
+  },
+  {
+    "dataName": "CharImage172",
+    "portraitYoung": "touhou_ti/portrait_mokou",
+    "iconYoung": "touhou_ti/icon_mokou",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou",
+    "portraitOld": "touhou_ti/portrait_mokou",
+    "iconOld": "touhou_ti/icon_mokou",
+    "idleVideoOld": "touhou_ti_video/vid_mokou"
+  },
+  {
+    "dataName": "CharImage173",
+    "portraitYoung": "touhou_ti/portrait_sunny",
+    "iconYoung": "touhou_ti/icon_sunny",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny",
+    "portraitOld": "touhou_ti/portrait_sunny",
+    "iconOld": "touhou_ti/icon_sunny",
+    "idleVideoOld": "touhou_ti_video/vid_sunny"
+  },
+  {
+    "dataName": "CharImage174",
+    "portraitYoung": "touhou_ti/portrait_parsee_b",
+    "iconYoung": "touhou_ti/icon_parsee_b",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee_b",
+    "portraitOld": "touhou_ti/portrait_parsee_b",
+    "iconOld": "touhou_ti/icon_parsee_b",
+    "idleVideoOld": "touhou_ti_video/vid_parsee_b"
+  },
+  {
+    "dataName": "CharImage175",
+    "portraitYoung": "touhou_ti/portrait_nazrin_b",
+    "iconYoung": "touhou_ti/icon_nazrin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin_b",
+    "portraitOld": "touhou_ti/portrait_nazrin_b",
+    "iconOld": "touhou_ti/icon_nazrin_b",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin_b"
+  },
+  {
+    "dataName": "CharImage176",
+    "portraitYoung": "touhou_ti/portrait_alice_b",
+    "iconYoung": "touhou_ti/icon_alice_b",
+    "idleVideoYoung": "touhou_ti_video/vid_alice_b",
+    "portraitOld": "touhou_ti/portrait_alice_b",
+    "iconOld": "touhou_ti/icon_alice_b",
+    "idleVideoOld": "touhou_ti_video/vid_alice_b"
+  },
+  {
+    "dataName": "CharImage177",
+    "portraitYoung": "touhou_ti/portrait_parsee_b",
+    "iconYoung": "touhou_ti/icon_parsee_b",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee_b",
+    "portraitOld": "touhou_ti/portrait_parsee_b",
+    "iconOld": "touhou_ti/icon_parsee_b",
+    "idleVideoOld": "touhou_ti_video/vid_parsee_b"
+  },
+  {
+    "dataName": "CharImage178",
+    "portraitYoung": "touhou_ti/portrait_youmu_b",
+    "iconYoung": "touhou_ti/icon_youmu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu_b",
+    "portraitOld": "touhou_ti/portrait_youmu_b",
+    "iconOld": "touhou_ti/icon_youmu_b",
+    "idleVideoOld": "touhou_ti_video/vid_youmu_b"
+  },
+  {
+    "dataName": "CharImage179",
+    "portraitYoung": "touhou_ti/portrait_sanae_alt",
+    "iconYoung": "touhou_ti/icon_sanae_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_alt",
+    "portraitOld": "touhou_ti/portrait_sanae_alt",
+    "iconOld": "touhou_ti/icon_sanae_alt",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_alt"
+  },
+  {
+    "dataName": "CharImage180",
+    "portraitYoung": "touhou_ti/portrait_momoyo_b",
+    "iconYoung": "touhou_ti/icon_momoyo_b",
+    "idleVideoYoung": "touhou_ti_video/vid_momoyo_b",
+    "portraitOld": "touhou_ti/portrait_momoyo_b",
+    "iconOld": "touhou_ti/icon_momoyo_b",
+    "idleVideoOld": "touhou_ti_video/vid_momoyo_b"
+  },
+  {
+    "dataName": "CharImage191",
+    "portraitYoung": "touhou_ti/portrait_star",
+    "iconYoung": "touhou_ti/icon_star",
+    "idleVideoYoung": "touhou_ti_video/vid_star",
+    "portraitOld": "touhou_ti/portrait_star",
+    "iconOld": "touhou_ti/icon_star",
+    "idleVideoOld": "touhou_ti_video/vid_star"
+  },
+  {
+    "dataName": "CharImage192",
+    "portraitYoung": "touhou_ti/portrait_ran_b",
+    "iconYoung": "touhou_ti/icon_ran_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ran_b",
+    "portraitOld": "touhou_ti/portrait_ran_b",
+    "iconOld": "touhou_ti/icon_ran_b",
+    "idleVideoOld": "touhou_ti_video/vid_ran_b"
+  },
+  {
+    "dataName": "CharImage193",
+    "portraitYoung": "touhou_ti/portrait_lilyblack_b",
+    "iconYoung": "touhou_ti/icon_lilyblack_b",
+    "idleVideoYoung": "touhou_ti_video/vid_lilyblack_b",
+    "portraitOld": "touhou_ti/portrait_lilyblack_b",
+    "iconOld": "touhou_ti/icon_lilyblack_b",
+    "idleVideoOld": "touhou_ti_video/vid_lilyblack_b"
+  },
+  {
+    "dataName": "CharImage197",
+    "portraitYoung": "touhou_ti/portrait_daiyousei_b",
+    "iconYoung": "touhou_ti/icon_daiyousei_b",
+    "idleVideoYoung": "touhou_ti_video/vid_daiyousei_b",
+    "portraitOld": "touhou_ti/portrait_daiyousei_b",
+    "iconOld": "touhou_ti/icon_daiyousei_b",
+    "idleVideoOld": "touhou_ti_video/vid_daiyousei_b"
+  },
+  {
+    "dataName": "CharImage18",
+    "portraitYoung": "touhou_ti/portrait_kyouko_b",
+    "iconYoung": "touhou_ti/icon_kyouko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kyouko_b",
+    "portraitOld": "touhou_ti/portrait_kyouko_b",
+    "iconOld": "touhou_ti/icon_kyouko_b",
+    "idleVideoOld": "touhou_ti_video/vid_kyouko_b"
+  },
+  {
+    "dataName": "CharImage39",
+    "portraitYoung": "touhou_ti/portrait_shinmyoumaru_b",
+    "iconYoung": "touhou_ti/icon_shinmyoumaru_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shinmyoumaru_b",
+    "portraitOld": "touhou_ti/portrait_shinmyoumaru_b",
+    "iconOld": "touhou_ti/icon_shinmyoumaru_b",
+    "idleVideoOld": "touhou_ti_video/vid_shinmyoumaru_b"
+  },
+  {
+    "dataName": "DestroyLeader01",
+    "portraitYoung": "touhou_ti/portrait_marisa",
+    "iconYoung": "touhou_ti/icon_marisa",
+    "idleVideoYoung": "touhou_ti_video/vid_marisa",
+    "portraitOld": "touhou_ti/portrait_marisa",
+    "iconOld": "touhou_ti/icon_marisa",
+    "idleVideoOld": "touhou_ti_video/vid_marisa"
+  },
+  {
+    "dataName": "CharImage38",
+    "portraitYoung": "touhou_ti/portrait_cirno_b",
+    "iconYoung": "touhou_ti/icon_cirno_b",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno_b",
+    "portraitOld": "touhou_ti/portrait_cirno_b",
+    "iconOld": "touhou_ti/icon_cirno_b",
+    "idleVideoOld": "touhou_ti_video/vid_cirno_b"
+  },
+  {
+    "dataName": "CharImage76",
+    "portraitYoung": "touhou_ti/portrait_hina",
+    "iconYoung": "touhou_ti/icon_hina",
+    "idleVideoYoung": "touhou_ti_video/vid_hina",
+    "portraitOld": "touhou_ti/portrait_hina",
+    "iconOld": "touhou_ti/icon_hina",
+    "idleVideoOld": "touhou_ti_video/vid_hina"
+  },
+  {
+    "dataName": "CharImage81",
+    "portraitYoung": "touhou_ti/portrait_orange_b",
+    "iconYoung": "touhou_ti/icon_orange_b",
+    "idleVideoYoung": "touhou_ti_video/vid_orange_b",
+    "portraitOld": "touhou_ti/portrait_orange_b",
+    "iconOld": "touhou_ti/icon_orange_b",
+    "idleVideoOld": "touhou_ti_video/vid_orange_b"
+  },
+  {
+    "dataName": "CharImage186",
+    "portraitYoung": "touhou_ti/portrait_tsukasa_b",
+    "iconYoung": "touhou_ti/icon_tsukasa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tsukasa_b",
+    "portraitOld": "touhou_ti/portrait_tsukasa_b",
+    "iconOld": "touhou_ti/icon_tsukasa_b",
+    "idleVideoOld": "touhou_ti_video/vid_tsukasa_b"
+  },
+  {
+    "dataName": "CharImage187",
+    "portraitYoung": "touhou_ti/portrait_lilyblack_b",
+    "iconYoung": "touhou_ti/icon_lilyblack_b",
+    "idleVideoYoung": "touhou_ti_video/vid_lilyblack_b",
+    "portraitOld": "touhou_ti/portrait_lilyblack_b",
+    "iconOld": "touhou_ti/icon_lilyblack_b",
+    "idleVideoOld": "touhou_ti_video/vid_lilyblack_b"
+  },
+  {
+    "dataName": "CharImage188",
+    "portraitYoung": "touhou_ti/portrait_mamizou_b",
+    "iconYoung": "touhou_ti/icon_mamizou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mamizou_b",
+    "portraitOld": "touhou_ti/portrait_mamizou_b",
+    "iconOld": "touhou_ti/icon_mamizou_b",
+    "idleVideoOld": "touhou_ti_video/vid_mamizou_b"
+  },
+  {
+    "dataName": "CharImage189",
+    "portraitYoung": "touhou_ti/portrait_clownpiece_b",
+    "iconYoung": "touhou_ti/icon_clownpiece_b",
+    "idleVideoYoung": "touhou_ti_video/vid_clownpiece_b",
+    "portraitOld": "touhou_ti/portrait_clownpiece_b",
+    "iconOld": "touhou_ti/icon_clownpiece_b",
+    "idleVideoOld": "touhou_ti_video/vid_clownpiece_b"
+  },
+  {
+    "dataName": "CharImage190",
+    "portraitYoung": "touhou_ti/portrait_rumia_b",
+    "iconYoung": "touhou_ti/icon_rumia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_rumia_b",
+    "portraitOld": "touhou_ti/portrait_rumia_b",
+    "iconOld": "touhou_ti/icon_rumia_b",
+    "idleVideoOld": "touhou_ti_video/vid_rumia_b"
+  },
+  {
+    "dataName": "CharImage230",
+    "portraitYoung": "touhou_ti/portrait_alice",
+    "iconYoung": "touhou_ti/icon_alice",
+    "idleVideoYoung": "touhou_ti_video/vid_alice",
+    "portraitOld": "touhou_ti/portrait_alice",
+    "iconOld": "touhou_ti/icon_alice",
+    "idleVideoOld": "touhou_ti_video/vid_alice"
+  },
+  {
+    "dataName": "CharImage194",
+    "portraitYoung": "touhou_ti/portrait_hatate",
+    "iconYoung": "touhou_ti/icon_hatate",
+    "idleVideoYoung": "touhou_ti_video/vid_hatate",
+    "portraitOld": "touhou_ti/portrait_hatate",
+    "iconOld": "touhou_ti/icon_hatate",
+    "idleVideoOld": "touhou_ti_video/vid_hatate"
+  },
+  {
+    "dataName": "Waifu00",
+    "portraitYoung": "touhou_ti/portrait_sanae_b",
+    "iconYoung": "touhou_ti/icon_sanae_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_b",
+    "portraitOld": "touhou_ti/portrait_sanae_b",
+    "iconOld": "touhou_ti/icon_sanae_b",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_b"
+  },
+  {
+    "dataName": "Waifu01",
+    "portraitYoung": "touhou_ti/portrait_kagerou_b",
+    "iconYoung": "touhou_ti/icon_kagerou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kagerou_b",
+    "portraitOld": "touhou_ti/portrait_kagerou_b",
+    "iconOld": "touhou_ti/icon_kagerou_b",
+    "idleVideoOld": "touhou_ti_video/vid_kagerou_b"
+  },
+  {
+    "dataName": "Waifu02",
+    "portraitYoung": "touhou_ti/portrait_patchouli_b",
+    "iconYoung": "touhou_ti/icon_patchouli_b",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli_b",
+    "portraitOld": "touhou_ti/portrait_patchouli_b",
+    "iconOld": "touhou_ti/icon_patchouli_b",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli_b"
+  },
+  {
+    "dataName": "Waifu03",
+    "portraitYoung": "touhou_ti/portrait_aya_b",
+    "iconYoung": "touhou_ti/icon_aya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_aya_b",
+    "portraitOld": "touhou_ti/portrait_aya_b",
+    "iconOld": "touhou_ti/icon_aya_b",
+    "idleVideoOld": "touhou_ti_video/vid_aya_b"
+  },
+  {
+    "dataName": "Waifu04",
+    "portraitYoung": "touhou_ti/portrait_koishi_b",
+    "iconYoung": "touhou_ti/icon_koishi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_koishi_b",
+    "portraitOld": "touhou_ti/portrait_koishi_b",
+    "iconOld": "touhou_ti/icon_koishi_b",
+    "idleVideoOld": "touhou_ti_video/vid_koishi_b"
+  },
+  {
+    "dataName": "Waifu05",
+    "portraitYoung": "touhou_ti/portrait_miyoi_b",
+    "iconYoung": "touhou_ti/icon_miyoi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_miyoi_b",
+    "portraitOld": "touhou_ti/portrait_miyoi_b",
+    "iconOld": "touhou_ti/icon_miyoi_b",
+    "idleVideoOld": "touhou_ti_video/vid_miyoi_b"
+  },
+  {
+    "dataName": "Waifu06",
+    "portraitYoung": "touhou_ti/portrait_patchouli_alt",
+    "iconYoung": "touhou_ti/icon_patchouli_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli_alt",
+    "portraitOld": "touhou_ti/portrait_patchouli_alt",
+    "iconOld": "touhou_ti/icon_patchouli_alt",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli_alt"
+  },
+  {
+    "dataName": "Waifu07",
+    "portraitYoung": "touhou_ti/portrait_shinmyoumaru_b",
+    "iconYoung": "touhou_ti/icon_shinmyoumaru_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shinmyoumaru_b",
+    "portraitOld": "touhou_ti/portrait_shinmyoumaru_b",
+    "iconOld": "touhou_ti/icon_shinmyoumaru_b",
+    "idleVideoOld": "touhou_ti_video/vid_shinmyoumaru_b"
+  },
+  {
+    "dataName": "Waifu08",
+    "portraitYoung": "touhou_ti/portrait_koakuma_b",
+    "iconYoung": "touhou_ti/icon_koakuma_b",
+    "idleVideoYoung": "touhou_ti_video/vid_koakuma_b",
+    "portraitOld": "touhou_ti/portrait_koakuma_b",
+    "iconOld": "touhou_ti/icon_koakuma_b",
+    "idleVideoOld": "touhou_ti_video/vid_koakuma_b"
+  },
+  {
+    "dataName": "Waifu09",
+    "portraitYoung": "touhou_ti/portrait_sakuya_b",
+    "iconYoung": "touhou_ti/icon_sakuya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sakuya_b",
+    "portraitOld": "touhou_ti/portrait_sakuya_b",
+    "iconOld": "touhou_ti/icon_sakuya_b",
+    "idleVideoOld": "touhou_ti_video/vid_sakuya_b"
+  },
+  {
+    "dataName": "Waifu10",
+    "portraitYoung": "touhou_ti/portrait_aya_alt",
+    "iconYoung": "touhou_ti/icon_aya_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_aya_alt",
+    "portraitOld": "touhou_ti/portrait_aya_alt",
+    "iconOld": "touhou_ti/icon_aya_alt",
+    "idleVideoOld": "touhou_ti_video/vid_aya_alt"
+  },
+  {
+    "dataName": "Waifu11",
+    "portraitYoung": "touhou_ti/portrait_cirno_alt",
+    "iconYoung": "touhou_ti/icon_cirno_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno_alt",
+    "portraitOld": "touhou_ti/portrait_cirno_alt",
+    "iconOld": "touhou_ti/icon_cirno_alt",
+    "idleVideoOld": "touhou_ti_video/vid_cirno_alt"
+  },
+  {
+    "dataName": "Waifu12",
+    "portraitYoung": "touhou_ti/portrait_mystia_b",
+    "iconYoung": "touhou_ti/icon_mystia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mystia_b",
+    "portraitOld": "touhou_ti/portrait_mystia_b",
+    "iconOld": "touhou_ti/icon_mystia_b",
+    "idleVideoOld": "touhou_ti_video/vid_mystia_b"
+  },
+  {
+    "dataName": "Waifu13",
+    "portraitYoung": "touhou_ti/portrait_momiji_b",
+    "iconYoung": "touhou_ti/icon_momiji_b",
+    "idleVideoYoung": "touhou_ti_video/vid_momiji_b",
+    "portraitOld": "touhou_ti/portrait_momiji_b",
+    "iconOld": "touhou_ti/icon_momiji_b",
+    "idleVideoOld": "touhou_ti_video/vid_momiji_b"
+  },
+  {
+    "dataName": "Waifu14",
+    "portraitYoung": "touhou_ti/portrait_reisen_b",
+    "iconYoung": "touhou_ti/icon_reisen_b",
+    "idleVideoYoung": "touhou_ti_video/vid_reisen_b",
+    "portraitOld": "touhou_ti/portrait_reisen_b",
+    "iconOld": "touhou_ti/icon_reisen_b",
+    "idleVideoOld": "touhou_ti_video/vid_reisen_b"
+  },
+  {
+    "dataName": "Waifu15",
+    "portraitYoung": "touhou_ti/portrait_renko_b",
+    "iconYoung": "touhou_ti/icon_renko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_renko_b",
+    "portraitOld": "touhou_ti/portrait_renko_b",
+    "iconOld": "touhou_ti/icon_renko_b",
+    "idleVideoOld": "touhou_ti_video/vid_renko_b"
+  },
+  {
+    "dataName": "Waifu16",
+    "portraitYoung": "touhou_ti/portrait_suwako_b",
+    "iconYoung": "touhou_ti/icon_suwako_b",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako_b",
+    "portraitOld": "touhou_ti/portrait_suwako_b",
+    "iconOld": "touhou_ti/icon_suwako_b",
+    "idleVideoOld": "touhou_ti_video/vid_suwako_b"
+  },
+  {
+    "dataName": "Waifu17",
+    "portraitYoung": "touhou_ti/portrait_satori_b",
+    "iconYoung": "touhou_ti/icon_satori_b",
+    "idleVideoYoung": "touhou_ti_video/vid_satori_b",
+    "portraitOld": "touhou_ti/portrait_satori_b",
+    "iconOld": "touhou_ti/icon_satori_b",
+    "idleVideoOld": "touhou_ti_video/vid_satori_b"
+  },
+  {
+    "dataName": "Waifu18",
+    "portraitYoung": "touhou_ti/portrait_sekibanki_b",
+    "iconYoung": "touhou_ti/icon_sekibanki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sekibanki_b",
+    "portraitOld": "touhou_ti/portrait_sekibanki_b",
+    "iconOld": "touhou_ti/icon_sekibanki_b",
+    "idleVideoOld": "touhou_ti_video/vid_sekibanki_b"
+  },
+  {
+    "dataName": "Waifu19",
+    "portraitYoung": "touhou_ti/portrait_hatate_b",
+    "iconYoung": "touhou_ti/icon_hatate_b",
+    "idleVideoYoung": "touhou_ti_video/vid_hatate_b",
+    "portraitOld": "touhou_ti/portrait_hatate_b",
+    "iconOld": "touhou_ti/icon_hatate_b",
+    "idleVideoOld": "touhou_ti_video/vid_hatate_b"
+  },
+  {
+    "dataName": "Waifu20",
+    "portraitYoung": "touhou_ti/portrait_eiki_b",
+    "iconYoung": "touhou_ti/icon_eiki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_eiki_b",
+    "portraitOld": "touhou_ti/portrait_eiki_b",
+    "iconOld": "touhou_ti/icon_eiki_b",
+    "idleVideoOld": "touhou_ti_video/vid_eiki_b"
+  },
+  {
+    "dataName": "Waifu21",
+    "portraitYoung": "touhou_ti/portrait_kaguya_alt",
+    "iconYoung": "touhou_ti/icon_kaguya_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_kaguya_alt",
+    "portraitOld": "touhou_ti/portrait_kaguya_alt",
+    "iconOld": "touhou_ti/icon_kaguya_alt",
+    "idleVideoOld": "touhou_ti_video/vid_kaguya_alt"
+  },
+  {
+    "dataName": "Waifu22",
+    "portraitYoung": "touhou_ti/portrait_flandre_b",
+    "iconYoung": "touhou_ti/icon_flandre_b",
+    "idleVideoYoung": "touhou_ti_video/vid_flandre_b",
+    "portraitOld": "touhou_ti/portrait_flandre_b",
+    "iconOld": "touhou_ti/icon_flandre_b",
+    "idleVideoOld": "touhou_ti_video/vid_flandre_b"
+  },
+  {
+    "dataName": "Waifu23",
+    "portraitYoung": "touhou_ti/portrait_yuyuko_b",
+    "iconYoung": "touhou_ti/icon_yuyuko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yuyuko_b",
+    "portraitOld": "touhou_ti/portrait_yuyuko_b",
+    "iconOld": "touhou_ti/icon_yuyuko_b",
+    "idleVideoOld": "touhou_ti_video/vid_yuyuko_b"
+  },
+  {
+    "dataName": "Waifu24",
+    "portraitYoung": "touhou_ti/portrait_yuyuko_alt",
+    "iconYoung": "touhou_ti/icon_yuyuko_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_yuyuko_alt",
+    "portraitOld": "touhou_ti/portrait_yuyuko_alt",
+    "iconOld": "touhou_ti/icon_yuyuko_alt",
+    "idleVideoOld": "touhou_ti_video/vid_yuyuko_alt"
+  },
+  {
+    "dataName": "Waifu25",
+    "portraitYoung": "touhou_ti/portrait_yukari_alt",
+    "iconYoung": "touhou_ti/icon_yukari_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_yukari_alt",
+    "portraitOld": "touhou_ti/portrait_yukari_alt",
+    "iconOld": "touhou_ti/icon_yukari_alt",
+    "idleVideoOld": "touhou_ti_video/vid_yukari_alt"
+  },
+  {
+    "dataName": "Waifu26",
+    "portraitYoung": "touhou_ti/portrait_flandre_alt",
+    "iconYoung": "touhou_ti/icon_flandre_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_flandre_alt",
+    "portraitOld": "touhou_ti/portrait_flandre_alt",
+    "iconOld": "touhou_ti/icon_flandre_alt",
+    "idleVideoOld": "touhou_ti_video/vid_flandre_alt"
+  },
+  {
+    "dataName": "Waifu27",
+    "portraitYoung": "touhou_ti/portrait_remilia_b",
+    "iconYoung": "touhou_ti/icon_remilia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_remilia_b",
+    "portraitOld": "touhou_ti/portrait_remilia_b",
+    "iconOld": "touhou_ti/icon_remilia_b",
+    "idleVideoOld": "touhou_ti_video/vid_remilia_b"
+  },
+  {
+    "dataName": "Waifu28",
+    "portraitYoung": "touhou_ti/portrait_marisa_b",
+    "iconYoung": "touhou_ti/icon_marisa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_marisa_b",
+    "portraitOld": "touhou_ti/portrait_marisa_b",
+    "iconOld": "touhou_ti/icon_marisa_b",
+    "idleVideoOld": "touhou_ti_video/vid_marisa_b"
+  },
+  {
+    "dataName": "Waifu29",
+    "portraitYoung": "touhou_ti/portrait_remilia_alt",
+    "iconYoung": "touhou_ti/icon_remilia_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_remilia_alt",
+    "portraitOld": "touhou_ti/portrait_remilia_alt",
+    "iconOld": "touhou_ti/icon_remilia_alt",
+    "idleVideoOld": "touhou_ti_video/vid_remilia_alt"
+  },
+  {
+    "dataName": "Waifu30",
+    "portraitYoung": "touhou_ti/portrait_reimu_b",
+    "iconYoung": "touhou_ti/icon_reimu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_reimu_b",
+    "portraitOld": "touhou_ti/portrait_reimu_b",
+    "iconOld": "touhou_ti/icon_reimu_b",
+    "idleVideoOld": "touhou_ti_video/vid_reimu_b"
+  },
+  {
+    "dataName": "Waifu31",
+    "portraitYoung": "touhou_ti/portrait_eirin_alt_b",
+    "iconYoung": "touhou_ti/icon_eirin_alt_b",
+    "idleVideoYoung": "touhou_ti_video/vid_eirin_alt_b",
+    "portraitOld": "touhou_ti/portrait_eirin_alt_b",
+    "iconOld": "touhou_ti/icon_eirin_alt_b",
+    "idleVideoOld": "touhou_ti_video/vid_eirin_alt_b"
+  },
+  {
+    "dataName": "Waifu32",
+    "portraitYoung": "touhou_ti/portrait_yukari_b",
+    "iconYoung": "touhou_ti/icon_yukari_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yukari_b",
+    "portraitOld": "touhou_ti/portrait_yukari_b",
+    "iconOld": "touhou_ti/icon_yukari_b",
+    "idleVideoOld": "touhou_ti_video/vid_yukari_b"
+  },
+  {
+    "dataName": "Waifu33",
+    "portraitYoung": "touhou_ti/portrait_marisa_alt",
+    "iconYoung": "touhou_ti/icon_marisa_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_marisa_alt",
+    "portraitOld": "touhou_ti/portrait_marisa_alt",
+    "iconOld": "touhou_ti/icon_marisa_alt",
+    "idleVideoOld": "touhou_ti_video/vid_marisa_alt"
+  },
+  {
+    "dataName": "Waifu34",
+    "portraitYoung": "touhou_ti/portrait_kaguya_b",
+    "iconYoung": "touhou_ti/icon_kaguya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kaguya_b",
+    "portraitOld": "touhou_ti/portrait_kaguya_b",
+    "iconOld": "touhou_ti/icon_kaguya_b",
+    "idleVideoOld": "touhou_ti_video/vid_kaguya_b"
+  },
+  {
+    "dataName": "Waifu35",
+    "portraitYoung": "touhou_ti/portrait_sannyo",
+    "iconYoung": "touhou_ti/icon_sannyo",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo",
+    "portraitOld": "touhou_ti/portrait_sannyo",
+    "iconOld": "touhou_ti/icon_sannyo",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo"
+  },
+  {
+    "dataName": "Waifu36",
+    "portraitYoung": "touhou_ti/portrait_mokou",
+    "iconYoung": "touhou_ti/icon_mokou",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou",
+    "portraitOld": "touhou_ti/portrait_mokou",
+    "iconOld": "touhou_ti/icon_mokou",
+    "idleVideoOld": "touhou_ti_video/vid_mokou"
+  },
+  {
+    "dataName": "Waifu37",
+    "portraitYoung": "touhou_ti/portrait_joon",
+    "iconYoung": "touhou_ti/icon_joon",
+    "idleVideoYoung": "touhou_ti_video/vid_joon",
+    "portraitOld": "touhou_ti/portrait_joon",
+    "iconOld": "touhou_ti/icon_joon",
+    "idleVideoOld": "touhou_ti_video/vid_joon"
+  },
+  {
+    "dataName": "Waifu38",
+    "portraitYoung": "touhou_ti/portrait_daiyousei",
+    "iconYoung": "touhou_ti/icon_daiyousei",
+    "idleVideoYoung": "touhou_ti_video/vid_daiyousei",
+    "portraitOld": "touhou_ti/portrait_daiyousei",
+    "iconOld": "touhou_ti/icon_daiyousei",
+    "idleVideoOld": "touhou_ti_video/vid_daiyousei"
+  },
+  {
+    "dataName": "Waifu39",
+    "portraitYoung": "touhou_ti/portrait_ichirin",
+    "iconYoung": "touhou_ti/icon_ichirin",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin",
+    "portraitOld": "touhou_ti/portrait_ichirin",
+    "iconOld": "touhou_ti/icon_ichirin",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin"
+  },
+  {
+    "dataName": "Waifu40",
+    "portraitYoung": "touhou_ti/portrait_megumu",
+    "iconYoung": "touhou_ti/icon_megumu",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu",
+    "portraitOld": "touhou_ti/portrait_megumu",
+    "iconOld": "touhou_ti/icon_megumu",
+    "idleVideoOld": "touhou_ti_video/vid_megumu"
+  },
+  {
+    "dataName": "Waifu41",
+    "portraitYoung": "touhou_ti/portrait_hatate",
+    "iconYoung": "touhou_ti/icon_hatate",
+    "idleVideoYoung": "touhou_ti_video/vid_hatate",
+    "portraitOld": "touhou_ti/portrait_hatate",
+    "iconOld": "touhou_ti/icon_hatate",
+    "idleVideoOld": "touhou_ti_video/vid_hatate"
+  },
+  {
+    "dataName": "Waifu42",
+    "portraitYoung": "touhou_ti/portrait_suwako",
+    "iconYoung": "touhou_ti/icon_suwako",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako",
+    "portraitOld": "touhou_ti/portrait_suwako",
+    "iconOld": "touhou_ti/icon_suwako",
+    "idleVideoOld": "touhou_ti_video/vid_suwako"
+  },
+  {
+    "dataName": "Waifu43",
+    "portraitYoung": "touhou_ti/portrait_tenshi",
+    "iconYoung": "touhou_ti/icon_tenshi",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi",
+    "portraitOld": "touhou_ti/portrait_tenshi",
+    "iconOld": "touhou_ti/icon_tenshi",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi"
+  },
+  {
+    "dataName": "Waifu44",
+    "portraitYoung": "touhou_ti/portrait_orange",
+    "iconYoung": "touhou_ti/icon_orange",
+    "idleVideoYoung": "touhou_ti_video/vid_orange",
+    "portraitOld": "touhou_ti/portrait_orange",
+    "iconOld": "touhou_ti/icon_orange",
+    "idleVideoOld": "touhou_ti_video/vid_orange"
+  },
+  {
+    "dataName": "Waifu45",
+    "portraitYoung": "touhou_ti/portrait_patchouli",
+    "iconYoung": "touhou_ti/icon_patchouli",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli",
+    "portraitOld": "touhou_ti/portrait_patchouli",
+    "iconOld": "touhou_ti/icon_patchouli",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli"
+  },
+  {
+    "dataName": "Waifu46",
+    "portraitYoung": "touhou_ti/portrait_tokiko",
+    "iconYoung": "touhou_ti/icon_tokiko",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko",
+    "portraitOld": "touhou_ti/portrait_tokiko",
+    "iconOld": "touhou_ti/icon_tokiko",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko"
+  },
+  {
+    "dataName": "Waifu47",
+    "portraitYoung": "touhou_ti/portrait_sanae",
+    "iconYoung": "touhou_ti/icon_sanae",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae",
+    "portraitOld": "touhou_ti/portrait_sanae",
+    "iconOld": "touhou_ti/icon_sanae",
+    "idleVideoOld": "touhou_ti_video/vid_sanae"
+  },
+  {
+    "dataName": "Waifu48",
+    "portraitYoung": "touhou_ti/portrait_mayumi",
+    "iconYoung": "touhou_ti/icon_mayumi",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi",
+    "portraitOld": "touhou_ti/portrait_mayumi",
+    "iconOld": "touhou_ti/icon_mayumi",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi"
+  },
+  {
+    "dataName": "Waifu49",
+    "portraitYoung": "touhou_ti/portrait_kanako",
+    "iconYoung": "touhou_ti/icon_kanako",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako",
+    "portraitOld": "touhou_ti/portrait_kanako",
+    "iconOld": "touhou_ti/icon_kanako",
+    "idleVideoOld": "touhou_ti_video/vid_kanako"
+  },
+  {
+    "dataName": "Waifu50",
+    "portraitYoung": "touhou_ti/portrait_youki",
+    "iconYoung": "touhou_ti/icon_youki",
+    "idleVideoYoung": "touhou_ti_video/vid_youki",
+    "portraitOld": "touhou_ti/portrait_youki",
+    "iconOld": "touhou_ti/icon_youki",
+    "idleVideoOld": "touhou_ti_video/vid_youki"
+  },
+  {
+    "dataName": "Waifu51",
+    "portraitYoung": "touhou_ti/portrait_yuki",
+    "iconYoung": "touhou_ti/icon_yuki",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki",
+    "portraitOld": "touhou_ti/portrait_yuki",
+    "iconOld": "touhou_ti/icon_yuki",
+    "idleVideoOld": "touhou_ti_video/vid_yuki"
+  },
+  {
+    "dataName": "Waifu52",
+    "portraitYoung": "touhou_ti/portrait_aya",
+    "iconYoung": "touhou_ti/icon_aya",
+    "idleVideoYoung": "touhou_ti_video/vid_aya",
+    "portraitOld": "touhou_ti/portrait_aya",
+    "iconOld": "touhou_ti/icon_aya",
+    "idleVideoOld": "touhou_ti_video/vid_aya"
+  },
+  {
+    "dataName": "Waifu53",
+    "portraitYoung": "touhou_ti/portrait_shou",
+    "iconYoung": "touhou_ti/icon_shou",
+    "idleVideoYoung": "touhou_ti_video/vid_shou",
+    "portraitOld": "touhou_ti/portrait_shou",
+    "iconOld": "touhou_ti/icon_shou",
+    "idleVideoOld": "touhou_ti_video/vid_shou"
+  },
+  {
+    "dataName": "Waifu54",
+    "portraitYoung": "touhou_ti/portrait_momiji",
+    "iconYoung": "touhou_ti/icon_momiji",
+    "idleVideoYoung": "touhou_ti_video/vid_momiji",
+    "portraitOld": "touhou_ti/portrait_momiji",
+    "iconOld": "touhou_ti/icon_momiji",
+    "idleVideoOld": "touhou_ti_video/vid_momiji"
+  },
+  {
+    "dataName": "Waifu55",
+    "portraitYoung": "touhou_ti/portrait_koakuma",
+    "iconYoung": "touhou_ti/icon_koakuma",
+    "idleVideoYoung": "touhou_ti_video/vid_koakuma",
+    "portraitOld": "touhou_ti/portrait_koakuma",
+    "iconOld": "touhou_ti/icon_koakuma",
+    "idleVideoOld": "touhou_ti_video/vid_koakuma"
+  },
+  {
+    "dataName": "Waifu56",
+    "portraitYoung": "touhou_ti/portrait_wriggle",
+    "iconYoung": "touhou_ti/icon_wriggle",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle",
+    "portraitOld": "touhou_ti/portrait_wriggle",
+    "iconOld": "touhou_ti/icon_wriggle",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle"
+  },
+  {
+    "dataName": "Waifu57",
+    "portraitYoung": "touhou_ti/portrait_lily",
+    "iconYoung": "touhou_ti/icon_lily",
+    "idleVideoYoung": "touhou_ti_video/vid_lily",
+    "portraitOld": "touhou_ti/portrait_lily",
+    "iconOld": "touhou_ti/icon_lily",
+    "idleVideoOld": "touhou_ti_video/vid_lily"
+  },
+  {
+    "dataName": "Waifu58",
+    "portraitYoung": "touhou_ti/portrait_byakuren",
+    "iconYoung": "touhou_ti/icon_byakuren",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren",
+    "portraitOld": "touhou_ti/portrait_byakuren",
+    "iconOld": "touhou_ti/icon_byakuren",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren"
+  },
+  {
+    "dataName": "Waifu59",
+    "portraitYoung": "touhou_ti/portrait_sunny",
+    "iconYoung": "touhou_ti/icon_sunny",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny",
+    "portraitOld": "touhou_ti/portrait_sunny",
+    "iconOld": "touhou_ti/icon_sunny",
+    "idleVideoOld": "touhou_ti_video/vid_sunny"
+  },
+  {
+    "dataName": "Waifu60",
+    "portraitYoung": "touhou_ti/portrait_renko",
+    "iconYoung": "touhou_ti/icon_renko",
+    "idleVideoYoung": "touhou_ti_video/vid_renko",
+    "portraitOld": "touhou_ti/portrait_renko",
+    "iconOld": "touhou_ti/icon_renko",
+    "idleVideoOld": "touhou_ti_video/vid_renko"
+  },
+  {
+    "dataName": "Waifu61",
+    "portraitYoung": "touhou_ti/portrait_luna",
+    "iconYoung": "touhou_ti/icon_luna",
+    "idleVideoYoung": "touhou_ti_video/vid_luna",
+    "portraitOld": "touhou_ti/portrait_luna",
+    "iconOld": "touhou_ti/icon_luna",
+    "idleVideoOld": "touhou_ti_video/vid_luna"
+  },
+  {
+    "dataName": "Waifu62",
+    "portraitYoung": "touhou_ti/portrait_star",
+    "iconYoung": "touhou_ti/icon_star",
+    "idleVideoYoung": "touhou_ti_video/vid_star",
+    "portraitOld": "touhou_ti/portrait_star",
+    "iconOld": "touhou_ti/icon_star",
+    "idleVideoOld": "touhou_ti_video/vid_star"
+  },
+  {
+    "dataName": "Waifu63",
+    "portraitYoung": "touhou_ti/portrait_mystia",
+    "iconYoung": "touhou_ti/icon_mystia",
+    "idleVideoYoung": "touhou_ti_video/vid_mystia",
+    "portraitOld": "touhou_ti/portrait_mystia",
+    "iconOld": "touhou_ti/icon_mystia",
+    "idleVideoOld": "touhou_ti_video/vid_mystia"
+  },
+  {
+    "dataName": "Waifu64",
+    "portraitYoung": "touhou_ti/portrait_kosuzu",
+    "iconYoung": "touhou_ti/icon_kosuzu",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu",
+    "portraitOld": "touhou_ti/portrait_kosuzu",
+    "iconOld": "touhou_ti/icon_kosuzu",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu"
+  },
+  {
+    "dataName": "Waifu64_2",
+    "portraitYoung": "touhou_ti/portrait_eiki",
+    "iconYoung": "touhou_ti/icon_eiki",
+    "idleVideoYoung": "touhou_ti_video/vid_eiki",
+    "portraitOld": "touhou_ti/portrait_eiki",
+    "iconOld": "touhou_ti/icon_eiki",
+    "idleVideoOld": "touhou_ti_video/vid_eiki"
+  },
+  {
+    "dataName": "Waifu65",
+    "portraitYoung": "touhou_ti/portrait_youmu",
+    "iconYoung": "touhou_ti/icon_youmu",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu",
+    "portraitOld": "touhou_ti/portrait_youmu",
+    "iconOld": "touhou_ti/icon_youmu",
+    "idleVideoOld": "touhou_ti_video/vid_youmu"
+  },
+  {
+    "dataName": "Waifu66",
+    "portraitYoung": "touhou_ti/portrait_kyouko",
+    "iconYoung": "touhou_ti/icon_kyouko",
+    "idleVideoYoung": "touhou_ti_video/vid_kyouko",
+    "portraitOld": "touhou_ti/portrait_kyouko",
+    "iconOld": "touhou_ti/icon_kyouko",
+    "idleVideoOld": "touhou_ti_video/vid_kyouko"
+  },
+  {
+    "dataName": "Waifu67",
+    "portraitYoung": "touhou_ti/portrait_alice",
+    "iconYoung": "touhou_ti/icon_alice",
+    "idleVideoYoung": "touhou_ti_video/vid_alice",
+    "portraitOld": "touhou_ti/portrait_alice",
+    "iconOld": "touhou_ti/icon_alice",
+    "idleVideoOld": "touhou_ti_video/vid_alice"
+  },
+  {
+    "dataName": "Waifu68",
+    "portraitYoung": "touhou_ti/portrait_kokoro",
+    "iconYoung": "touhou_ti/icon_kokoro",
+    "idleVideoYoung": "touhou_ti_video/vid_kokoro",
+    "portraitOld": "touhou_ti/portrait_kokoro",
+    "iconOld": "touhou_ti/icon_kokoro",
+    "idleVideoOld": "touhou_ti_video/vid_kokoro"
+  },
+  {
+    "dataName": "Waifu69",
+    "portraitYoung": "touhou_ti/portrait_nazrin",
+    "iconYoung": "touhou_ti/icon_nazrin",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin",
+    "portraitOld": "touhou_ti/portrait_nazrin",
+    "iconOld": "touhou_ti/icon_nazrin",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin"
+  },
+  {
+    "dataName": "Waifu70",
+    "portraitYoung": "touhou_ti/portrait_iku",
+    "iconYoung": "touhou_ti/icon_iku",
+    "idleVideoYoung": "touhou_ti_video/vid_iku",
+    "portraitOld": "touhou_ti/portrait_iku",
+    "iconOld": "touhou_ti/icon_iku",
+    "idleVideoOld": "touhou_ti_video/vid_iku"
+  },
+  {
+    "dataName": "Waifu71",
+    "portraitYoung": "touhou_ti/portrait_nitori",
+    "iconYoung": "touhou_ti/icon_nitori",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori",
+    "portraitOld": "touhou_ti/portrait_nitori",
+    "iconOld": "touhou_ti/icon_nitori",
+    "idleVideoOld": "touhou_ti_video/vid_nitori"
+  },
+  {
+    "dataName": "Waifu72",
+    "portraitYoung": "touhou_ti/portrait_ran",
+    "iconYoung": "touhou_ti/icon_ran",
+    "idleVideoYoung": "touhou_ti_video/vid_ran",
+    "portraitOld": "touhou_ti/portrait_ran",
+    "iconOld": "touhou_ti/icon_ran",
+    "idleVideoOld": "touhou_ti_video/vid_ran"
+  },
+  {
+    "dataName": "Waifu73",
+    "portraitYoung": "touhou_ti/portrait_kikuri",
+    "iconYoung": "touhou_ti/icon_kikuri",
+    "idleVideoYoung": "touhou_ti_video/vid_kikuri",
+    "portraitOld": "touhou_ti/portrait_kikuri",
+    "iconOld": "touhou_ti/icon_kikuri",
+    "idleVideoOld": "touhou_ti_video/vid_kikuri"
+  },
+  {
+    "dataName": "Waifu74",
+    "portraitYoung": "touhou_ti/portrait_shinmyoumaru",
+    "iconYoung": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoYoung": "touhou_ti_video/vid_shinmyoumaru",
+    "portraitOld": "touhou_ti/portrait_shinmyoumaru",
+    "iconOld": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoOld": "touhou_ti_video/vid_shinmyoumaru"
+  },
+  {
+    "dataName": "Waifu75",
+    "portraitYoung": "touhou_ti/portrait_sakuya",
+    "iconYoung": "touhou_ti/icon_sakuya",
+    "idleVideoYoung": "touhou_ti_video/vid_sakuya",
+    "portraitOld": "touhou_ti/portrait_sakuya",
+    "iconOld": "touhou_ti/icon_sakuya",
+    "idleVideoOld": "touhou_ti_video/vid_sakuya"
+  },
+  {
+    "dataName": "Waifu76",
+    "portraitYoung": "touhou_ti/portrait_kogasa",
+    "iconYoung": "touhou_ti/icon_kogasa",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa",
+    "portraitOld": "touhou_ti/portrait_kogasa",
+    "iconOld": "touhou_ti/icon_kogasa",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa"
+  },
+  {
+    "dataName": "Waifu77",
+    "portraitYoung": "touhou_ti/portrait_parsee",
+    "iconYoung": "touhou_ti/icon_parsee",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee",
+    "portraitOld": "touhou_ti/portrait_parsee",
+    "iconOld": "touhou_ti/icon_parsee",
+    "idleVideoOld": "touhou_ti_video/vid_parsee"
+  },
+  {
+    "dataName": "Waifu78",
+    "portraitYoung": "touhou_ti/portrait_reisen",
+    "iconYoung": "touhou_ti/icon_reisen",
+    "idleVideoYoung": "touhou_ti_video/vid_reisen",
+    "portraitOld": "touhou_ti/portrait_reisen",
+    "iconOld": "touhou_ti/icon_reisen",
+    "idleVideoOld": "touhou_ti_video/vid_reisen"
+  },
+  {
+    "dataName": "Waifu79",
+    "portraitYoung": "touhou_ti/portrait_momoyo",
+    "iconYoung": "touhou_ti/icon_momoyo",
+    "idleVideoYoung": "touhou_ti_video/vid_momoyo",
+    "portraitOld": "touhou_ti/portrait_momoyo",
+    "iconOld": "touhou_ti/icon_momoyo",
+    "idleVideoOld": "touhou_ti_video/vid_momoyo"
+  },
+  {
+    "dataName": "Waifu80",
+    "portraitYoung": "touhou_ti/portrait_hina",
+    "iconYoung": "touhou_ti/icon_hina",
+    "idleVideoYoung": "touhou_ti_video/vid_hina",
+    "portraitOld": "touhou_ti/portrait_hina",
+    "iconOld": "touhou_ti/icon_hina",
+    "idleVideoOld": "touhou_ti_video/vid_hina"
+  },
+  {
+    "dataName": "Waifu81",
+    "portraitYoung": "touhou_ti/portrait_maribel",
+    "iconYoung": "touhou_ti/icon_maribel",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel",
+    "portraitOld": "touhou_ti/portrait_maribel",
+    "iconOld": "touhou_ti/icon_maribel",
+    "idleVideoOld": "touhou_ti_video/vid_maribel"
+  },
+  {
+    "dataName": "Waifu82",
+    "portraitYoung": "touhou_ti/portrait_cirno",
+    "iconYoung": "touhou_ti/icon_cirno",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno",
+    "portraitOld": "touhou_ti/portrait_cirno",
+    "iconOld": "touhou_ti/icon_cirno",
+    "idleVideoOld": "touhou_ti_video/vid_cirno"
+  },
+  {
+    "dataName": "Waifu83",
+    "portraitYoung": "touhou_ti/portrait_mamizou",
+    "iconYoung": "touhou_ti/icon_mamizou",
+    "idleVideoYoung": "touhou_ti_video/vid_mamizou",
+    "portraitOld": "touhou_ti/portrait_mamizou",
+    "iconOld": "touhou_ti/icon_mamizou",
+    "idleVideoOld": "touhou_ti_video/vid_mamizou"
+  },
+  {
+    "dataName": "Waifu84",
+    "portraitYoung": "touhou_ti/portrait_iku_b",
+    "iconYoung": "touhou_ti/icon_iku_b",
+    "idleVideoYoung": "touhou_ti_video/vid_iku_b",
+    "portraitOld": "touhou_ti/portrait_iku_b",
+    "iconOld": "touhou_ti/icon_iku_b",
+    "idleVideoOld": "touhou_ti_video/vid_iku_b"
+  },
+  {
+    "dataName": "Waifu85",
+    "portraitYoung": "touhou_ti/portrait_maribel_b",
+    "iconYoung": "touhou_ti/icon_maribel_b",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel_b",
+    "portraitOld": "touhou_ti/portrait_maribel_b",
+    "iconOld": "touhou_ti/icon_maribel_b",
+    "idleVideoOld": "touhou_ti_video/vid_maribel_b"
+  },
+  {
+    "dataName": "Waifu86",
+    "portraitYoung": "touhou_ti/portrait_yachie_b",
+    "iconYoung": "touhou_ti/icon_yachie_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yachie_b",
+    "portraitOld": "touhou_ti/portrait_yachie_b",
+    "iconOld": "touhou_ti/icon_yachie_b",
+    "idleVideoOld": "touhou_ti_video/vid_yachie_b"
+  },
+  {
+    "dataName": "Waifu87",
+    "portraitYoung": "touhou_ti/portrait_tenshi_b",
+    "iconYoung": "touhou_ti/icon_tenshi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi_b",
+    "portraitOld": "touhou_ti/portrait_tenshi_b",
+    "iconOld": "touhou_ti/icon_tenshi_b",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi_b"
+  },
+  {
+    "dataName": "Waifu88",
+    "portraitYoung": "touhou_ti/portrait_kanako_b",
+    "iconYoung": "touhou_ti/icon_kanako_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako_b",
+    "portraitOld": "touhou_ti/portrait_kanako_b",
+    "iconOld": "touhou_ti/icon_kanako_b",
+    "idleVideoOld": "touhou_ti_video/vid_kanako_b"
+  },
+  {
+    "dataName": "Waifu89",
+    "portraitYoung": "touhou_ti/portrait_nitori_b",
+    "iconYoung": "touhou_ti/icon_nitori_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori_b",
+    "portraitOld": "touhou_ti/portrait_nitori_b",
+    "iconOld": "touhou_ti/icon_nitori_b",
+    "idleVideoOld": "touhou_ti_video/vid_nitori_b"
+  },
+  {
+    "dataName": "Waifu90",
+    "portraitYoung": "touhou_ti/portrait_kogasa_b",
+    "iconYoung": "touhou_ti/icon_kogasa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa_b",
+    "portraitOld": "touhou_ti/portrait_kogasa_b",
+    "iconOld": "touhou_ti/icon_kogasa_b",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa_b"
+  },
+  {
+    "dataName": "Waifu91",
+    "portraitYoung": "touhou_ti/portrait_wriggle_b",
+    "iconYoung": "touhou_ti/icon_wriggle_b",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle_b",
+    "portraitOld": "touhou_ti/portrait_wriggle_b",
+    "iconOld": "touhou_ti/icon_wriggle_b",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle_b"
+  },
+  {
+    "dataName": "Waifu92",
+    "portraitYoung": "touhou_ti/portrait_star_b",
+    "iconYoung": "touhou_ti/icon_star_b",
+    "idleVideoYoung": "touhou_ti_video/vid_star_b",
+    "portraitOld": "touhou_ti/portrait_star_b",
+    "iconOld": "touhou_ti/icon_star_b",
+    "idleVideoOld": "touhou_ti_video/vid_star_b"
+  },
+  {
+    "dataName": "Waifu93",
+    "portraitYoung": "touhou_ti/portrait_shion_b",
+    "iconYoung": "touhou_ti/icon_shion_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shion_b",
+    "portraitOld": "touhou_ti/portrait_shion_b",
+    "iconOld": "touhou_ti/icon_shion_b",
+    "idleVideoOld": "touhou_ti_video/vid_shion_b"
+  },
+  {
+    "dataName": "Waifu94",
+    "portraitYoung": "touhou_ti/portrait_youmu_b",
+    "iconYoung": "touhou_ti/icon_youmu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu_b",
+    "portraitOld": "touhou_ti/portrait_youmu_b",
+    "iconOld": "touhou_ti/icon_youmu_b",
+    "idleVideoOld": "touhou_ti_video/vid_youmu_b"
+  },
+  {
+    "dataName": "Waifu95",
+    "portraitYoung": "touhou_ti/portrait_joon_b",
+    "iconYoung": "touhou_ti/icon_joon_b",
+    "idleVideoYoung": "touhou_ti_video/vid_joon_b",
+    "portraitOld": "touhou_ti/portrait_joon_b",
+    "iconOld": "touhou_ti/icon_joon_b",
+    "idleVideoOld": "touhou_ti_video/vid_joon_b"
+  },
+  {
+    "dataName": "Waifu96",
+    "portraitYoung": "touhou_ti/portrait_yumeko_b",
+    "iconYoung": "touhou_ti/icon_yumeko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yumeko_b",
+    "portraitOld": "touhou_ti/portrait_yumeko_b",
+    "iconOld": "touhou_ti/icon_yumeko_b",
+    "idleVideoOld": "touhou_ti_video/vid_yumeko_b"
+  },
+  {
+    "dataName": "Waifu97",
+    "portraitYoung": "touhou_ti/portrait_byakuren_b",
+    "iconYoung": "touhou_ti/icon_byakuren_b",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren_b",
+    "portraitOld": "touhou_ti/portrait_byakuren_b",
+    "iconOld": "touhou_ti/icon_byakuren_b",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren_b"
+  },
+  {
+    "dataName": "Waifu98",
+    "portraitYoung": "touhou_ti/portrait_mokou_b",
+    "iconYoung": "touhou_ti/icon_mokou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_b",
+    "portraitOld": "touhou_ti/portrait_mokou_b",
+    "iconOld": "touhou_ti/icon_mokou_b",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_b"
+  },
+  {
+    "dataName": "Waifu99",
+    "portraitYoung": "touhou_ti/portrait_sunny_b",
+    "iconYoung": "touhou_ti/icon_sunny_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny_b",
+    "portraitOld": "touhou_ti/portrait_sunny_b",
+    "iconOld": "touhou_ti/icon_sunny_b",
+    "idleVideoOld": "touhou_ti_video/vid_sunny_b"
+  },
+  {
+    "dataName": "Waifu99_2",
+    "portraitYoung": "touhou_ti/portrait_ran_b",
+    "iconYoung": "touhou_ti/icon_ran_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ran_b",
+    "portraitOld": "touhou_ti/portrait_ran_b",
+    "iconOld": "touhou_ti/icon_ran_b",
+    "idleVideoOld": "touhou_ti_video/vid_ran_b"
+  },
+  {
+    "dataName": "Waifu100",
+    "portraitYoung": "touhou_ti/portrait_mokou_alt",
+    "iconYoung": "touhou_ti/icon_mokou_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_alt",
+    "portraitOld": "touhou_ti/portrait_mokou_alt",
+    "iconOld": "touhou_ti/icon_mokou_alt",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_alt"
+  },
+  {
+    "dataName": "Waifu101",
+    "portraitYoung": "touhou_ti/portrait_nazrin_b",
+    "iconYoung": "touhou_ti/icon_nazrin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin_b",
+    "portraitOld": "touhou_ti/portrait_nazrin_b",
+    "iconOld": "touhou_ti/icon_nazrin_b",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin_b"
+  },
+  {
+    "dataName": "Waifu102",
+    "portraitYoung": "touhou_ti/portrait_sanae_wing",
+    "iconYoung": "touhou_ti/icon_sanae_wing",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_wing",
+    "portraitOld": "touhou_ti/portrait_sanae_wing",
+    "iconOld": "touhou_ti/icon_sanae_wing",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_wing"
+  },
+  {
+    "dataName": "Waifu103",
+    "portraitYoung": "touhou_ti/portrait_yuki_b",
+    "iconYoung": "touhou_ti/icon_yuki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki_b",
+    "portraitOld": "touhou_ti/portrait_yuki_b",
+    "iconOld": "touhou_ti/icon_yuki_b",
+    "idleVideoOld": "touhou_ti_video/vid_yuki_b"
+  },
+  {
+    "dataName": "Waifu104",
+    "portraitYoung": "touhou_ti/portrait_medicine_b",
+    "iconYoung": "touhou_ti/icon_medicine_b",
+    "idleVideoYoung": "touhou_ti_video/vid_medicine_b",
+    "portraitOld": "touhou_ti/portrait_medicine_b",
+    "iconOld": "touhou_ti/icon_medicine_b",
+    "idleVideoOld": "touhou_ti_video/vid_medicine_b"
+  },
+  {
+    "dataName": "Waifu105",
+    "portraitYoung": "touhou_ti/portrait_luna_b",
+    "iconYoung": "touhou_ti/icon_luna_b",
+    "idleVideoYoung": "touhou_ti_video/vid_luna_b",
+    "portraitOld": "touhou_ti/portrait_luna_b",
+    "iconOld": "touhou_ti/icon_luna_b",
+    "idleVideoOld": "touhou_ti_video/vid_luna_b"
+  },
+  {
+    "dataName": "Waifu106",
+    "portraitYoung": "touhou_ti/portrait_rin_b",
+    "iconYoung": "touhou_ti/icon_rin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_rin_b",
+    "portraitOld": "touhou_ti/portrait_rin_b",
+    "iconOld": "touhou_ti/icon_rin_b",
+    "idleVideoOld": "touhou_ti_video/vid_rin_b"
+  },
+  {
+    "dataName": "Waifu107",
+    "portraitYoung": "touhou_ti/portrait_suwako_alt",
+    "iconYoung": "touhou_ti/icon_suwako_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako_alt",
+    "portraitOld": "touhou_ti/portrait_suwako_alt",
+    "iconOld": "touhou_ti/icon_suwako_alt",
+    "idleVideoOld": "touhou_ti_video/vid_suwako_alt"
+  },
+  {
+    "dataName": "Waifu108",
+    "portraitYoung": "touhou_ti/portrait_kosuzu_b",
+    "iconYoung": "touhou_ti/icon_kosuzu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu_b",
+    "portraitOld": "touhou_ti/portrait_kosuzu_b",
+    "iconOld": "touhou_ti/icon_kosuzu_b",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu_b"
+  },
+  {
+    "dataName": "Waifu109",
+    "portraitYoung": "touhou_ti/portrait_sanae_alt",
+    "iconYoung": "touhou_ti/icon_sanae_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_alt",
+    "portraitOld": "touhou_ti/portrait_sanae_alt",
+    "iconOld": "touhou_ti/icon_sanae_alt",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_alt"
+  },
+  {
+    "dataName": "Waifu110",
+    "portraitYoung": "touhou_ti/portrait_mai_b",
+    "iconYoung": "touhou_ti/icon_mai_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mai_b",
+    "portraitOld": "touhou_ti/portrait_mai_b",
+    "iconOld": "touhou_ti/icon_mai_b",
+    "idleVideoOld": "touhou_ti_video/vid_mai_b"
+  },
+  {
+    "dataName": "Waifu111",
+    "portraitYoung": "touhou_ti/portrait_nue_b",
+    "iconYoung": "touhou_ti/icon_nue_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nue_b",
+    "portraitOld": "touhou_ti/portrait_nue_b",
+    "iconOld": "touhou_ti/icon_nue_b",
+    "idleVideoOld": "touhou_ti_video/vid_nue_b"
+  },
+  {
+    "dataName": "Waifu112",
+    "portraitYoung": "touhou_ti/portrait_tokiko_b",
+    "iconYoung": "touhou_ti/icon_tokiko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko_b",
+    "portraitOld": "touhou_ti/portrait_tokiko_b",
+    "iconOld": "touhou_ti/icon_tokiko_b",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko_b"
+  },
+  {
+    "dataName": "Waifu113",
+    "portraitYoung": "touhou_ti/portrait_shinki_b",
+    "iconYoung": "touhou_ti/icon_shinki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shinki_b",
+    "portraitOld": "touhou_ti/portrait_shinki_b",
+    "iconOld": "touhou_ti/icon_shinki_b",
+    "idleVideoOld": "touhou_ti_video/vid_shinki_b"
+  },
+  {
+    "dataName": "Waifu114",
+    "portraitYoung": "touhou_ti/portrait_hina_b",
+    "iconYoung": "touhou_ti/icon_hina_b",
+    "idleVideoYoung": "touhou_ti_video/vid_hina_b",
+    "portraitOld": "touhou_ti/portrait_hina_b",
+    "iconOld": "touhou_ti/icon_hina_b",
+    "idleVideoOld": "touhou_ti_video/vid_hina_b"
+  },
+  {
+    "dataName": "Waifu115",
+    "portraitYoung": "touhou_ti/portrait_lily_b",
+    "iconYoung": "touhou_ti/icon_lily_b",
+    "idleVideoYoung": "touhou_ti_video/vid_lily_b",
+    "portraitOld": "touhou_ti/portrait_lily_b",
+    "iconOld": "touhou_ti/icon_lily_b",
+    "idleVideoOld": "touhou_ti_video/vid_lily_b"
+  },
+  {
+    "dataName": "Waifu116",
+    "portraitYoung": "touhou_ti/portrait_sannyo_b",
+    "iconYoung": "touhou_ti/icon_sannyo_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo_b",
+    "portraitOld": "touhou_ti/portrait_sannyo_b",
+    "iconOld": "touhou_ti/icon_sannyo_b",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo_b"
+  },
+  {
+    "dataName": "Waifu117",
+    "portraitYoung": "touhou_ti/portrait_megumu_b",
+    "iconYoung": "touhou_ti/icon_megumu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu_b",
+    "portraitOld": "touhou_ti/portrait_megumu_b",
+    "iconOld": "touhou_ti/icon_megumu_b",
+    "idleVideoOld": "touhou_ti_video/vid_megumu_b"
+  },
+  {
+    "dataName": "Waifu118",
+    "portraitYoung": "touhou_ti/portrait_ichirin_b",
+    "iconYoung": "touhou_ti/icon_ichirin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin_b",
+    "portraitOld": "touhou_ti/portrait_ichirin_b",
+    "iconOld": "touhou_ti/icon_ichirin_b",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin_b"
+  },
+  {
+    "dataName": "Waifu119",
+    "portraitYoung": "touhou_ti/portrait_mayumi_b",
+    "iconYoung": "touhou_ti/icon_mayumi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi_b",
+    "portraitOld": "touhou_ti/portrait_mayumi_b",
+    "iconOld": "touhou_ti/icon_mayumi_b",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi_b"
+  },
+  {
+    "dataName": "Waifu120",
+    "portraitYoung": "touhou_ti/portrait_parsee_b",
+    "iconYoung": "touhou_ti/icon_parsee_b",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee_b",
+    "portraitOld": "touhou_ti/portrait_parsee_b",
+    "iconOld": "touhou_ti/icon_parsee_b",
+    "idleVideoOld": "touhou_ti_video/vid_parsee_b"
+  },
+  {
+    "dataName": "Waifu121",
+    "portraitYoung": "touhou_ti/portrait_alice_b",
+    "iconYoung": "touhou_ti/icon_alice_b",
+    "idleVideoYoung": "touhou_ti_video/vid_alice_b",
+    "portraitOld": "touhou_ti/portrait_alice_b",
+    "iconOld": "touhou_ti/icon_alice_b",
+    "idleVideoOld": "touhou_ti_video/vid_alice_b"
+  },
+  {
+    "dataName": "Waifu122",
+    "portraitYoung": "touhou_ti/portrait_momoyo_b",
+    "iconYoung": "touhou_ti/icon_momoyo_b",
+    "idleVideoYoung": "touhou_ti_video/vid_momoyo_b",
+    "portraitOld": "touhou_ti/portrait_momoyo_b",
+    "iconOld": "touhou_ti/icon_momoyo_b",
+    "idleVideoOld": "touhou_ti_video/vid_momoyo_b"
+  },
+  {
+    "dataName": "Waifu123",
+    "portraitYoung": "touhou_ti/portrait_daiyousei_b",
+    "iconYoung": "touhou_ti/icon_daiyousei_b",
+    "idleVideoYoung": "touhou_ti_video/vid_daiyousei_b",
+    "portraitOld": "touhou_ti/portrait_daiyousei_b",
+    "iconOld": "touhou_ti/icon_daiyousei_b",
+    "idleVideoOld": "touhou_ti_video/vid_daiyousei_b"
+  },
+  {
+    "dataName": "Waifu124",
+    "portraitYoung": "touhou_ti/portrait_kyouko_b",
+    "iconYoung": "touhou_ti/icon_kyouko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kyouko_b",
+    "portraitOld": "touhou_ti/portrait_kyouko_b",
+    "iconOld": "touhou_ti/icon_kyouko_b",
+    "idleVideoOld": "touhou_ti_video/vid_kyouko_b"
+  },
+  {
+    "dataName": "Waifu125",
+    "portraitYoung": "touhou_ti/portrait_cirno_b",
+    "iconYoung": "touhou_ti/icon_cirno_b",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno_b",
+    "portraitOld": "touhou_ti/portrait_cirno_b",
+    "iconOld": "touhou_ti/icon_cirno_b",
+    "idleVideoOld": "touhou_ti_video/vid_cirno_b"
+  },
+  {
+    "dataName": "Waifu126",
+    "portraitYoung": "touhou_ti/portrait_orange_b",
+    "iconYoung": "touhou_ti/icon_orange_b",
+    "idleVideoYoung": "touhou_ti_video/vid_orange_b",
+    "portraitOld": "touhou_ti/portrait_orange_b",
+    "iconOld": "touhou_ti/icon_orange_b",
+    "idleVideoOld": "touhou_ti_video/vid_orange_b"
+  },
+  {
+    "dataName": "Waifu127",
+    "portraitYoung": "touhou_ti/portrait_tsukasa_b",
+    "iconYoung": "touhou_ti/icon_tsukasa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tsukasa_b",
+    "portraitOld": "touhou_ti/portrait_tsukasa_b",
+    "iconOld": "touhou_ti/icon_tsukasa_b",
+    "idleVideoOld": "touhou_ti_video/vid_tsukasa_b"
+  },
+  {
+    "dataName": "Waifu128",
+    "portraitYoung": "touhou_ti/portrait_lilyblack_b",
+    "iconYoung": "touhou_ti/icon_lilyblack_b",
+    "idleVideoYoung": "touhou_ti_video/vid_lilyblack_b",
+    "portraitOld": "touhou_ti/portrait_lilyblack_b",
+    "iconOld": "touhou_ti/icon_lilyblack_b",
+    "idleVideoOld": "touhou_ti_video/vid_lilyblack_b"
+  },
+  {
+    "dataName": "Waifu129",
+    "portraitYoung": "touhou_ti/portrait_mamizou_b",
+    "iconYoung": "touhou_ti/icon_mamizou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mamizou_b",
+    "portraitOld": "touhou_ti/portrait_mamizou_b",
+    "iconOld": "touhou_ti/icon_mamizou_b",
+    "idleVideoOld": "touhou_ti_video/vid_mamizou_b"
+  },
+  {
+    "dataName": "Waifu130",
+    "portraitYoung": "touhou_ti/portrait_clownpiece_b",
+    "iconYoung": "touhou_ti/icon_clownpiece_b",
+    "idleVideoYoung": "touhou_ti_video/vid_clownpiece_b",
+    "portraitOld": "touhou_ti/portrait_clownpiece_b",
+    "iconOld": "touhou_ti/icon_clownpiece_b",
+    "idleVideoOld": "touhou_ti_video/vid_clownpiece_b"
+  },
+  {
+    "dataName": "Waifu131",
+    "portraitYoung": "touhou_ti/portrait_rumia_b",
+    "iconYoung": "touhou_ti/icon_rumia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_rumia_b",
+    "portraitOld": "touhou_ti/portrait_rumia_b",
+    "iconOld": "touhou_ti/icon_rumia_b",
+    "idleVideoOld": "touhou_ti_video/vid_rumia_b"
+  },
+  {
+    "dataName": "Waifu132",
+    "portraitYoung": "touhou_ti/portrait_sanae_b",
+    "iconYoung": "touhou_ti/icon_sanae_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_b",
+    "portraitOld": "touhou_ti/portrait_sanae_b",
+    "iconOld": "touhou_ti/icon_sanae_b",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_b"
+  },
+  {
+    "dataName": "Waifu133",
+    "portraitYoung": "touhou_ti/portrait_kagerou_b",
+    "iconYoung": "touhou_ti/icon_kagerou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kagerou_b",
+    "portraitOld": "touhou_ti/portrait_kagerou_b",
+    "iconOld": "touhou_ti/icon_kagerou_b",
+    "idleVideoOld": "touhou_ti_video/vid_kagerou_b"
+  },
+  {
+    "dataName": "Waifu134",
+    "portraitYoung": "touhou_ti/portrait_patchouli_b",
+    "iconYoung": "touhou_ti/icon_patchouli_b",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli_b",
+    "portraitOld": "touhou_ti/portrait_patchouli_b",
+    "iconOld": "touhou_ti/icon_patchouli_b",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli_b"
+  },
+  {
+    "dataName": "Waifu135",
+    "portraitYoung": "touhou_ti/portrait_aya_b",
+    "iconYoung": "touhou_ti/icon_aya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_aya_b",
+    "portraitOld": "touhou_ti/portrait_aya_b",
+    "iconOld": "touhou_ti/icon_aya_b",
+    "idleVideoOld": "touhou_ti_video/vid_aya_b"
+  },
+  {
+    "dataName": "Waifu136",
+    "portraitYoung": "touhou_ti/portrait_koishi_b",
+    "iconYoung": "touhou_ti/icon_koishi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_koishi_b",
+    "portraitOld": "touhou_ti/portrait_koishi_b",
+    "iconOld": "touhou_ti/icon_koishi_b",
+    "idleVideoOld": "touhou_ti_video/vid_koishi_b"
+  },
+  {
+    "dataName": "Waifu137",
+    "portraitYoung": "touhou_ti/portrait_miyoi_b",
+    "iconYoung": "touhou_ti/icon_miyoi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_miyoi_b",
+    "portraitOld": "touhou_ti/portrait_miyoi_b",
+    "iconOld": "touhou_ti/icon_miyoi_b",
+    "idleVideoOld": "touhou_ti_video/vid_miyoi_b"
+  },
+  {
+    "dataName": "Waifu138",
+    "portraitYoung": "touhou_ti/portrait_patchouli_alt",
+    "iconYoung": "touhou_ti/icon_patchouli_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli_alt",
+    "portraitOld": "touhou_ti/portrait_patchouli_alt",
+    "iconOld": "touhou_ti/icon_patchouli_alt",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli_alt"
+  },
+  {
+    "dataName": "Waifu139",
+    "portraitYoung": "touhou_ti/portrait_shinmyoumaru_b",
+    "iconYoung": "touhou_ti/icon_shinmyoumaru_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shinmyoumaru_b",
+    "portraitOld": "touhou_ti/portrait_shinmyoumaru_b",
+    "iconOld": "touhou_ti/icon_shinmyoumaru_b",
+    "idleVideoOld": "touhou_ti_video/vid_shinmyoumaru_b"
+  },
+  {
+    "dataName": "Waifu140",
+    "portraitYoung": "touhou_ti/portrait_koakuma_b",
+    "iconYoung": "touhou_ti/icon_koakuma_b",
+    "idleVideoYoung": "touhou_ti_video/vid_koakuma_b",
+    "portraitOld": "touhou_ti/portrait_koakuma_b",
+    "iconOld": "touhou_ti/icon_koakuma_b",
+    "idleVideoOld": "touhou_ti_video/vid_koakuma_b"
+  },
+  {
+    "dataName": "Waifu141",
+    "portraitYoung": "touhou_ti/portrait_sakuya_b",
+    "iconYoung": "touhou_ti/icon_sakuya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sakuya_b",
+    "portraitOld": "touhou_ti/portrait_sakuya_b",
+    "iconOld": "touhou_ti/icon_sakuya_b",
+    "idleVideoOld": "touhou_ti_video/vid_sakuya_b"
+  },
+  {
+    "dataName": "Waifu142",
+    "portraitYoung": "touhou_ti/portrait_aya_alt",
+    "iconYoung": "touhou_ti/icon_aya_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_aya_alt",
+    "portraitOld": "touhou_ti/portrait_aya_alt",
+    "iconOld": "touhou_ti/icon_aya_alt",
+    "idleVideoOld": "touhou_ti_video/vid_aya_alt"
+  },
+  {
+    "dataName": "Waifu143",
+    "portraitYoung": "touhou_ti/portrait_cirno_alt",
+    "iconYoung": "touhou_ti/icon_cirno_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno_alt",
+    "portraitOld": "touhou_ti/portrait_cirno_alt",
+    "iconOld": "touhou_ti/icon_cirno_alt",
+    "idleVideoOld": "touhou_ti_video/vid_cirno_alt"
+  },
+  {
+    "dataName": "Waifu144",
+    "portraitYoung": "touhou_ti/portrait_mystia_b",
+    "iconYoung": "touhou_ti/icon_mystia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mystia_b",
+    "portraitOld": "touhou_ti/portrait_mystia_b",
+    "iconOld": "touhou_ti/icon_mystia_b",
+    "idleVideoOld": "touhou_ti_video/vid_mystia_b"
+  },
+  {
+    "dataName": "Waifu145",
+    "portraitYoung": "touhou_ti/portrait_momiji_b",
+    "iconYoung": "touhou_ti/icon_momiji_b",
+    "idleVideoYoung": "touhou_ti_video/vid_momiji_b",
+    "portraitOld": "touhou_ti/portrait_momiji_b",
+    "iconOld": "touhou_ti/icon_momiji_b",
+    "idleVideoOld": "touhou_ti_video/vid_momiji_b"
+  },
+  {
+    "dataName": "Waifu146",
+    "portraitYoung": "touhou_ti/portrait_reisen_b",
+    "iconYoung": "touhou_ti/icon_reisen_b",
+    "idleVideoYoung": "touhou_ti_video/vid_reisen_b",
+    "portraitOld": "touhou_ti/portrait_reisen_b",
+    "iconOld": "touhou_ti/icon_reisen_b",
+    "idleVideoOld": "touhou_ti_video/vid_reisen_b"
+  },
+  {
+    "dataName": "Waifu147",
+    "portraitYoung": "touhou_ti/portrait_renko_b",
+    "iconYoung": "touhou_ti/icon_renko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_renko_b",
+    "portraitOld": "touhou_ti/portrait_renko_b",
+    "iconOld": "touhou_ti/icon_renko_b",
+    "idleVideoOld": "touhou_ti_video/vid_renko_b"
+  },
+  {
+    "dataName": "Waifu148",
+    "portraitYoung": "touhou_ti/portrait_suwako_b",
+    "iconYoung": "touhou_ti/icon_suwako_b",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako_b",
+    "portraitOld": "touhou_ti/portrait_suwako_b",
+    "iconOld": "touhou_ti/icon_suwako_b",
+    "idleVideoOld": "touhou_ti_video/vid_suwako_b"
+  },
+  {
+    "dataName": "Waifu149",
+    "portraitYoung": "touhou_ti/portrait_satori_b",
+    "iconYoung": "touhou_ti/icon_satori_b",
+    "idleVideoYoung": "touhou_ti_video/vid_satori_b",
+    "portraitOld": "touhou_ti/portrait_satori_b",
+    "iconOld": "touhou_ti/icon_satori_b",
+    "idleVideoOld": "touhou_ti_video/vid_satori_b"
+  },
+  {
+    "dataName": "Waifu150",
+    "portraitYoung": "touhou_ti/portrait_sekibanki_b",
+    "iconYoung": "touhou_ti/icon_sekibanki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sekibanki_b",
+    "portraitOld": "touhou_ti/portrait_sekibanki_b",
+    "iconOld": "touhou_ti/icon_sekibanki_b",
+    "idleVideoOld": "touhou_ti_video/vid_sekibanki_b"
+  },
+  {
+    "dataName": "Waifu151",
+    "portraitYoung": "touhou_ti/portrait_hatate_b",
+    "iconYoung": "touhou_ti/icon_hatate_b",
+    "idleVideoYoung": "touhou_ti_video/vid_hatate_b",
+    "portraitOld": "touhou_ti/portrait_hatate_b",
+    "iconOld": "touhou_ti/icon_hatate_b",
+    "idleVideoOld": "touhou_ti_video/vid_hatate_b"
+  },
+  {
+    "dataName": "Waifu152",
+    "portraitYoung": "touhou_ti/portrait_eiki_b",
+    "iconYoung": "touhou_ti/icon_eiki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_eiki_b",
+    "portraitOld": "touhou_ti/portrait_eiki_b",
+    "iconOld": "touhou_ti/icon_eiki_b",
+    "idleVideoOld": "touhou_ti_video/vid_eiki_b"
+  },
+  {
+    "dataName": "Waifu153",
+    "portraitYoung": "touhou_ti/portrait_kaguya_alt",
+    "iconYoung": "touhou_ti/icon_kaguya_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_kaguya_alt",
+    "portraitOld": "touhou_ti/portrait_kaguya_alt",
+    "iconOld": "touhou_ti/icon_kaguya_alt",
+    "idleVideoOld": "touhou_ti_video/vid_kaguya_alt"
+  },
+  {
+    "dataName": "Waifu154",
+    "portraitYoung": "touhou_ti/portrait_flandre_b",
+    "iconYoung": "touhou_ti/icon_flandre_b",
+    "idleVideoYoung": "touhou_ti_video/vid_flandre_b",
+    "portraitOld": "touhou_ti/portrait_flandre_b",
+    "iconOld": "touhou_ti/icon_flandre_b",
+    "idleVideoOld": "touhou_ti_video/vid_flandre_b"
+  },
+  {
+    "dataName": "Waifu155",
+    "portraitYoung": "touhou_ti/portrait_yuyuko_b",
+    "iconYoung": "touhou_ti/icon_yuyuko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yuyuko_b",
+    "portraitOld": "touhou_ti/portrait_yuyuko_b",
+    "iconOld": "touhou_ti/icon_yuyuko_b",
+    "idleVideoOld": "touhou_ti_video/vid_yuyuko_b"
+  },
+  {
+    "dataName": "Waifu156",
+    "portraitYoung": "touhou_ti/portrait_yuyuko_alt",
+    "iconYoung": "touhou_ti/icon_yuyuko_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_yuyuko_alt",
+    "portraitOld": "touhou_ti/portrait_yuyuko_alt",
+    "iconOld": "touhou_ti/icon_yuyuko_alt",
+    "idleVideoOld": "touhou_ti_video/vid_yuyuko_alt"
+  },
+  {
+    "dataName": "Waifu157",
+    "portraitYoung": "touhou_ti/portrait_yukari_alt",
+    "iconYoung": "touhou_ti/icon_yukari_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_yukari_alt",
+    "portraitOld": "touhou_ti/portrait_yukari_alt",
+    "iconOld": "touhou_ti/icon_yukari_alt",
+    "idleVideoOld": "touhou_ti_video/vid_yukari_alt"
+  },
+  {
+    "dataName": "Waifu158",
+    "portraitYoung": "touhou_ti/portrait_flandre_alt",
+    "iconYoung": "touhou_ti/icon_flandre_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_flandre_alt",
+    "portraitOld": "touhou_ti/portrait_flandre_alt",
+    "iconOld": "touhou_ti/icon_flandre_alt",
+    "idleVideoOld": "touhou_ti_video/vid_flandre_alt"
+  },
+  {
+    "dataName": "Waifu159",
+    "portraitYoung": "touhou_ti/portrait_remilia_b",
+    "iconYoung": "touhou_ti/icon_remilia_b",
+    "idleVideoYoung": "touhou_ti_video/vid_remilia_b",
+    "portraitOld": "touhou_ti/portrait_remilia_b",
+    "iconOld": "touhou_ti/icon_remilia_b",
+    "idleVideoOld": "touhou_ti_video/vid_remilia_b"
+  },
+  {
+    "dataName": "Waifu160",
+    "portraitYoung": "touhou_ti/portrait_marisa_b",
+    "iconYoung": "touhou_ti/icon_marisa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_marisa_b",
+    "portraitOld": "touhou_ti/portrait_marisa_b",
+    "iconOld": "touhou_ti/icon_marisa_b",
+    "idleVideoOld": "touhou_ti_video/vid_marisa_b"
+  },
+  {
+    "dataName": "Waifu161",
+    "portraitYoung": "touhou_ti/portrait_remilia_alt",
+    "iconYoung": "touhou_ti/icon_remilia_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_remilia_alt",
+    "portraitOld": "touhou_ti/portrait_remilia_alt",
+    "iconOld": "touhou_ti/icon_remilia_alt",
+    "idleVideoOld": "touhou_ti_video/vid_remilia_alt"
+  },
+  {
+    "dataName": "Waifu162",
+    "portraitYoung": "touhou_ti/portrait_reimu_b",
+    "iconYoung": "touhou_ti/icon_reimu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_reimu_b",
+    "portraitOld": "touhou_ti/portrait_reimu_b",
+    "iconOld": "touhou_ti/icon_reimu_b",
+    "idleVideoOld": "touhou_ti_video/vid_reimu_b"
+  },
+  {
+    "dataName": "Waifu163",
+    "portraitYoung": "touhou_ti/portrait_eirin_alt_b",
+    "iconYoung": "touhou_ti/icon_eirin_alt_b",
+    "idleVideoYoung": "touhou_ti_video/vid_eirin_alt_b",
+    "portraitOld": "touhou_ti/portrait_eirin_alt_b",
+    "iconOld": "touhou_ti/icon_eirin_alt_b",
+    "idleVideoOld": "touhou_ti_video/vid_eirin_alt_b"
+  },
+  {
+    "dataName": "Waifu164",
+    "portraitYoung": "touhou_ti/portrait_yukari_b",
+    "iconYoung": "touhou_ti/icon_yukari_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yukari_b",
+    "portraitOld": "touhou_ti/portrait_yukari_b",
+    "iconOld": "touhou_ti/icon_yukari_b",
+    "idleVideoOld": "touhou_ti_video/vid_yukari_b"
+  },
+  {
+    "dataName": "Waifu165",
+    "portraitYoung": "touhou_ti/portrait_marisa_alt",
+    "iconYoung": "touhou_ti/icon_marisa_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_marisa_alt",
+    "portraitOld": "touhou_ti/portrait_marisa_alt",
+    "iconOld": "touhou_ti/icon_marisa_alt",
+    "idleVideoOld": "touhou_ti_video/vid_marisa_alt"
+  },
+  {
+    "dataName": "Waifu166",
+    "portraitYoung": "touhou_ti/portrait_kaguya_b",
+    "iconYoung": "touhou_ti/icon_kaguya_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kaguya_b",
+    "portraitOld": "touhou_ti/portrait_kaguya_b",
+    "iconOld": "touhou_ti/icon_kaguya_b",
+    "idleVideoOld": "touhou_ti_video/vid_kaguya_b"
+  },
+  {
+    "dataName": "Waifu167",
+    "portraitYoung": "touhou_ti/portrait_sannyo",
+    "iconYoung": "touhou_ti/icon_sannyo",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo",
+    "portraitOld": "touhou_ti/portrait_sannyo",
+    "iconOld": "touhou_ti/icon_sannyo",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo"
+  },
+  {
+    "dataName": "Waifu168",
+    "portraitYoung": "touhou_ti/portrait_mokou",
+    "iconYoung": "touhou_ti/icon_mokou",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou",
+    "portraitOld": "touhou_ti/portrait_mokou",
+    "iconOld": "touhou_ti/icon_mokou",
+    "idleVideoOld": "touhou_ti_video/vid_mokou"
+  },
+  {
+    "dataName": "Waifu169",
+    "portraitYoung": "touhou_ti/portrait_joon",
+    "iconYoung": "touhou_ti/icon_joon",
+    "idleVideoYoung": "touhou_ti_video/vid_joon",
+    "portraitOld": "touhou_ti/portrait_joon",
+    "iconOld": "touhou_ti/icon_joon",
+    "idleVideoOld": "touhou_ti_video/vid_joon"
+  },
+  {
+    "dataName": "Waifu170",
+    "portraitYoung": "touhou_ti/portrait_daiyousei",
+    "iconYoung": "touhou_ti/icon_daiyousei",
+    "idleVideoYoung": "touhou_ti_video/vid_daiyousei",
+    "portraitOld": "touhou_ti/portrait_daiyousei",
+    "iconOld": "touhou_ti/icon_daiyousei",
+    "idleVideoOld": "touhou_ti_video/vid_daiyousei"
+  },
+  {
+    "dataName": "Waifu171",
+    "portraitYoung": "touhou_ti/portrait_ichirin",
+    "iconYoung": "touhou_ti/icon_ichirin",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin",
+    "portraitOld": "touhou_ti/portrait_ichirin",
+    "iconOld": "touhou_ti/icon_ichirin",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin"
+  },
+  {
+    "dataName": "Waifu172",
+    "portraitYoung": "touhou_ti/portrait_megumu",
+    "iconYoung": "touhou_ti/icon_megumu",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu",
+    "portraitOld": "touhou_ti/portrait_megumu",
+    "iconOld": "touhou_ti/icon_megumu",
+    "idleVideoOld": "touhou_ti_video/vid_megumu"
+  },
+  {
+    "dataName": "Waifu173",
+    "portraitYoung": "touhou_ti/portrait_hatate",
+    "iconYoung": "touhou_ti/icon_hatate",
+    "idleVideoYoung": "touhou_ti_video/vid_hatate",
+    "portraitOld": "touhou_ti/portrait_hatate",
+    "iconOld": "touhou_ti/icon_hatate",
+    "idleVideoOld": "touhou_ti_video/vid_hatate"
+  },
+  {
+    "dataName": "Waifu174",
+    "portraitYoung": "touhou_ti/portrait_suwako",
+    "iconYoung": "touhou_ti/icon_suwako",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako",
+    "portraitOld": "touhou_ti/portrait_suwako",
+    "iconOld": "touhou_ti/icon_suwako",
+    "idleVideoOld": "touhou_ti_video/vid_suwako"
+  },
+  {
+    "dataName": "Waifu175",
+    "portraitYoung": "touhou_ti/portrait_tenshi",
+    "iconYoung": "touhou_ti/icon_tenshi",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi",
+    "portraitOld": "touhou_ti/portrait_tenshi",
+    "iconOld": "touhou_ti/icon_tenshi",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi"
+  },
+  {
+    "dataName": "Waifu176",
+    "portraitYoung": "touhou_ti/portrait_orange",
+    "iconYoung": "touhou_ti/icon_orange",
+    "idleVideoYoung": "touhou_ti_video/vid_orange",
+    "portraitOld": "touhou_ti/portrait_orange",
+    "iconOld": "touhou_ti/icon_orange",
+    "idleVideoOld": "touhou_ti_video/vid_orange"
+  },
+  {
+    "dataName": "Waifu177",
+    "portraitYoung": "touhou_ti/portrait_patchouli",
+    "iconYoung": "touhou_ti/icon_patchouli",
+    "idleVideoYoung": "touhou_ti_video/vid_patchouli",
+    "portraitOld": "touhou_ti/portrait_patchouli",
+    "iconOld": "touhou_ti/icon_patchouli",
+    "idleVideoOld": "touhou_ti_video/vid_patchouli"
+  },
+  {
+    "dataName": "Waifu178",
+    "portraitYoung": "touhou_ti/portrait_tokiko",
+    "iconYoung": "touhou_ti/icon_tokiko",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko",
+    "portraitOld": "touhou_ti/portrait_tokiko",
+    "iconOld": "touhou_ti/icon_tokiko",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko"
+  },
+  {
+    "dataName": "Waifu179",
+    "portraitYoung": "touhou_ti/portrait_sanae",
+    "iconYoung": "touhou_ti/icon_sanae",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae",
+    "portraitOld": "touhou_ti/portrait_sanae",
+    "iconOld": "touhou_ti/icon_sanae",
+    "idleVideoOld": "touhou_ti_video/vid_sanae"
+  },
+  {
+    "dataName": "Waifu180",
+    "portraitYoung": "touhou_ti/portrait_mayumi",
+    "iconYoung": "touhou_ti/icon_mayumi",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi",
+    "portraitOld": "touhou_ti/portrait_mayumi",
+    "iconOld": "touhou_ti/icon_mayumi",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi"
+  },
+  {
+    "dataName": "Waifu181",
+    "portraitYoung": "touhou_ti/portrait_kanako",
+    "iconYoung": "touhou_ti/icon_kanako",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako",
+    "portraitOld": "touhou_ti/portrait_kanako",
+    "iconOld": "touhou_ti/icon_kanako",
+    "idleVideoOld": "touhou_ti_video/vid_kanako"
+  },
+  {
+    "dataName": "Waifu182",
+    "portraitYoung": "touhou_ti/portrait_youki",
+    "iconYoung": "touhou_ti/icon_youki",
+    "idleVideoYoung": "touhou_ti_video/vid_youki",
+    "portraitOld": "touhou_ti/portrait_youki",
+    "iconOld": "touhou_ti/icon_youki",
+    "idleVideoOld": "touhou_ti_video/vid_youki"
+  },
+  {
+    "dataName": "Waifu183",
+    "portraitYoung": "touhou_ti/portrait_yuki",
+    "iconYoung": "touhou_ti/icon_yuki",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki",
+    "portraitOld": "touhou_ti/portrait_yuki",
+    "iconOld": "touhou_ti/icon_yuki",
+    "idleVideoOld": "touhou_ti_video/vid_yuki"
+  },
+  {
+    "dataName": "Waifu184",
+    "portraitYoung": "touhou_ti/portrait_aya",
+    "iconYoung": "touhou_ti/icon_aya",
+    "idleVideoYoung": "touhou_ti_video/vid_aya",
+    "portraitOld": "touhou_ti/portrait_aya",
+    "iconOld": "touhou_ti/icon_aya",
+    "idleVideoOld": "touhou_ti_video/vid_aya"
+  },
+  {
+    "dataName": "Waifu185",
+    "portraitYoung": "touhou_ti/portrait_shou",
+    "iconYoung": "touhou_ti/icon_shou",
+    "idleVideoYoung": "touhou_ti_video/vid_shou",
+    "portraitOld": "touhou_ti/portrait_shou",
+    "iconOld": "touhou_ti/icon_shou",
+    "idleVideoOld": "touhou_ti_video/vid_shou"
+  },
+  {
+    "dataName": "Waifu186",
+    "portraitYoung": "touhou_ti/portrait_momiji",
+    "iconYoung": "touhou_ti/icon_momiji",
+    "idleVideoYoung": "touhou_ti_video/vid_momiji",
+    "portraitOld": "touhou_ti/portrait_momiji",
+    "iconOld": "touhou_ti/icon_momiji",
+    "idleVideoOld": "touhou_ti_video/vid_momiji"
+  },
+  {
+    "dataName": "Waifu187",
+    "portraitYoung": "touhou_ti/portrait_koakuma",
+    "iconYoung": "touhou_ti/icon_koakuma",
+    "idleVideoYoung": "touhou_ti_video/vid_koakuma",
+    "portraitOld": "touhou_ti/portrait_koakuma",
+    "iconOld": "touhou_ti/icon_koakuma",
+    "idleVideoOld": "touhou_ti_video/vid_koakuma"
+  },
+  {
+    "dataName": "Waifu188",
+    "portraitYoung": "touhou_ti/portrait_wriggle",
+    "iconYoung": "touhou_ti/icon_wriggle",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle",
+    "portraitOld": "touhou_ti/portrait_wriggle",
+    "iconOld": "touhou_ti/icon_wriggle",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle"
+  },
+  {
+    "dataName": "Waifu189",
+    "portraitYoung": "touhou_ti/portrait_lily",
+    "iconYoung": "touhou_ti/icon_lily",
+    "idleVideoYoung": "touhou_ti_video/vid_lily",
+    "portraitOld": "touhou_ti/portrait_lily",
+    "iconOld": "touhou_ti/icon_lily",
+    "idleVideoOld": "touhou_ti_video/vid_lily"
+  },
+  {
+    "dataName": "Waifu190",
+    "portraitYoung": "touhou_ti/portrait_byakuren",
+    "iconYoung": "touhou_ti/icon_byakuren",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren",
+    "portraitOld": "touhou_ti/portrait_byakuren",
+    "iconOld": "touhou_ti/icon_byakuren",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren"
+  },
+  {
+    "dataName": "Waifu191",
+    "portraitYoung": "touhou_ti/portrait_sunny",
+    "iconYoung": "touhou_ti/icon_sunny",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny",
+    "portraitOld": "touhou_ti/portrait_sunny",
+    "iconOld": "touhou_ti/icon_sunny",
+    "idleVideoOld": "touhou_ti_video/vid_sunny"
+  },
+  {
+    "dataName": "Waifu192",
+    "portraitYoung": "touhou_ti/portrait_renko",
+    "iconYoung": "touhou_ti/icon_renko",
+    "idleVideoYoung": "touhou_ti_video/vid_renko",
+    "portraitOld": "touhou_ti/portrait_renko",
+    "iconOld": "touhou_ti/icon_renko",
+    "idleVideoOld": "touhou_ti_video/vid_renko"
+  },
+  {
+    "dataName": "Waifu193",
+    "portraitYoung": "touhou_ti/portrait_luna",
+    "iconYoung": "touhou_ti/icon_luna",
+    "idleVideoYoung": "touhou_ti_video/vid_luna",
+    "portraitOld": "touhou_ti/portrait_luna",
+    "iconOld": "touhou_ti/icon_luna",
+    "idleVideoOld": "touhou_ti_video/vid_luna"
+  },
+  {
+    "dataName": "Waifu194",
+    "portraitYoung": "touhou_ti/portrait_star",
+    "iconYoung": "touhou_ti/icon_star",
+    "idleVideoYoung": "touhou_ti_video/vid_star",
+    "portraitOld": "touhou_ti/portrait_star",
+    "iconOld": "touhou_ti/icon_star",
+    "idleVideoOld": "touhou_ti_video/vid_star"
+  },
+  {
+    "dataName": "Waifu195",
+    "portraitYoung": "touhou_ti/portrait_mystia",
+    "iconYoung": "touhou_ti/icon_mystia",
+    "idleVideoYoung": "touhou_ti_video/vid_mystia",
+    "portraitOld": "touhou_ti/portrait_mystia",
+    "iconOld": "touhou_ti/icon_mystia",
+    "idleVideoOld": "touhou_ti_video/vid_mystia"
+  },
+  {
+    "dataName": "Waifu196",
+    "portraitYoung": "touhou_ti/portrait_kosuzu",
+    "iconYoung": "touhou_ti/icon_kosuzu",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu",
+    "portraitOld": "touhou_ti/portrait_kosuzu",
+    "iconOld": "touhou_ti/icon_kosuzu",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu"
+  },
+  {
+    "dataName": "Waifu197",
+    "portraitYoung": "touhou_ti/portrait_eiki",
+    "iconYoung": "touhou_ti/icon_eiki",
+    "idleVideoYoung": "touhou_ti_video/vid_eiki",
+    "portraitOld": "touhou_ti/portrait_eiki",
+    "iconOld": "touhou_ti/icon_eiki",
+    "idleVideoOld": "touhou_ti_video/vid_eiki"
+  },
+  {
+    "dataName": "Waifu198",
+    "portraitYoung": "touhou_ti/portrait_youmu",
+    "iconYoung": "touhou_ti/icon_youmu",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu",
+    "portraitOld": "touhou_ti/portrait_youmu",
+    "iconOld": "touhou_ti/icon_youmu",
+    "idleVideoOld": "touhou_ti_video/vid_youmu"
+  },
+  {
+    "dataName": "Waifu199",
+    "portraitYoung": "touhou_ti/portrait_kyouko",
+    "iconYoung": "touhou_ti/icon_kyouko",
+    "idleVideoYoung": "touhou_ti_video/vid_kyouko",
+    "portraitOld": "touhou_ti/portrait_kyouko",
+    "iconOld": "touhou_ti/icon_kyouko",
+    "idleVideoOld": "touhou_ti_video/vid_kyouko"
+  },
+  {
+    "dataName": "Waifu200",
+    "portraitYoung": "touhou_ti/portrait_alice",
+    "iconYoung": "touhou_ti/icon_alice",
+    "idleVideoYoung": "touhou_ti_video/vid_alice",
+    "portraitOld": "touhou_ti/portrait_alice",
+    "iconOld": "touhou_ti/icon_alice",
+    "idleVideoOld": "touhou_ti_video/vid_alice"
+  },
+  {
+    "dataName": "Waifu201",
+    "portraitYoung": "touhou_ti/portrait_kokoro",
+    "iconYoung": "touhou_ti/icon_kokoro",
+    "idleVideoYoung": "touhou_ti_video/vid_kokoro",
+    "portraitOld": "touhou_ti/portrait_kokoro",
+    "iconOld": "touhou_ti/icon_kokoro",
+    "idleVideoOld": "touhou_ti_video/vid_kokoro"
+  },
+  {
+    "dataName": "Waifu202",
+    "portraitYoung": "touhou_ti/portrait_nazrin",
+    "iconYoung": "touhou_ti/icon_nazrin",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin",
+    "portraitOld": "touhou_ti/portrait_nazrin",
+    "iconOld": "touhou_ti/icon_nazrin",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin"
+  },
+  {
+    "dataName": "Waifu203",
+    "portraitYoung": "touhou_ti/portrait_iku",
+    "iconYoung": "touhou_ti/icon_iku",
+    "idleVideoYoung": "touhou_ti_video/vid_iku",
+    "portraitOld": "touhou_ti/portrait_iku",
+    "iconOld": "touhou_ti/icon_iku",
+    "idleVideoOld": "touhou_ti_video/vid_iku"
+  },
+  {
+    "dataName": "Waifu204",
+    "portraitYoung": "touhou_ti/portrait_nitori",
+    "iconYoung": "touhou_ti/icon_nitori",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori",
+    "portraitOld": "touhou_ti/portrait_nitori",
+    "iconOld": "touhou_ti/icon_nitori",
+    "idleVideoOld": "touhou_ti_video/vid_nitori"
+  },
+  {
+    "dataName": "Waifu205",
+    "portraitYoung": "touhou_ti/portrait_ran",
+    "iconYoung": "touhou_ti/icon_ran",
+    "idleVideoYoung": "touhou_ti_video/vid_ran",
+    "portraitOld": "touhou_ti/portrait_ran",
+    "iconOld": "touhou_ti/icon_ran",
+    "idleVideoOld": "touhou_ti_video/vid_ran"
+  },
+  {
+    "dataName": "Waifu206",
+    "portraitYoung": "touhou_ti/portrait_kikuri",
+    "iconYoung": "touhou_ti/icon_kikuri",
+    "idleVideoYoung": "touhou_ti_video/vid_kikuri",
+    "portraitOld": "touhou_ti/portrait_kikuri",
+    "iconOld": "touhou_ti/icon_kikuri",
+    "idleVideoOld": "touhou_ti_video/vid_kikuri"
+  },
+  {
+    "dataName": "Waifu207",
+    "portraitYoung": "touhou_ti/portrait_shinmyoumaru",
+    "iconYoung": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoYoung": "touhou_ti_video/vid_shinmyoumaru",
+    "portraitOld": "touhou_ti/portrait_shinmyoumaru",
+    "iconOld": "touhou_ti/icon_shinmyoumaru",
+    "idleVideoOld": "touhou_ti_video/vid_shinmyoumaru"
+  },
+  {
+    "dataName": "Waifu208",
+    "portraitYoung": "touhou_ti/portrait_sakuya",
+    "iconYoung": "touhou_ti/icon_sakuya",
+    "idleVideoYoung": "touhou_ti_video/vid_sakuya",
+    "portraitOld": "touhou_ti/portrait_sakuya",
+    "iconOld": "touhou_ti/icon_sakuya",
+    "idleVideoOld": "touhou_ti_video/vid_sakuya"
+  },
+  {
+    "dataName": "Waifu209",
+    "portraitYoung": "touhou_ti/portrait_kogasa",
+    "iconYoung": "touhou_ti/icon_kogasa",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa",
+    "portraitOld": "touhou_ti/portrait_kogasa",
+    "iconOld": "touhou_ti/icon_kogasa",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa"
+  },
+  {
+    "dataName": "Waifu210",
+    "portraitYoung": "touhou_ti/portrait_parsee",
+    "iconYoung": "touhou_ti/icon_parsee",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee",
+    "portraitOld": "touhou_ti/portrait_parsee",
+    "iconOld": "touhou_ti/icon_parsee",
+    "idleVideoOld": "touhou_ti_video/vid_parsee"
+  },
+  {
+    "dataName": "Waifu211",
+    "portraitYoung": "touhou_ti/portrait_reisen",
+    "iconYoung": "touhou_ti/icon_reisen",
+    "idleVideoYoung": "touhou_ti_video/vid_reisen",
+    "portraitOld": "touhou_ti/portrait_reisen",
+    "iconOld": "touhou_ti/icon_reisen",
+    "idleVideoOld": "touhou_ti_video/vid_reisen"
+  },
+  {
+    "dataName": "Waifu212",
+    "portraitYoung": "touhou_ti/portrait_momoyo",
+    "iconYoung": "touhou_ti/icon_momoyo",
+    "idleVideoYoung": "touhou_ti_video/vid_momoyo",
+    "portraitOld": "touhou_ti/portrait_momoyo",
+    "iconOld": "touhou_ti/icon_momoyo",
+    "idleVideoOld": "touhou_ti_video/vid_momoyo"
+  },
+  {
+    "dataName": "Waifu213",
+    "portraitYoung": "touhou_ti/portrait_hina",
+    "iconYoung": "touhou_ti/icon_hina",
+    "idleVideoYoung": "touhou_ti_video/vid_hina",
+    "portraitOld": "touhou_ti/portrait_hina",
+    "iconOld": "touhou_ti/icon_hina",
+    "idleVideoOld": "touhou_ti_video/vid_hina"
+  },
+  {
+    "dataName": "Waifu214",
+    "portraitYoung": "touhou_ti/portrait_maribel",
+    "iconYoung": "touhou_ti/icon_maribel",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel",
+    "portraitOld": "touhou_ti/portrait_maribel",
+    "iconOld": "touhou_ti/icon_maribel",
+    "idleVideoOld": "touhou_ti_video/vid_maribel"
+  },
+  {
+    "dataName": "Waifu215",
+    "portraitYoung": "touhou_ti/portrait_cirno",
+    "iconYoung": "touhou_ti/icon_cirno",
+    "idleVideoYoung": "touhou_ti_video/vid_cirno",
+    "portraitOld": "touhou_ti/portrait_cirno",
+    "iconOld": "touhou_ti/icon_cirno",
+    "idleVideoOld": "touhou_ti_video/vid_cirno"
+  },
+  {
+    "dataName": "Waifu216",
+    "portraitYoung": "touhou_ti/portrait_mamizou",
+    "iconYoung": "touhou_ti/icon_mamizou",
+    "idleVideoYoung": "touhou_ti_video/vid_mamizou",
+    "portraitOld": "touhou_ti/portrait_mamizou",
+    "iconOld": "touhou_ti/icon_mamizou",
+    "idleVideoOld": "touhou_ti_video/vid_mamizou"
+  },
+  {
+    "dataName": "Waifu217",
+    "portraitYoung": "touhou_ti/portrait_iku_b",
+    "iconYoung": "touhou_ti/icon_iku_b",
+    "idleVideoYoung": "touhou_ti_video/vid_iku_b",
+    "portraitOld": "touhou_ti/portrait_iku_b",
+    "iconOld": "touhou_ti/icon_iku_b",
+    "idleVideoOld": "touhou_ti_video/vid_iku_b"
+  },
+  {
+    "dataName": "Waifu218",
+    "portraitYoung": "touhou_ti/portrait_maribel_b",
+    "iconYoung": "touhou_ti/icon_maribel_b",
+    "idleVideoYoung": "touhou_ti_video/vid_maribel_b",
+    "portraitOld": "touhou_ti/portrait_maribel_b",
+    "iconOld": "touhou_ti/icon_maribel_b",
+    "idleVideoOld": "touhou_ti_video/vid_maribel_b"
+  },
+  {
+    "dataName": "Waifu219",
+    "portraitYoung": "touhou_ti/portrait_yachie_b",
+    "iconYoung": "touhou_ti/icon_yachie_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yachie_b",
+    "portraitOld": "touhou_ti/portrait_yachie_b",
+    "iconOld": "touhou_ti/icon_yachie_b",
+    "idleVideoOld": "touhou_ti_video/vid_yachie_b"
+  },
+  {
+    "dataName": "Waifu220",
+    "portraitYoung": "touhou_ti/portrait_tenshi_b",
+    "iconYoung": "touhou_ti/icon_tenshi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tenshi_b",
+    "portraitOld": "touhou_ti/portrait_tenshi_b",
+    "iconOld": "touhou_ti/icon_tenshi_b",
+    "idleVideoOld": "touhou_ti_video/vid_tenshi_b"
+  },
+  {
+    "dataName": "Waifu221",
+    "portraitYoung": "touhou_ti/portrait_kanako_b",
+    "iconYoung": "touhou_ti/icon_kanako_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kanako_b",
+    "portraitOld": "touhou_ti/portrait_kanako_b",
+    "iconOld": "touhou_ti/icon_kanako_b",
+    "idleVideoOld": "touhou_ti_video/vid_kanako_b"
+  },
+  {
+    "dataName": "Waifu222",
+    "portraitYoung": "touhou_ti/portrait_nitori_b",
+    "iconYoung": "touhou_ti/icon_nitori_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nitori_b",
+    "portraitOld": "touhou_ti/portrait_nitori_b",
+    "iconOld": "touhou_ti/icon_nitori_b",
+    "idleVideoOld": "touhou_ti_video/vid_nitori_b"
+  },
+  {
+    "dataName": "Waifu223",
+    "portraitYoung": "touhou_ti/portrait_kogasa_b",
+    "iconYoung": "touhou_ti/icon_kogasa_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kogasa_b",
+    "portraitOld": "touhou_ti/portrait_kogasa_b",
+    "iconOld": "touhou_ti/icon_kogasa_b",
+    "idleVideoOld": "touhou_ti_video/vid_kogasa_b"
+  },
+  {
+    "dataName": "Waifu224",
+    "portraitYoung": "touhou_ti/portrait_wriggle_b",
+    "iconYoung": "touhou_ti/icon_wriggle_b",
+    "idleVideoYoung": "touhou_ti_video/vid_wriggle_b",
+    "portraitOld": "touhou_ti/portrait_wriggle_b",
+    "iconOld": "touhou_ti/icon_wriggle_b",
+    "idleVideoOld": "touhou_ti_video/vid_wriggle_b"
+  },
+  {
+    "dataName": "Waifu225",
+    "portraitYoung": "touhou_ti/portrait_star_b",
+    "iconYoung": "touhou_ti/icon_star_b",
+    "idleVideoYoung": "touhou_ti_video/vid_star_b",
+    "portraitOld": "touhou_ti/portrait_star_b",
+    "iconOld": "touhou_ti/icon_star_b",
+    "idleVideoOld": "touhou_ti_video/vid_star_b"
+  },
+  {
+    "dataName": "Waifu226",
+    "portraitYoung": "touhou_ti/portrait_shion_b",
+    "iconYoung": "touhou_ti/icon_shion_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shion_b",
+    "portraitOld": "touhou_ti/portrait_shion_b",
+    "iconOld": "touhou_ti/icon_shion_b",
+    "idleVideoOld": "touhou_ti_video/vid_shion_b"
+  },
+  {
+    "dataName": "Waifu227",
+    "portraitYoung": "touhou_ti/portrait_youmu_b",
+    "iconYoung": "touhou_ti/icon_youmu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_youmu_b",
+    "portraitOld": "touhou_ti/portrait_youmu_b",
+    "iconOld": "touhou_ti/icon_youmu_b",
+    "idleVideoOld": "touhou_ti_video/vid_youmu_b"
+  },
+  {
+    "dataName": "Waifu228",
+    "portraitYoung": "touhou_ti/portrait_joon_b",
+    "iconYoung": "touhou_ti/icon_joon_b",
+    "idleVideoYoung": "touhou_ti_video/vid_joon_b",
+    "portraitOld": "touhou_ti/portrait_joon_b",
+    "iconOld": "touhou_ti/icon_joon_b",
+    "idleVideoOld": "touhou_ti_video/vid_joon_b"
+  },
+  {
+    "dataName": "Waifu229",
+    "portraitYoung": "touhou_ti/portrait_yumeko_b",
+    "iconYoung": "touhou_ti/icon_yumeko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yumeko_b",
+    "portraitOld": "touhou_ti/portrait_yumeko_b",
+    "iconOld": "touhou_ti/icon_yumeko_b",
+    "idleVideoOld": "touhou_ti_video/vid_yumeko_b"
+  },
+  {
+    "dataName": "Waifu230",
+    "portraitYoung": "touhou_ti/portrait_byakuren_b",
+    "iconYoung": "touhou_ti/icon_byakuren_b",
+    "idleVideoYoung": "touhou_ti_video/vid_byakuren_b",
+    "portraitOld": "touhou_ti/portrait_byakuren_b",
+    "iconOld": "touhou_ti/icon_byakuren_b",
+    "idleVideoOld": "touhou_ti_video/vid_byakuren_b"
+  },
+  {
+    "dataName": "Waifu231",
+    "portraitYoung": "touhou_ti/portrait_mokou_b",
+    "iconYoung": "touhou_ti/icon_mokou_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_b",
+    "portraitOld": "touhou_ti/portrait_mokou_b",
+    "iconOld": "touhou_ti/icon_mokou_b",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_b"
+  },
+  {
+    "dataName": "Waifu232",
+    "portraitYoung": "touhou_ti/portrait_sunny_b",
+    "iconYoung": "touhou_ti/icon_sunny_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sunny_b",
+    "portraitOld": "touhou_ti/portrait_sunny_b",
+    "iconOld": "touhou_ti/icon_sunny_b",
+    "idleVideoOld": "touhou_ti_video/vid_sunny_b"
+  },
+  {
+    "dataName": "Waifu233",
+    "portraitYoung": "touhou_ti/portrait_ran_b",
+    "iconYoung": "touhou_ti/icon_ran_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ran_b",
+    "portraitOld": "touhou_ti/portrait_ran_b",
+    "iconOld": "touhou_ti/icon_ran_b",
+    "idleVideoOld": "touhou_ti_video/vid_ran_b"
+  },
+  {
+    "dataName": "Waifu234",
+    "portraitYoung": "touhou_ti/portrait_mokou_alt",
+    "iconYoung": "touhou_ti/icon_mokou_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_mokou_alt",
+    "portraitOld": "touhou_ti/portrait_mokou_alt",
+    "iconOld": "touhou_ti/icon_mokou_alt",
+    "idleVideoOld": "touhou_ti_video/vid_mokou_alt"
+  },
+  {
+    "dataName": "Waifu235",
+    "portraitYoung": "touhou_ti/portrait_nazrin_b",
+    "iconYoung": "touhou_ti/icon_nazrin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nazrin_b",
+    "portraitOld": "touhou_ti/portrait_nazrin_b",
+    "iconOld": "touhou_ti/icon_nazrin_b",
+    "idleVideoOld": "touhou_ti_video/vid_nazrin_b"
+  },
+  {
+    "dataName": "Waifu236",
+    "portraitYoung": "touhou_ti/portrait_sanae_wing",
+    "iconYoung": "touhou_ti/icon_sanae_wing",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_wing",
+    "portraitOld": "touhou_ti/portrait_sanae_wing",
+    "iconOld": "touhou_ti/icon_sanae_wing",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_wing"
+  },
+  {
+    "dataName": "Waifu237",
+    "portraitYoung": "touhou_ti/portrait_yuki_b",
+    "iconYoung": "touhou_ti/icon_yuki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_yuki_b",
+    "portraitOld": "touhou_ti/portrait_yuki_b",
+    "iconOld": "touhou_ti/icon_yuki_b",
+    "idleVideoOld": "touhou_ti_video/vid_yuki_b"
+  },
+  {
+    "dataName": "Waifu238",
+    "portraitYoung": "touhou_ti/portrait_medicine_b",
+    "iconYoung": "touhou_ti/icon_medicine_b",
+    "idleVideoYoung": "touhou_ti_video/vid_medicine_b",
+    "portraitOld": "touhou_ti/portrait_medicine_b",
+    "iconOld": "touhou_ti/icon_medicine_b",
+    "idleVideoOld": "touhou_ti_video/vid_medicine_b"
+  },
+  {
+    "dataName": "Waifu239",
+    "portraitYoung": "touhou_ti/portrait_luna_b",
+    "iconYoung": "touhou_ti/icon_luna_b",
+    "idleVideoYoung": "touhou_ti_video/vid_luna_b",
+    "portraitOld": "touhou_ti/portrait_luna_b",
+    "iconOld": "touhou_ti/icon_luna_b",
+    "idleVideoOld": "touhou_ti_video/vid_luna_b"
+  },
+  {
+    "dataName": "Waifu240",
+    "portraitYoung": "touhou_ti/portrait_rin_b",
+    "iconYoung": "touhou_ti/icon_rin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_rin_b",
+    "portraitOld": "touhou_ti/portrait_rin_b",
+    "iconOld": "touhou_ti/icon_rin_b",
+    "idleVideoOld": "touhou_ti_video/vid_rin_b"
+  },
+  {
+    "dataName": "Waifu241",
+    "portraitYoung": "touhou_ti/portrait_suwako_alt",
+    "iconYoung": "touhou_ti/icon_suwako_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_suwako_alt",
+    "portraitOld": "touhou_ti/portrait_suwako_alt",
+    "iconOld": "touhou_ti/icon_suwako_alt",
+    "idleVideoOld": "touhou_ti_video/vid_suwako_alt"
+  },
+  {
+    "dataName": "Waifu242",
+    "portraitYoung": "touhou_ti/portrait_kosuzu_b",
+    "iconYoung": "touhou_ti/icon_kosuzu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_kosuzu_b",
+    "portraitOld": "touhou_ti/portrait_kosuzu_b",
+    "iconOld": "touhou_ti/icon_kosuzu_b",
+    "idleVideoOld": "touhou_ti_video/vid_kosuzu_b"
+  },
+  {
+    "dataName": "Waifu243",
+    "portraitYoung": "touhou_ti/portrait_sanae_alt",
+    "iconYoung": "touhou_ti/icon_sanae_alt",
+    "idleVideoYoung": "touhou_ti_video/vid_sanae_alt",
+    "portraitOld": "touhou_ti/portrait_sanae_alt",
+    "iconOld": "touhou_ti/icon_sanae_alt",
+    "idleVideoOld": "touhou_ti_video/vid_sanae_alt"
+  },
+  {
+    "dataName": "Waifu244",
+    "portraitYoung": "touhou_ti/portrait_mai_b",
+    "iconYoung": "touhou_ti/icon_mai_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mai_b",
+    "portraitOld": "touhou_ti/portrait_mai_b",
+    "iconOld": "touhou_ti/icon_mai_b",
+    "idleVideoOld": "touhou_ti_video/vid_mai_b"
+  },
+  {
+    "dataName": "Waifu245",
+    "portraitYoung": "touhou_ti/portrait_nue_b",
+    "iconYoung": "touhou_ti/icon_nue_b",
+    "idleVideoYoung": "touhou_ti_video/vid_nue_b",
+    "portraitOld": "touhou_ti/portrait_nue_b",
+    "iconOld": "touhou_ti/icon_nue_b",
+    "idleVideoOld": "touhou_ti_video/vid_nue_b"
+  },
+  {
+    "dataName": "Waifu246",
+    "portraitYoung": "touhou_ti/portrait_tokiko_b",
+    "iconYoung": "touhou_ti/icon_tokiko_b",
+    "idleVideoYoung": "touhou_ti_video/vid_tokiko_b",
+    "portraitOld": "touhou_ti/portrait_tokiko_b",
+    "iconOld": "touhou_ti/icon_tokiko_b",
+    "idleVideoOld": "touhou_ti_video/vid_tokiko_b"
+  },
+  {
+    "dataName": "Waifu247",
+    "portraitYoung": "touhou_ti/portrait_shinki_b",
+    "iconYoung": "touhou_ti/icon_shinki_b",
+    "idleVideoYoung": "touhou_ti_video/vid_shinki_b",
+    "portraitOld": "touhou_ti/portrait_shinki_b",
+    "iconOld": "touhou_ti/icon_shinki_b",
+    "idleVideoOld": "touhou_ti_video/vid_shinki_b"
+  },
+  {
+    "dataName": "Waifu248",
+    "portraitYoung": "touhou_ti/portrait_hina_b",
+    "iconYoung": "touhou_ti/icon_hina_b",
+    "idleVideoYoung": "touhou_ti_video/vid_hina_b",
+    "portraitOld": "touhou_ti/portrait_hina_b",
+    "iconOld": "touhou_ti/icon_hina_b",
+    "idleVideoOld": "touhou_ti_video/vid_hina_b"
+  },
+  {
+    "dataName": "Waifu249",
+    "portraitYoung": "touhou_ti/portrait_lily_b",
+    "iconYoung": "touhou_ti/icon_lily_b",
+    "idleVideoYoung": "touhou_ti_video/vid_lily_b",
+    "portraitOld": "touhou_ti/portrait_lily_b",
+    "iconOld": "touhou_ti/icon_lily_b",
+    "idleVideoOld": "touhou_ti_video/vid_lily_b"
+  },
+  {
+    "dataName": "Waifu250",
+    "portraitYoung": "touhou_ti/portrait_sannyo_b",
+    "iconYoung": "touhou_ti/icon_sannyo_b",
+    "idleVideoYoung": "touhou_ti_video/vid_sannyo_b",
+    "portraitOld": "touhou_ti/portrait_sannyo_b",
+    "iconOld": "touhou_ti/icon_sannyo_b",
+    "idleVideoOld": "touhou_ti_video/vid_sannyo_b"
+  },
+  {
+    "dataName": "Waifu251",
+    "portraitYoung": "touhou_ti/portrait_megumu_b",
+    "iconYoung": "touhou_ti/icon_megumu_b",
+    "idleVideoYoung": "touhou_ti_video/vid_megumu_b",
+    "portraitOld": "touhou_ti/portrait_megumu_b",
+    "iconOld": "touhou_ti/icon_megumu_b",
+    "idleVideoOld": "touhou_ti_video/vid_megumu_b"
+  },
+  {
+    "dataName": "Waifu252",
+    "portraitYoung": "touhou_ti/portrait_ichirin_b",
+    "iconYoung": "touhou_ti/icon_ichirin_b",
+    "idleVideoYoung": "touhou_ti_video/vid_ichirin_b",
+    "portraitOld": "touhou_ti/portrait_ichirin_b",
+    "iconOld": "touhou_ti/icon_ichirin_b",
+    "idleVideoOld": "touhou_ti_video/vid_ichirin_b"
+  },
+  {
+    "dataName": "Waifu253",
+    "portraitYoung": "touhou_ti/portrait_mayumi_b",
+    "iconYoung": "touhou_ti/icon_mayumi_b",
+    "idleVideoYoung": "touhou_ti_video/vid_mayumi_b",
+    "portraitOld": "touhou_ti/portrait_mayumi_b",
+    "iconOld": "touhou_ti/icon_mayumi_b",
+    "idleVideoOld": "touhou_ti_video/vid_mayumi_b"
+  },
+  {
+    "dataName": "Waifu254",
+    "portraitYoung": "touhou_ti/portrait_parsee_b",
+    "iconYoung": "touhou_ti/icon_parsee_b",
+    "idleVideoYoung": "touhou_ti_video/vid_parsee_b",
+    "portraitOld": "touhou_ti/portrait_parsee_b",
+    "iconOld": "touhou_ti/icon_parsee_b",
+    "idleVideoOld": "touhou_ti_video/vid_parsee_b"
+  }
+]
